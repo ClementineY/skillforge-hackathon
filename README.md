@@ -1,5 +1,7 @@
 # SkillForge
 
+**Final narrated demo:** `artifacts/skillforge_final_demo_clementine_voice.mp4` (69 seconds, ElevenLabs cloned-voice narration).
+
 **Hackathon pitch:** SkillForge fixes a practical browser-automation frustration:
 people can demonstrate a repetitive web workflow, but agents either copy it
 blindly, fail silently, or make correction feel like prompt roulette. SkillForge

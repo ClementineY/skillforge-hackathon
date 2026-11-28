@@ -1,5 +1,7 @@
 # SkillForge — verified browser skills that learn from correction
 
+**Final narrated demo video:** `artifacts/skillforge_final_demo_clementine_voice.mp4` (69 seconds, ElevenLabs cloned-voice narration).
+
 ## One-liner
 
 SkillForge turns repeated browser demonstrations into inspectable, parameterized H Company skills, then makes correction and verification explicit before anything is published for reuse.
