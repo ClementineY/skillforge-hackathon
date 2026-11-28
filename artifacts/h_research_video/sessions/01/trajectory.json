@@ -1,0 +1,173 @@
+[
+  {
+    "app": "hcompany-web",
+    "description": "Research the fastest practical implementation path for a dependency-light Python screen-recording action extractor in under one hour. Focus on OpenCV/ffmpeg frame differencing, cursor tracking, OCR options on Ubuntu, keyboard/text inference limitations, and validation. Return concise implementation recommendations with links.",
+    "expected": {},
+    "id": "h-cfe12a76-161c-40ed-b4b2-bfb537c88d6b",
+    "inputs": {},
+    "preconditions": {},
+    "steps": [
+      {
+        "args": {
+          "goals": [
+            {
+              "status": "running",
+              "title": "Research OpenCV/ffmpeg frame differencing approach for screen recording"
+            },
+            {
+              "status": "todo",
+              "title": "Research cursor tracking options"
+            },
+            {
+              "status": "todo",
+              "title": "Research OCR options on Ubuntu"
+            },
+            {
+              "status": "todo",
+              "title": "Research keyboard/text inference limitations"
+            },
+            {
+              "status": "todo",
+              "title": "Research validation approaches"
+            },
+            {
+              "status": "todo",
+              "title": "Compile concise implementation recommendations with links"
+            }
+          ]
+        },
+        "kind": "update_plan"
+      },
+      {
+        "args": {
+          "query": "OpenCV frame differencing screen recording Python implementation"
+        },
+        "kind": "web_search"
+      },
+      {
+        "args": {
+          "query": "ffmpeg screen capture Ubuntu python subprocess"
+        },
+        "kind": "web_search"
+      },
+      {
+        "args": {
+          "query": "cursor tracking screen recording Python OpenCV"
+        },
+        "kind": "web_search"
+      },
+      {
+        "args": {
+          "query": "tesseract OCR Ubuntu Python screen text detection"
+        },
+        "kind": "web_search"
+      },
+      {
+        "args": {
+          "query": "keyboard input inference from screen changes limitations"
+        },
+        "kind": "web_search"
+      },
+      {
+        "args": {
+          "query": "Ubuntu ffmpeg x11grab screen capture example"
+        },
+        "kind": "web_search"
+      },
+      {
+        "args": {
+          "query": "X11 cursor position Python XGetPointer screen tracking"
+        },
+        "kind": "web_search"
+      },
+      {
+        "args": {
+          "query": "screen recording action extraction validation ground truth comparison"
+        },
+        "kind": "web_search"
+      },
+      {
+        "args": {
+          "query": "pyautogui screenshot vs ffmpeg x11grab performance comparison"
+        },
+        "kind": "web_search"
+      },
+      {
+        "args": {
+          "query": "github \"screen recording\" \"action extraction\" python frame differencing minimal dependencies"
+        },
+        "kind": "web_search"
+      },
+      {
+        "args": {
+          "url": "https://pith.science/paper/2411.08768"
+        },
+        "kind": "web_fetch"
+      },
+      {
+        "args": {
+          "goals": [
+            {
+              "status": "done",
+              "title": "Research OpenCV/ffmpeg frame differencing approach for screen recording"
+            },
+            {
+              "status": "done",
+              "title": "Research cursor tracking options"
+            },
+            {
+              "status": "done",
+              "title": "Research OCR options on Ubuntu"
+            },
+            {
+              "status": "done",
+              "title": "Research keyboard/text inference limitations"
+            },
+            {
+              "status": "done",
+              "title": "Research validation approaches"
+            },
+            {
+              "status": "running",
+              "title": "Compile concise implementation recommendations with links"
+            }
+          ]
+        },
+        "kind": "update_plan"
+      },
+      {
+        "args": {
+          "goals": [
+            {
+              "status": "done",
+              "title": "Research OpenCV/ffmpeg frame differencing approach for screen recording"
+            },
+            {
+              "status": "done",
+              "title": "Research cursor tracking options"
+            },
+            {
+              "status": "done",
+              "title": "Research OCR options on Ubuntu"
+            },
+            {
+              "status": "done",
+              "title": "Research keyboard/text inference limitations"
+            },
+            {
+              "status": "done",
+              "title": "Research validation approaches"
+            },
+            {
+              "status": "done",
+              "title": "Compile concise implementation recommendations with links"
+            }
+          ]
+        },
+        "kind": "update_plan"
+      }
+    ],
+    "task": "research_lightweight_extraction",
+    "variant": "h-web-scraper-flash"
+  }
+]

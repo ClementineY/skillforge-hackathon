@@ -1,0 +1,98 @@
+[
+  {
+    "app": "hcompany-web",
+    "description": "Inspect public VideoAgentTrek, Video2Action, and ScreenFilter materials. Determine whether any component can realistically be reused in one hour on a CPU-only Ubuntu VM, installation/model/data blockers, and interface adaptation needed. Return a factual yes/no recommendation with links; do not download huge models.",
+    "expected": {},
+    "id": "h-0db80baf-17b2-4319-9d17-ef18da2c746e",
+    "inputs": {},
+    "preconditions": {},
+    "steps": [
+      {
+        "args": {
+          "query": "VideoAgentTrek GitHub"
+        },
+        "kind": "web_search"
+      },
+      {
+        "args": {
+          "query": "Video2Action GitHub"
+        },
+        "kind": "web_search"
+      },
+      {
+        "args": {
+          "query": "ScreenFilter GitHub"
+        },
+        "kind": "web_search"
+      },
+      {
+        "args": {
+          "url": "https://github.com/xlang-ai/VideoAgentTrek"
+        },
+        "kind": "web_fetch"
+      },
+      {
+        "args": {
+          "url": "https://videoagenttrek.github.io/"
+        },
+        "kind": "web_fetch"
+      },
+      {
+        "args": {
+          "url": "https://github.com/xlang-ai/VideoAgentTrek/blob/main/requirements.txt"
+        },
+        "kind": "web_fetch"
+      },
+      {
+        "args": {
+          "url": "https://github.com/xlang-ai/VideoAgentTrek/tree/main/video2action"
+        },
+        "kind": "web_fetch"
+      },
+      {
+        "args": {
+          "url": "https://huggingface.co/xlangai/VideoAgentTrek-ScreenFilter"
+        },
+        "kind": "web_fetch"
+      },
+      {
+        "args": {
+          "url": "https://raw.githubusercontent.com/xlang-ai/VideoAgentTrek/main/video2action.py"
+        },
+        "kind": "web_fetch"
+      },
+      {
+        "args": {
+          "url": "https://raw.githubusercontent.com/xlang-ai/VideoAgentTrek/main/video_preprocess.py"
+        },
+        "kind": "web_fetch"
+      },
+      {
+        "args": {
+          "url": "https://raw.githubusercontent.com/xlang-ai/VideoAgentTrek/main/video2action/config.py"
+        },
+        "kind": "web_fetch"
+      },
+      {
+        "args": {
+          "url": "https://huggingface.co/xlangai/VideoAgentTrek-IDM-s1-7B"
+        },
+        "kind": "web_fetch"
+      },
+      {
+        "args": {
+          "url": "https://huggingface.co/xlangai/VideoAgentTrek-IDM-s2-7B"
+        },
+        "kind": "web_fetch"
+      },
+      {
+        "args": {
+          "url": "https://huggingface.co/xlangai/VideoAgentTrek-ScreenFilter/tree/main"
+        },
+        "kind": "web_fetch"
+      }
+    ],
+    "task": "research_video2action_reuse",
+    "variant": "h-web-scraper-flash"
+  }
+]

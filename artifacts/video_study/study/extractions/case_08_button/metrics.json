@@ -1,0 +1,12 @@
+{
+  "action_type_accuracy": 0.6666666666666666,
+  "click_accuracy_at_30px": 1.0,
+  "extra_actions": 1,
+  "matched_actions": 2,
+  "mean_click_error_px": 0.0,
+  "mean_temporal_overlap_iou": 0.35034246575342465,
+  "mean_time_error_s": 0.3699999999999999,
+  "temporal_accuracy_at_0.75s": 1.0,
+  "temporal_overlap_accuracy_at_0.3": 0.5,
+  "total_actions": 3
+}

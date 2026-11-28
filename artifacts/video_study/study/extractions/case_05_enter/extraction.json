@@ -1,0 +1,109 @@
+{
+  "canonical_actions": [
+    {
+      "args": {
+        "x": 154,
+        "y": 120
+      },
+      "kind": "click"
+    },
+    {
+      "args": {
+        "text": "video action e"
+      },
+      "kind": "type_text"
+    },
+    {
+      "args": {
+        "key": "Enter"
+      },
+      "kind": "press_key"
+    }
+  ],
+  "dimensions": {
+    "height": 360,
+    "width": 640
+  },
+  "extraction": {
+    "actions": [
+      {
+        "args": {
+          "coordinate_source": "highlighted_cursor",
+          "x": 154,
+          "y": 120
+        },
+        "confidence": 0.9,
+        "end_time": 1.4,
+        "evidence": "Cursor moves to search field and field becomes highlighted at 1.40s",
+        "evidence_details": {
+          "cursor_grounding_time": 1.4
+        },
+        "kind": "click",
+        "start_time": 0.0
+      },
+      {
+        "args": {
+          "text": "video action e",
+          "x": 99,
+          "y": 43
+        },
+        "confidence": 0.8,
+        "end_time": 4.4,
+        "evidence": "Text 'video action e' appears in the search field between 1.40s and 4.40s",
+        "kind": "type_text",
+        "start_time": 1.4
+      },
+      {
+        "args": {
+          "key": "Enter"
+        },
+        "confidence": 0.8,
+        "end_time": 7.4,
+        "evidence": "Search results page appears after text entry, indicating Enter was pressed",
+        "kind": "press_key",
+        "start_time": 4.4
+      }
+    ],
+    "coordinate_normalization": "normalized_to_pixels",
+    "cursor_grounded_clicks": 1,
+    "task_summary": "User searched for 'video action extraction' in the MiniSearch field and viewed results.",
+    "warnings": [
+      "Text in search field appears partially as 'video action e' but results show full phrase 'video action extraction'"
+    ]
+  },
+  "fps": 5.0,
+  "keyframes": [
+    {
+      "index": 0,
+      "path": "artifacts/video_study/study/extractions/case_05_enter/keyframes/keyframe_1_0.00s.png",
+      "timestamp": 0.0
+    },
+    {
+      "index": 7,
+      "path": "artifacts/video_study/study/extractions/case_05_enter/keyframes/keyframe_2_1.40s.png",
+      "timestamp": 1.4
+    },
+    {
+      "index": 22,
+      "path": "artifacts/video_study/study/extractions/case_05_enter/keyframes/keyframe_3_4.40s.png",
+      "timestamp": 4.4
+    },
+    {
+      "index": 37,
+      "path": "artifacts/video_study/study/extractions/case_05_enter/keyframes/keyframe_4_7.40s.png",
+      "timestamp": 7.4
+    },
+    {
+      "index": 42,
+      "path": "artifacts/video_study/study/extractions/case_05_enter/keyframes/keyframe_5_8.40s.png",
+      "timestamp": 8.4
+    }
+  ],
+  "limitations": [
+    "clean screen recordings only",
+    "semantic actions are inferred by Holo vision rather than direct input-event logging",
+    "jump cuts, zooms, hidden cursors, and dense motion are out of scope for this proof of concept"
+  ],
+  "sampled_frame_count": 43,
+  "video": "/home/ubuntu/repos/computer-use-agent/artifacts/video_study/fixtures/case_05_enter/synthetic_search_video_action_extraction.mp4"
+}

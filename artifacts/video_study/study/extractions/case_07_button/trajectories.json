@@ -1,0 +1,36 @@
+[
+  {
+    "app": "screen-video",
+    "description": "User searched for 'Debian' in the MiniSearch application and viewed the results page.",
+    "expected": {},
+    "id": "video-synthetic_search_debian",
+    "inputs": {
+      "query": "Debian",
+      "submit_method": "button"
+    },
+    "preconditions": {},
+    "steps": [
+      {
+        "args": {
+          "x": 144,
+          "y": 116
+        },
+        "kind": "click"
+      },
+      {
+        "args": {
+          "text": "Debian"
+        },
+        "kind": "type_text"
+      },
+      {
+        "args": {
+          "key": "Enter"
+        },
+        "kind": "press_key"
+      }
+    ],
+    "task": "synthetic_search",
+    "variant": "holo-video-v1"
+  }
+]

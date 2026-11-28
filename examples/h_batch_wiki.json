@@ -1,0 +1,28 @@
+{
+  "task_key": "wikipedia_search_title",
+  "agent": "h/web-surfer-flash",
+  "start_url": "https://www.wikipedia.org/",
+  "max_steps": 10,
+  "max_time_s": 150,
+  "preconditions": {
+    "start_url": "https://www.wikipedia.org/"
+  },
+  "tasks": [
+    {
+      "params": {"query": "Python programming language"},
+      "instruction": "On Wikipedia, use the search box to search for '{{query}}'. Open the best matching article and report the exact article title. Keep the answer under 15 words."
+    },
+    {
+      "params": {"query": "Python programming language"},
+      "instruction": "On Wikipedia, use the search box to search for '{{query}}'. Open the best matching article and report the exact article title. Keep the answer under 15 words."
+    },
+    {
+      "params": {"query": "Linux kernel"},
+      "instruction": "On Wikipedia, use the search box to search for '{{query}}'. Open the best matching article and report the exact article title. Keep the answer under 15 words."
+    },
+    {
+      "params": {"query": "Linux kernel"},
+      "instruction": "On Wikipedia, use the search box to search for '{{query}}'. Open the best matching article and report the exact article title. Keep the answer under 15 words."
+    }
+  ]
+}

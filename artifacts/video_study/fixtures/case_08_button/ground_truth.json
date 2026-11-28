@@ -1,0 +1,40 @@
+[
+  {
+    "kind": "click",
+    "args": {
+      "x": 182,
+      "y": 96,
+      "target": "search input"
+    },
+    "time": 1.22,
+    "window": [
+      1.18,
+      1.46
+    ]
+  },
+  {
+    "kind": "type_text",
+    "args": {
+      "text": "GIMP",
+      "target": "search input"
+    },
+    "time": 1.84,
+    "window": [
+      1.52,
+      3.0
+    ]
+  },
+  {
+    "kind": "click",
+    "args": {
+      "x": 539,
+      "y": 108,
+      "target": "Search button"
+    },
+    "time": 3.37,
+    "window": [
+      3.25,
+      3.55
+    ]
+  }
+]

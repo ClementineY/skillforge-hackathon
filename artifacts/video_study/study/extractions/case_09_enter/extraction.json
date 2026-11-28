@@ -1,0 +1,90 @@
+{
+  "canonical_actions": [
+    {
+      "args": {
+        "target": "search input field",
+        "text": "Calc"
+      },
+      "kind": "type_text"
+    },
+    {
+      "args": {
+        "key": "Enter",
+        "target": "search input field"
+      },
+      "kind": "press_key"
+    }
+  ],
+  "dimensions": {
+    "height": 360,
+    "width": 640
+  },
+  "extraction": {
+    "actions": [
+      {
+        "args": {
+          "target": "search input field",
+          "text": "Calc",
+          "x": 152,
+          "y": 108
+        },
+        "confidence": 0.9,
+        "end_time": 2.4,
+        "evidence": "Text 'Cal' appears in the search field after cursor moves there; field is focused with orange border.",
+        "kind": "type_text",
+        "start_time": 1.4
+      },
+      {
+        "args": {
+          "key": "Enter",
+          "target": "search input field"
+        },
+        "confidence": 0.85,
+        "end_time": 3.4,
+        "evidence": "After typing 'Calc', results page appears with 'Results for: Calc', indicating Enter was pressed to submit search.",
+        "kind": "press_key",
+        "start_time": 2.4
+      }
+    ],
+    "coordinate_normalization": "normalized_to_pixels",
+    "task_summary": "User searched for 'Calc' in the MiniSearch field and viewed the results.",
+    "warnings": [
+      "Typing action inferred from text appearing in field; exact text 'Calc' assumed based on results page content."
+    ]
+  },
+  "fps": 5.0,
+  "keyframes": [
+    {
+      "index": 0,
+      "path": "artifacts/video_study/study/extractions/case_09_enter/keyframes/keyframe_1_0.00s.png",
+      "timestamp": 0.0
+    },
+    {
+      "index": 7,
+      "path": "artifacts/video_study/study/extractions/case_09_enter/keyframes/keyframe_2_1.40s.png",
+      "timestamp": 1.4
+    },
+    {
+      "index": 12,
+      "path": "artifacts/video_study/study/extractions/case_09_enter/keyframes/keyframe_3_2.40s.png",
+      "timestamp": 2.4
+    },
+    {
+      "index": 17,
+      "path": "artifacts/video_study/study/extractions/case_09_enter/keyframes/keyframe_4_3.40s.png",
+      "timestamp": 3.4
+    },
+    {
+      "index": 22,
+      "path": "artifacts/video_study/study/extractions/case_09_enter/keyframes/keyframe_5_4.40s.png",
+      "timestamp": 4.4
+    }
+  ],
+  "limitations": [
+    "clean screen recordings only",
+    "semantic actions are inferred by Holo vision rather than direct input-event logging",
+    "jump cuts, zooms, hidden cursors, and dense motion are out of scope for this proof of concept"
+  ],
+  "sampled_frame_count": 23,
+  "video": "/home/ubuntu/repos/computer-use-agent/artifacts/video_study/fixtures/case_09_enter/synthetic_search_calc.mp4"
+}

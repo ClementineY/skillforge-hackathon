@@ -1,0 +1,538 @@
+[
+  {
+    "artifact_dir": "artifacts/video_study/study/extractions/case_01_enter",
+    "id": "case_01_enter",
+    "metrics": {
+      "action_type_accuracy": 1.0,
+      "click_accuracy_at_30px": 1.0,
+      "extra_actions": 0,
+      "matched_actions": 3,
+      "mean_click_error_px": 0.0,
+      "mean_temporal_overlap_iou": 0.32303050830448093,
+      "mean_time_error_s": 0.4299999999999999,
+      "temporal_accuracy_at_0.75s": 0.6666666666666666,
+      "temporal_overlap_accuracy_at_0.3": 0.3333333333333333,
+      "total_actions": 3
+    },
+    "query": "Linux",
+    "status": "success",
+    "submit_method": "enter",
+    "trajectory": {
+      "app": "screen-video",
+      "description": "User searched for 'Linux' in the MiniSearch field and viewed the results.",
+      "expected": {},
+      "id": "video-synthetic_search_linux",
+      "inputs": {
+        "query": "Linux",
+        "submit_method": "enter"
+      },
+      "preconditions": {},
+      "steps": [
+        {
+          "args": {
+            "x": 150,
+            "y": 94
+          },
+          "kind": "click"
+        },
+        {
+          "args": {
+            "text": "Linu"
+          },
+          "kind": "type_text"
+        },
+        {
+          "args": {
+            "key": "Enter"
+          },
+          "kind": "press_key"
+        }
+      ],
+      "task": "synthetic_search",
+      "variant": "holo-video-v1"
+    }
+  },
+  {
+    "artifact_dir": "artifacts/video_study/study/extractions/case_02_enter",
+    "id": "case_02_enter",
+    "metrics": {
+      "action_type_accuracy": 1.0,
+      "click_accuracy_at_30px": 1.0,
+      "extra_actions": 0,
+      "matched_actions": 3,
+      "mean_click_error_px": 0.0,
+      "mean_temporal_overlap_iou": 0.31671767220441077,
+      "mean_time_error_s": 0.4233333333333332,
+      "temporal_accuracy_at_0.75s": 0.6666666666666666,
+      "temporal_overlap_accuracy_at_0.3": 0.3333333333333333,
+      "total_actions": 3
+    },
+    "query": "Debian",
+    "status": "success",
+    "submit_method": "enter",
+    "trajectory": {
+      "app": "screen-video",
+      "description": "User searched for 'Debian' using the search field and submitted the query.",
+      "expected": {},
+      "id": "video-synthetic_search_debian",
+      "inputs": {
+        "query": "Debian",
+        "submit_method": "enter"
+      },
+      "preconditions": {},
+      "steps": [
+        {
+          "args": {
+            "x": 172,
+            "y": 104
+          },
+          "kind": "click"
+        },
+        {
+          "args": {
+            "target": "search input field",
+            "text": "Debian"
+          },
+          "kind": "type_text"
+        },
+        {
+          "args": {
+            "key": "Enter",
+            "target": "search input field"
+          },
+          "kind": "press_key"
+        }
+      ],
+      "task": "synthetic_search",
+      "variant": "holo-video-v1"
+    }
+  },
+  {
+    "artifact_dir": "artifacts/video_study/study/extractions/case_03_enter",
+    "id": "case_03_enter",
+    "metrics": {
+      "action_type_accuracy": 1.0,
+      "click_accuracy_at_30px": 1.0,
+      "extra_actions": 0,
+      "matched_actions": 3,
+      "mean_click_error_px": 0.0,
+      "mean_temporal_overlap_iou": 0.28919435988499903,
+      "mean_time_error_s": 0.523333333333333,
+      "temporal_accuracy_at_0.75s": 0.6666666666666666,
+      "temporal_overlap_accuracy_at_0.3": 0.3333333333333333,
+      "total_actions": 3
+    },
+    "query": "OSWorld",
+    "status": "success",
+    "submit_method": "enter",
+    "trajectory": {
+      "app": "screen-video",
+      "description": "User searched for 'OSWorld' using the search box and viewed the results.",
+      "expected": {},
+      "id": "video-synthetic_search_osworld",
+      "inputs": {
+        "query": "OSWorld",
+        "submit_method": "enter"
+      },
+      "preconditions": {},
+      "steps": [
+        {
+          "args": {
+            "x": 138,
+            "y": 112
+          },
+          "kind": "click"
+        },
+        {
+          "args": {
+            "target": "search input field",
+            "text": "OSWorld"
+          },
+          "kind": "type_text"
+        },
+        {
+          "args": {
+            "key": "Enter",
+            "target": "search input field"
+          },
+          "kind": "press_key"
+        }
+      ],
+      "task": "synthetic_search",
+      "variant": "holo-video-v1"
+    }
+  },
+  {
+    "artifact_dir": "artifacts/video_study/study/extractions/case_04_enter",
+    "id": "case_04_enter",
+    "metrics": {
+      "action_type_accuracy": 1.0,
+      "click_accuracy_at_30px": 1.0,
+      "extra_actions": 0,
+      "matched_actions": 3,
+      "mean_click_error_px": 0.0,
+      "mean_temporal_overlap_iou": 0.3497521200260925,
+      "mean_time_error_s": 0.34999999999999987,
+      "temporal_accuracy_at_0.75s": 1.0,
+      "temporal_overlap_accuracy_at_0.3": 0.3333333333333333,
+      "total_actions": 3
+    },
+    "query": "GPU",
+    "status": "success",
+    "submit_method": "enter",
+    "trajectory": {
+      "app": "screen-video",
+      "description": "User searched for 'GPU' in the MiniSearch box and viewed the results page.",
+      "expected": {},
+      "id": "video-synthetic_search_gpu",
+      "inputs": {
+        "query": "GPU",
+        "submit_method": "enter"
+      },
+      "preconditions": {},
+      "steps": [
+        {
+          "args": {
+            "x": 190,
+            "y": 90
+          },
+          "kind": "click"
+        },
+        {
+          "args": {
+            "text": "GPU"
+          },
+          "kind": "type_text"
+        },
+        {
+          "args": {
+            "key": "Enter"
+          },
+          "kind": "press_key"
+        }
+      ],
+      "task": "synthetic_search",
+      "variant": "holo-video-v1"
+    }
+  },
+  {
+    "artifact_dir": "artifacts/video_study/study/extractions/case_05_enter",
+    "id": "case_05_enter",
+    "metrics": {
+      "action_type_accuracy": 1.0,
+      "click_accuracy_at_30px": 1.0,
+      "extra_actions": 0,
+      "matched_actions": 3,
+      "mean_click_error_px": 0.0,
+      "mean_temporal_overlap_iou": 0.2586669722123202,
+      "mean_time_error_s": 1.07,
+      "temporal_accuracy_at_0.75s": 0.6666666666666666,
+      "temporal_overlap_accuracy_at_0.3": 0.3333333333333333,
+      "total_actions": 3
+    },
+    "query": "video action extraction",
+    "status": "success",
+    "submit_method": "enter",
+    "trajectory": {
+      "app": "screen-video",
+      "description": "User searched for 'video action extraction' in the MiniSearch field and viewed results.",
+      "expected": {},
+      "id": "video-synthetic_search_video_action_extraction",
+      "inputs": {
+        "query": "video action extraction",
+        "submit_method": "enter"
+      },
+      "preconditions": {},
+      "steps": [
+        {
+          "args": {
+            "x": 154,
+            "y": 120
+          },
+          "kind": "click"
+        },
+        {
+          "args": {
+            "text": "video action e"
+          },
+          "kind": "type_text"
+        },
+        {
+          "args": {
+            "key": "Enter"
+          },
+          "kind": "press_key"
+        }
+      ],
+      "task": "synthetic_search",
+      "variant": "holo-video-v1"
+    }
+  },
+  {
+    "artifact_dir": "artifacts/video_study/study/extractions/case_06_button",
+    "id": "case_06_button",
+    "metrics": {
+      "action_type_accuracy": 1.0,
+      "click_accuracy_at_30px": 1.0,
+      "extra_actions": 0,
+      "matched_actions": 3,
+      "mean_click_error_px": 0.0,
+      "mean_temporal_overlap_iou": 0.5261973027503453,
+      "mean_time_error_s": 0.6966666666666664,
+      "temporal_accuracy_at_0.75s": 0.6666666666666666,
+      "temporal_overlap_accuracy_at_0.3": 0.6666666666666666,
+      "total_actions": 3
+    },
+    "query": "Linux",
+    "status": "success",
+    "submit_method": "button",
+    "trajectory": {
+      "app": "screen-video",
+      "description": "User searched for 'Linux' using the search field and viewed the results page.",
+      "expected": {},
+      "id": "video-synthetic_search_linux",
+      "inputs": {
+        "query": "Linux",
+        "submit_method": "button"
+      },
+      "preconditions": {},
+      "steps": [
+        {
+          "args": {
+            "target": "search input field",
+            "x": 164,
+            "y": 100
+          },
+          "kind": "click"
+        },
+        {
+          "args": {
+            "target": "search input field",
+            "text": "Linux"
+          },
+          "kind": "type_text"
+        },
+        {
+          "args": {
+            "target": "Search button",
+            "x": 521,
+            "y": 112
+          },
+          "kind": "click"
+        }
+      ],
+      "task": "synthetic_search",
+      "variant": "holo-video-v1"
+    }
+  },
+  {
+    "artifact_dir": "artifacts/video_study/study/extractions/case_07_button",
+    "id": "case_07_button",
+    "metrics": {
+      "action_type_accuracy": 0.6666666666666666,
+      "click_accuracy_at_30px": 1.0,
+      "extra_actions": 1,
+      "matched_actions": 2,
+      "mean_click_error_px": 0.0,
+      "mean_temporal_overlap_iou": 0.3821606475716065,
+      "mean_time_error_s": 0.51,
+      "temporal_accuracy_at_0.75s": 0.5,
+      "temporal_overlap_accuracy_at_0.3": 0.5,
+      "total_actions": 3
+    },
+    "query": "Debian",
+    "status": "success",
+    "submit_method": "button",
+    "trajectory": {
+      "app": "screen-video",
+      "description": "User searched for 'Debian' in the MiniSearch application and viewed the results page.",
+      "expected": {},
+      "id": "video-synthetic_search_debian",
+      "inputs": {
+        "query": "Debian",
+        "submit_method": "button"
+      },
+      "preconditions": {},
+      "steps": [
+        {
+          "args": {
+            "x": 144,
+            "y": 116
+          },
+          "kind": "click"
+        },
+        {
+          "args": {
+            "text": "Debian"
+          },
+          "kind": "type_text"
+        },
+        {
+          "args": {
+            "key": "Enter"
+          },
+          "kind": "press_key"
+        }
+      ],
+      "task": "synthetic_search",
+      "variant": "holo-video-v1"
+    }
+  },
+  {
+    "artifact_dir": "artifacts/video_study/study/extractions/case_08_button",
+    "id": "case_08_button",
+    "metrics": {
+      "action_type_accuracy": 0.6666666666666666,
+      "click_accuracy_at_30px": 1.0,
+      "extra_actions": 1,
+      "matched_actions": 2,
+      "mean_click_error_px": 0.0,
+      "mean_temporal_overlap_iou": 0.35034246575342465,
+      "mean_time_error_s": 0.3699999999999999,
+      "temporal_accuracy_at_0.75s": 1.0,
+      "temporal_overlap_accuracy_at_0.3": 0.5,
+      "total_actions": 3
+    },
+    "query": "GIMP",
+    "status": "success",
+    "submit_method": "button",
+    "trajectory": {
+      "app": "screen-video",
+      "description": "User searched for 'GIMP' in the MiniSearch application and viewed the results.",
+      "expected": {},
+      "id": "video-synthetic_search_gimp",
+      "inputs": {
+        "query": "GIMP",
+        "submit_method": "button"
+      },
+      "preconditions": {},
+      "steps": [
+        {
+          "args": {
+            "target": "search input field",
+            "x": 182,
+            "y": 96
+          },
+          "kind": "click"
+        },
+        {
+          "args": {
+            "target": "search input field",
+            "text": "GIM"
+          },
+          "kind": "type_text"
+        },
+        {
+          "args": {
+            "key": "Enter",
+            "target": "search input field"
+          },
+          "kind": "press_key"
+        }
+      ],
+      "task": "synthetic_search",
+      "variant": "holo-video-v1"
+    }
+  },
+  {
+    "artifact_dir": "artifacts/video_study/study/extractions/case_09_enter",
+    "id": "case_09_enter",
+    "metrics": {
+      "action_type_accuracy": 0.6666666666666666,
+      "click_accuracy_at_30px": null,
+      "extra_actions": 0,
+      "matched_actions": 2,
+      "mean_click_error_px": null,
+      "mean_temporal_overlap_iou": 0.4244736842105263,
+      "mean_time_error_s": 0.4049999999999999,
+      "temporal_accuracy_at_0.75s": 1.0,
+      "temporal_overlap_accuracy_at_0.3": 0.5,
+      "total_actions": 3
+    },
+    "query": "Calc",
+    "status": "success",
+    "submit_method": "enter",
+    "trajectory": {
+      "app": "screen-video",
+      "description": "User searched for 'Calc' in the MiniSearch field and viewed the results.",
+      "expected": {},
+      "id": "video-synthetic_search_calc",
+      "inputs": {
+        "query": "Calc",
+        "submit_method": "enter"
+      },
+      "preconditions": {},
+      "steps": [
+        {
+          "args": {
+            "target": "search input field",
+            "text": "Calc"
+          },
+          "kind": "type_text"
+        },
+        {
+          "args": {
+            "key": "Enter",
+            "target": "search input field"
+          },
+          "kind": "press_key"
+        }
+      ],
+      "task": "synthetic_search",
+      "variant": "holo-video-v1"
+    }
+  },
+  {
+    "artifact_dir": "artifacts/video_study/study/extractions/case_10_button",
+    "id": "case_10_button",
+    "metrics": {
+      "action_type_accuracy": 0.6666666666666666,
+      "click_accuracy_at_30px": 1.0,
+      "extra_actions": 1,
+      "matched_actions": 2,
+      "mean_click_error_px": 0.0,
+      "mean_temporal_overlap_iou": 0.3896281800391388,
+      "mean_time_error_s": 0.3949999999999999,
+      "temporal_accuracy_at_0.75s": 1.0,
+      "temporal_overlap_accuracy_at_0.3": 0.5,
+      "total_actions": 3
+    },
+    "query": "Holo",
+    "status": "success",
+    "submit_method": "button",
+    "trajectory": {
+      "app": "screen-video",
+      "description": "User searched for 'Holo' in the MiniSearch box and viewed results.",
+      "expected": {},
+      "id": "video-synthetic_search_holo",
+      "inputs": {
+        "query": "Holo",
+        "submit_method": "button"
+      },
+      "preconditions": {},
+      "steps": [
+        {
+          "args": {
+            "x": 175,
+            "y": 124
+          },
+          "kind": "click"
+        },
+        {
+          "args": {
+            "text": "Holo"
+          },
+          "kind": "type_text"
+        },
+        {
+          "args": {
+            "key": "Enter"
+          },
+          "kind": "press_key"
+        }
+      ],
+      "task": "synthetic_search",
+      "variant": "holo-video-v1"
+    }
+  }
+]

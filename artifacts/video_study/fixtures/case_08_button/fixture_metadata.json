@@ -1,0 +1,20 @@
+{
+  "video": "artifacts/video_study/fixtures/case_08_button/synthetic_search_gimp.mp4",
+  "ground_truth": "artifacts/video_study/fixtures/case_08_button/ground_truth.json",
+  "width": 640,
+  "height": 360,
+  "fps": 5.0,
+  "duration_s": 4.699999999999999,
+  "query": "GIMP",
+  "config": {
+    "query": "GIMP",
+    "input_x": 102,
+    "input_y": 88,
+    "input_width": 380,
+    "cursor_start_x": 510,
+    "cursor_start_y": 270,
+    "typing_interval_s": 0.32,
+    "submit_method": "button"
+  },
+  "scope": "controlled synthetic clean-screen fixture, not a realism benchmark"
+}

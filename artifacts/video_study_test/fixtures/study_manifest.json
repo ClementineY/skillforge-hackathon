@@ -1,0 +1,186 @@
+{
+  "case_count": 10,
+  "cases": [
+    {
+      "id": "case_01_enter",
+      "query": "Linux",
+      "submit_method": "enter",
+      "video": "artifacts/video_study_test/fixtures/case_01_enter/synthetic_search_linux.mp4",
+      "ground_truth": "artifacts/video_study_test/fixtures/case_01_enter/ground_truth.json",
+      "fixture_metadata": "artifacts/video_study_test/fixtures/case_01_enter/fixture_metadata.json",
+      "config": {
+        "query": "Linux",
+        "input_x": 70,
+        "input_y": 86,
+        "input_width": 380,
+        "cursor_start_x": 500,
+        "cursor_start_y": 285,
+        "typing_interval_s": 0.3,
+        "submit_method": "enter"
+      }
+    },
+    {
+      "id": "case_02_enter",
+      "query": "Debian",
+      "submit_method": "enter",
+      "video": "artifacts/video_study_test/fixtures/case_02_enter/synthetic_search_debian.mp4",
+      "ground_truth": "artifacts/video_study_test/fixtures/case_02_enter/ground_truth.json",
+      "fixture_metadata": "artifacts/video_study_test/fixtures/case_02_enter/fixture_metadata.json",
+      "config": {
+        "query": "Debian",
+        "input_x": 92,
+        "input_y": 96,
+        "input_width": 380,
+        "cursor_start_x": 540,
+        "cursor_start_y": 305,
+        "typing_interval_s": 0.26,
+        "submit_method": "enter"
+      }
+    },
+    {
+      "id": "case_03_enter",
+      "query": "OSWorld",
+      "submit_method": "enter",
+      "video": "artifacts/video_study_test/fixtures/case_03_enter/synthetic_search_osworld.mp4",
+      "ground_truth": "artifacts/video_study_test/fixtures/case_03_enter/ground_truth.json",
+      "fixture_metadata": "artifacts/video_study_test/fixtures/case_03_enter/fixture_metadata.json",
+      "config": {
+        "query": "OSWorld",
+        "input_x": 58,
+        "input_y": 104,
+        "input_width": 380,
+        "cursor_start_x": 430,
+        "cursor_start_y": 310,
+        "typing_interval_s": 0.34,
+        "submit_method": "enter"
+      }
+    },
+    {
+      "id": "case_04_enter",
+      "query": "GPU",
+      "submit_method": "enter",
+      "video": "artifacts/video_study_test/fixtures/case_04_enter/synthetic_search_gpu.mp4",
+      "ground_truth": "artifacts/video_study_test/fixtures/case_04_enter/ground_truth.json",
+      "fixture_metadata": "artifacts/video_study_test/fixtures/case_04_enter/fixture_metadata.json",
+      "config": {
+        "query": "GPU",
+        "input_x": 110,
+        "input_y": 82,
+        "input_width": 380,
+        "cursor_start_x": 520,
+        "cursor_start_y": 250,
+        "typing_interval_s": 0.36,
+        "submit_method": "enter"
+      }
+    },
+    {
+      "id": "case_05_enter",
+      "query": "video action extraction",
+      "submit_method": "enter",
+      "video": "artifacts/video_study_test/fixtures/case_05_enter/synthetic_search_video_action_extraction.mp4",
+      "ground_truth": "artifacts/video_study_test/fixtures/case_05_enter/ground_truth.json",
+      "fixture_metadata": "artifacts/video_study_test/fixtures/case_05_enter/fixture_metadata.json",
+      "config": {
+        "query": "video action extraction",
+        "input_x": 74,
+        "input_y": 112,
+        "input_width": 410,
+        "cursor_start_x": 480,
+        "cursor_start_y": 315,
+        "typing_interval_s": 0.22,
+        "submit_method": "enter"
+      }
+    },
+    {
+      "id": "case_06_button",
+      "query": "Linux",
+      "submit_method": "button",
+      "video": "artifacts/video_study_test/fixtures/case_06_button/synthetic_search_linux.mp4",
+      "ground_truth": "artifacts/video_study_test/fixtures/case_06_button/ground_truth.json",
+      "fixture_metadata": "artifacts/video_study_test/fixtures/case_06_button/fixture_metadata.json",
+      "config": {
+        "query": "Linux",
+        "input_x": 84,
+        "input_y": 92,
+        "input_width": 380,
+        "cursor_start_x": 545,
+        "cursor_start_y": 292,
+        "typing_interval_s": 0.28,
+        "submit_method": "button"
+      }
+    },
+    {
+      "id": "case_07_button",
+      "query": "Debian",
+      "submit_method": "button",
+      "video": "artifacts/video_study_test/fixtures/case_07_button/synthetic_search_debian.mp4",
+      "ground_truth": "artifacts/video_study_test/fixtures/case_07_button/ground_truth.json",
+      "fixture_metadata": "artifacts/video_study_test/fixtures/case_07_button/fixture_metadata.json",
+      "config": {
+        "query": "Debian",
+        "input_x": 64,
+        "input_y": 108,
+        "input_width": 380,
+        "cursor_start_x": 455,
+        "cursor_start_y": 320,
+        "typing_interval_s": 0.24,
+        "submit_method": "button"
+      }
+    },
+    {
+      "id": "case_08_button",
+      "query": "GIMP",
+      "submit_method": "button",
+      "video": "artifacts/video_study_test/fixtures/case_08_button/synthetic_search_gimp.mp4",
+      "ground_truth": "artifacts/video_study_test/fixtures/case_08_button/ground_truth.json",
+      "fixture_metadata": "artifacts/video_study_test/fixtures/case_08_button/fixture_metadata.json",
+      "config": {
+        "query": "GIMP",
+        "input_x": 102,
+        "input_y": 88,
+        "input_width": 380,
+        "cursor_start_x": 510,
+        "cursor_start_y": 270,
+        "typing_interval_s": 0.32,
+        "submit_method": "button"
+      }
+    },
+    {
+      "id": "case_09_enter",
+      "query": "Calc",
+      "submit_method": "enter",
+      "video": "artifacts/video_study_test/fixtures/case_09_enter/synthetic_search_calc.mp4",
+      "ground_truth": "artifacts/video_study_test/fixtures/case_09_enter/ground_truth.json",
+      "fixture_metadata": "artifacts/video_study_test/fixtures/case_09_enter/fixture_metadata.json",
+      "config": {
+        "query": "Calc",
+        "input_x": 72,
+        "input_y": 100,
+        "input_width": 380,
+        "cursor_start_x": 535,
+        "cursor_start_y": 315,
+        "typing_interval_s": 0.3,
+        "submit_method": "enter"
+      }
+    },
+    {
+      "id": "case_10_button",
+      "query": "Holo",
+      "submit_method": "button",
+      "video": "artifacts/video_study_test/fixtures/case_10_button/synthetic_search_holo.mp4",
+      "ground_truth": "artifacts/video_study_test/fixtures/case_10_button/ground_truth.json",
+      "fixture_metadata": "artifacts/video_study_test/fixtures/case_10_button/fixture_metadata.json",
+      "config": {
+        "query": "Holo",
+        "input_x": 95,
+        "input_y": 116,
+        "input_width": 400,
+        "cursor_start_x": 440,
+        "cursor_start_y": 295,
+        "typing_interval_s": 0.27,
+        "submit_method": "button"
+      }
+    }
+  ],
+  "scope": "controlled synthetic clean-screen study"
+}

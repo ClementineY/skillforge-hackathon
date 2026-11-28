@@ -1,0 +1,50 @@
+[
+  {
+    "app": "screen-video",
+    "description": "User searched for 'Debian' using the search field and viewed the results.",
+    "expected": {},
+    "fingerprint": "6f078394f2c47689844cc4fdad04e6d865213b211f584acac3bf8e22521410ad",
+    "id": "synthetic-search-6f078394f2c4",
+    "name": "Synthetic Search",
+    "parameters": {
+      "query": {
+        "examples": [
+          "Debian",
+          "Linux"
+        ],
+        "required": true,
+        "type": "string"
+      }
+    },
+    "pass_rate": 0.0,
+    "preconditions": {},
+    "source_trace_ids": [
+      "video-synthetic_search_debian",
+      "video-synthetic_search_linux"
+    ],
+    "steps": [
+      {
+        "args": {
+          "x": 150,
+          "y": 94
+        },
+        "kind": "click"
+      },
+      {
+        "args": {
+          "text": "{{query}}"
+        },
+        "kind": "type_text"
+      },
+      {
+        "args": {
+          "key": "Enter"
+        },
+        "kind": "press_key"
+      }
+    ],
+    "task": "synthetic_search",
+    "variant": "holo-video-v1",
+    "verified": false
+  }
+]

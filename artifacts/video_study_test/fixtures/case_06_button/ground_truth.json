@@ -1,0 +1,40 @@
+[
+  {
+    "kind": "click",
+    "args": {
+      "x": 164,
+      "y": 100,
+      "target": "search input"
+    },
+    "time": 1.22,
+    "window": [
+      1.18,
+      1.46
+    ]
+  },
+  {
+    "kind": "type_text",
+    "args": {
+      "text": "Linux",
+      "target": "search input"
+    },
+    "time": 1.8,
+    "window": [
+      1.52,
+      3.12
+    ]
+  },
+  {
+    "kind": "click",
+    "args": {
+      "x": 521,
+      "y": 112,
+      "target": "Search button"
+    },
+    "time": 3.49,
+    "window": [
+      3.37,
+      3.67
+    ]
+  }
+]

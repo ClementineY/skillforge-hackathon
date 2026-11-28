@@ -1,0 +1,38 @@
+[
+  {
+    "app": "screen-video",
+    "description": "User searched for 'OSWorld' using the search box and viewed the results.",
+    "expected": {},
+    "id": "video-synthetic_search_osworld",
+    "inputs": {
+      "query": "OSWorld",
+      "submit_method": "enter"
+    },
+    "preconditions": {},
+    "steps": [
+      {
+        "args": {
+          "x": 138,
+          "y": 112
+        },
+        "kind": "click"
+      },
+      {
+        "args": {
+          "target": "search input field",
+          "text": "OSWorld"
+        },
+        "kind": "type_text"
+      },
+      {
+        "args": {
+          "key": "Enter",
+          "target": "search input field"
+        },
+        "kind": "press_key"
+      }
+    ],
+    "task": "synthetic_search",
+    "variant": "holo-video-v1"
+  }
+]

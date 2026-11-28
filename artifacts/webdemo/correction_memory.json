@@ -1,0 +1,33 @@
+[
+  {
+    "app": "screen-video",
+    "corrected_steps": [
+      {
+        "args": {
+          "target": "Search button",
+          "x": 507,
+          "y": 106
+        },
+        "kind": "click"
+      }
+    ],
+    "correction_source": "web-demo-user",
+    "created_at": 1795879792,
+    "error_class": "enter_key_not_submitted",
+    "id": "correction-0b379e70850f",
+    "observed_step": {},
+    "original_step": {
+      "args": {
+        "key": "Enter"
+      },
+      "kind": "press_key"
+    },
+    "original_step_key": "{\"args\":{\"key\":\"Enter\"},\"kind\":\"press_key\"}",
+    "source_skill_id": "synthetic-search-6f078394f2c4",
+    "step_index": 2,
+    "task": "synthetic_search",
+    "variant": "holo-video-v1",
+    "verification_required": true,
+    "verified": false
+  }
+]

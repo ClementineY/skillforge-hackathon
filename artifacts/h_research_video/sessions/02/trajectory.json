@@ -1,0 +1,13 @@
+[
+  {
+    "app": "hcompany-web",
+    "description": "Design a practical synthetic screen-video evaluation harness for action type accuracy, click error in pixels, and temporal overlap within one hour. Assume programmatically generated videos with known ground truth. Return concrete scenarios, metrics, tolerances, and fixture formats.",
+    "expected": {},
+    "id": "h-f47f06e3-1943-4960-85e2-89b0a6aed317",
+    "inputs": {},
+    "preconditions": {},
+    "steps": [],
+    "task": "research_synthetic_eval",
+    "variant": "h-web-scraper-flash"
+  }
+]

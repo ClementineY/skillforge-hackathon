@@ -1,0 +1,38 @@
+[
+  {
+    "id": "heldout-sum-01",
+    "app": "minicalc",
+    "task": "enter_sum",
+    "description": "Put 2 and 3 in F1:F2, calculate the sum in F3, format it as currency, then save.",
+    "params": {"first_cell": "F1", "second_cell": "F2", "result_cell": "F3", "first_value": 2, "second_value": 3, "source_range": "F1:F2", "expected_total": 5},
+    "initial_state": {"cells": {}, "selected": null, "saved": false},
+    "expected": {"cells": {"F1": {"value": 2}, "F2": {"value": 3}, "F3": {"value": 5, "format": "currency"}}, "saved": true}
+  },
+  {
+    "id": "heldout-sum-02",
+    "app": "minicalc",
+    "task": "enter_sum",
+    "description": "Put 100 and 50 in G7:G8, calculate the sum in G9, format it as currency, then save.",
+    "params": {"first_cell": "G7", "second_cell": "G8", "result_cell": "G9", "first_value": 100, "second_value": 50, "source_range": "G7:G8", "expected_total": 150},
+    "initial_state": {"cells": {}, "selected": null, "saved": false},
+    "expected": {"cells": {"G7": {"value": 100}, "G8": {"value": 50}, "G9": {"value": 150, "format": "currency"}}, "saved": true}
+  },
+  {
+    "id": "heldout-sum-03",
+    "app": "minicalc",
+    "task": "enter_sum",
+    "description": "Put 1.5 and 2.5 in H10:H11, calculate the sum in H12, format it as currency, then save.",
+    "params": {"first_cell": "H10", "second_cell": "H11", "result_cell": "H12", "first_value": 1.5, "second_value": 2.5, "source_range": "H10:H11", "expected_total": 4.0},
+    "initial_state": {"cells": {}, "selected": null, "saved": false},
+    "expected": {"cells": {"H10": {"value": 1.5}, "H11": {"value": 2.5}, "H12": {"value": 4.0, "format": "currency"}}, "saved": true}
+  },
+  {
+    "id": "heldout-sum-04",
+    "app": "minicalc",
+    "task": "enter_sum",
+    "description": "Put 9 and 9 in J2:J3, calculate the sum in J4, format it as currency, then save.",
+    "params": {"first_cell": "J2", "second_cell": "J3", "result_cell": "J4", "first_value": 9, "second_value": 9, "source_range": "J2:J3", "expected_total": 18},
+    "initial_state": {"cells": {}, "selected": null, "saved": false},
+    "expected": {"cells": {"J2": {"value": 9}, "J3": {"value": 9}, "J4": {"value": 18, "format": "currency"}}, "saved": true}
+  }
+]

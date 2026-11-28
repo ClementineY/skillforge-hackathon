@@ -1,0 +1,1 @@
+{'case_count': 10, 'successful_extractions': 10, 'failed_extractions': 0, 'exact_action_sequence_cases': 6, 'micro_action_type_accuracy': 0.8666666666666667, 'matched_actions': 26, 'total_actions': 30, 'mean_case_click_error_px': 0.0, 'mean_case_temporal_overlap_iou': 0.3610163912957345}

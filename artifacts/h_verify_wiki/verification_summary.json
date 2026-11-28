@@ -1,0 +1,86 @@
+{
+  "candidate_id": "wikipedia-search-title-15d3b03bbd4a",
+  "mode": "agent-mediated H execution verification",
+  "pass_rate": 1.0,
+  "passed": 2,
+  "results": [
+    {
+      "action_count": 1,
+      "actions": [
+        {
+          "args": {
+            "element": "wikipedia search",
+            "enter": true,
+            "overwrite": true,
+            "text": "Debian"
+          },
+          "kind": "write"
+        }
+      ],
+      "agent_view_url": "https://platform.hcompany.ai/agents/sessions/cc58b93a-9a36-47f0-9cbd-6af181750401",
+      "answer": {
+        "title": "Debian"
+      },
+      "case_id": "verify-debian",
+      "expected_actions": [
+        {
+          "args": {
+            "element": "wikipedia search",
+            "enter": true,
+            "overwrite": true,
+            "text": "Debian"
+          },
+          "kind": "write"
+        }
+      ],
+      "expected_answer": {
+        "title": "Debian"
+      },
+      "failure_reasons": [],
+      "outcome": null,
+      "passed": true,
+      "session_id": "cc58b93a-9a36-47f0-9cbd-6af181750401",
+      "status": "completed"
+    },
+    {
+      "action_count": 1,
+      "actions": [
+        {
+          "args": {
+            "element": "wikipedia search",
+            "enter": true,
+            "overwrite": true,
+            "text": "Rust programming language"
+          },
+          "kind": "write"
+        }
+      ],
+      "agent_view_url": "https://platform.hcompany.ai/agents/sessions/50b871f1-71cb-421a-90c2-17ee72af44a7",
+      "answer": {
+        "title": "Rust (programming language)"
+      },
+      "case_id": "verify-rust",
+      "expected_actions": [
+        {
+          "args": {
+            "element": "wikipedia search",
+            "enter": true,
+            "overwrite": true,
+            "text": "Rust programming language"
+          },
+          "kind": "write"
+        }
+      ],
+      "expected_answer": {
+        "title": "Rust (programming language)"
+      },
+      "failure_reasons": [],
+      "outcome": null,
+      "passed": true,
+      "session_id": "50b871f1-71cb-421a-90c2-17ee72af44a7",
+      "status": "completed"
+    }
+  ],
+  "total": 2,
+  "verified": true
+}

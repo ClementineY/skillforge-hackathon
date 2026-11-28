@@ -1,0 +1,1919 @@
+{
+  "candidates": [
+    {
+      "app": "minicalc",
+      "description": "Enter two numbers, calculate their SUM, format the result as currency, and save.",
+      "expected": {
+        "cells": {
+          "{{first_cell}}": {
+            "value": "{{first_value}}"
+          },
+          "{{result_cell}}": {
+            "format": "currency",
+            "value": "{{expected_total}}"
+          },
+          "{{second_cell}}": {
+            "value": "{{second_value}}"
+          }
+        },
+        "saved": true
+      },
+      "fingerprint": "0aa2a5d3ef6c04cc40a8a35181f79e480e9a8788d599f5ba26b85ffaa20b653e",
+      "id": "enter-sum-0aa2a5d3ef6c",
+      "name": "Enter Sum",
+      "parameters": {
+        "expected_total": {
+          "examples": [
+            30,
+            15
+          ],
+          "required": true,
+          "type": "integer"
+        },
+        "first_cell": {
+          "examples": [
+            "A1",
+            "C2"
+          ],
+          "required": true,
+          "type": "string"
+        },
+        "first_value": {
+          "examples": [
+            10,
+            7
+          ],
+          "required": true,
+          "type": "integer"
+        },
+        "result_cell": {
+          "examples": [
+            "A3",
+            "C4"
+          ],
+          "required": true,
+          "type": "string"
+        },
+        "second_cell": {
+          "examples": [
+            "A2",
+            "C3"
+          ],
+          "required": true,
+          "type": "string"
+        },
+        "second_value": {
+          "examples": [
+            20,
+            8
+          ],
+          "required": true,
+          "type": "integer"
+        },
+        "source_range": {
+          "examples": [
+            "A1:A2",
+            "C2:C3"
+          ],
+          "required": true,
+          "type": "string"
+        }
+      },
+      "pass_rate": 1.0,
+      "preconditions": {
+        "saved": false
+      },
+      "source_trace_ids": [
+        "tutorial-current-01",
+        "tutorial-current-02"
+      ],
+      "steps": [
+        {
+          "args": {
+            "cell": "{{first_cell}}"
+          },
+          "kind": "select_cell"
+        },
+        {
+          "args": {
+            "text": "{{first_value}}"
+          },
+          "kind": "type_text"
+        },
+        {
+          "args": {
+            "cell": "{{second_cell}}"
+          },
+          "kind": "select_cell"
+        },
+        {
+          "args": {
+            "text": "{{second_value}}"
+          },
+          "kind": "type_text"
+        },
+        {
+          "args": {
+            "cell": "{{result_cell}}"
+          },
+          "kind": "select_cell"
+        },
+        {
+          "args": {
+            "expression": "=SUM({{source_range}})"
+          },
+          "kind": "enter_formula"
+        },
+        {
+          "args": {
+            "cell": "{{result_cell}}",
+            "style": "currency"
+          },
+          "kind": "format_cell"
+        },
+        {
+          "args": {},
+          "kind": "save"
+        }
+      ],
+      "task": "enter_sum",
+      "variant": "current",
+      "verified": true
+    },
+    {
+      "app": "minicalc",
+      "description": "Enter two numbers, calculate their SUM, format the result as currency, and save.",
+      "expected": {
+        "cells": {
+          "{{first_cell}}": {
+            "value": "{{first_value}}"
+          },
+          "{{result_cell}}": {
+            "format": "currency",
+            "value": "{{expected_total}}"
+          },
+          "{{second_cell}}": {
+            "value": "{{second_value}}"
+          }
+        },
+        "saved": true
+      },
+      "fingerprint": "a5af7d9c39d1353552a72ae6e2568bb251e925014d6f9cd5e827a0de21e531f6",
+      "id": "enter-sum-a5af7d9c39d1",
+      "name": "Enter Sum",
+      "parameters": {
+        "expected_total": {
+          "examples": [
+            30,
+            15,
+            12
+          ],
+          "required": true,
+          "type": "integer"
+        },
+        "first_cell": {
+          "examples": [
+            "A1",
+            "C2",
+            "E4"
+          ],
+          "required": true,
+          "type": "string"
+        },
+        "first_value": {
+          "examples": [
+            10,
+            7,
+            3
+          ],
+          "required": true,
+          "type": "integer"
+        },
+        "result_cell": {
+          "examples": [
+            "A3",
+            "C4",
+            "E6"
+          ],
+          "required": true,
+          "type": "string"
+        },
+        "second_cell": {
+          "examples": [
+            "A2",
+            "C3",
+            "E5"
+          ],
+          "required": true,
+          "type": "string"
+        },
+        "second_value": {
+          "examples": [
+            20,
+            8,
+            9
+          ],
+          "required": true,
+          "type": "integer"
+        },
+        "source_range": {
+          "examples": [
+            "A1:A2",
+            "C2:C3",
+            "E4:E5"
+          ],
+          "required": true,
+          "type": "string"
+        }
+      },
+      "pass_rate": 0.0,
+      "preconditions": {
+        "saved": false
+      },
+      "source_trace_ids": [
+        "tutorial-legacy-01",
+        "tutorial-legacy-02",
+        "tutorial-legacy-03"
+      ],
+      "steps": [
+        {
+          "args": {
+            "cell": "{{first_cell}}"
+          },
+          "kind": "select_cell"
+        },
+        {
+          "args": {
+            "text": "{{first_value}}"
+          },
+          "kind": "type_text"
+        },
+        {
+          "args": {
+            "cell": "{{second_cell}}"
+          },
+          "kind": "select_cell"
+        },
+        {
+          "args": {
+            "text": "{{second_value}}"
+          },
+          "kind": "type_text"
+        },
+        {
+          "args": {
+            "cell": "{{result_cell}}"
+          },
+          "kind": "select_cell"
+        },
+        {
+          "args": {
+            "text": "SUM({{source_range}})"
+          },
+          "kind": "type_text"
+        },
+        {
+          "args": {
+            "cell": "{{result_cell}}",
+            "style": "currency"
+          },
+          "kind": "format_cell"
+        },
+        {
+          "args": {},
+          "kind": "save"
+        }
+      ],
+      "task": "enter_sum",
+      "variant": "legacy",
+      "verified": false
+    }
+  ],
+  "results": [
+    {
+      "case_results": [
+        {
+          "case_id": "verify-sum-01",
+          "failure_reason": "",
+          "final_state": {
+            "cells": {
+              "B1": {
+                "value": 4
+              },
+              "B2": {
+                "value": 6
+              },
+              "B3": {
+                "format": "currency",
+                "formula": "=SUM(B1:B2)",
+                "value": 10
+              }
+            },
+            "saved": true,
+            "selected": "B3"
+          },
+          "params": {
+            "expected_total": 10,
+            "first_cell": "B1",
+            "first_value": 4,
+            "result_cell": "B3",
+            "second_cell": "B2",
+            "second_value": 6,
+            "source_range": "B1:B2"
+          },
+          "passed": true,
+          "reason": "verified",
+          "step_evidence": [
+            {
+              "action": {
+                "args": {
+                  "cell": "B1"
+                },
+                "kind": "select_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {},
+                "saved": false,
+                "selected": "B1"
+              },
+              "step_index": 0,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "text": 4
+                },
+                "kind": "type_text"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  }
+                },
+                "saved": false,
+                "selected": "B1"
+              },
+              "step_index": 1,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "cell": "B2"
+                },
+                "kind": "select_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  }
+                },
+                "saved": false,
+                "selected": "B2"
+              },
+              "step_index": 2,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "text": 6
+                },
+                "kind": "type_text"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  },
+                  "B2": {
+                    "value": 6
+                  }
+                },
+                "saved": false,
+                "selected": "B2"
+              },
+              "step_index": 3,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "cell": "B3"
+                },
+                "kind": "select_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  },
+                  "B2": {
+                    "value": 6
+                  }
+                },
+                "saved": false,
+                "selected": "B3"
+              },
+              "step_index": 4,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "expression": "=SUM(B1:B2)"
+                },
+                "kind": "enter_formula"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  },
+                  "B2": {
+                    "value": 6
+                  },
+                  "B3": {
+                    "formula": "=SUM(B1:B2)",
+                    "value": 10
+                  }
+                },
+                "saved": false,
+                "selected": "B3"
+              },
+              "step_index": 5,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "cell": "B3",
+                  "style": "currency"
+                },
+                "kind": "format_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  },
+                  "B2": {
+                    "value": 6
+                  },
+                  "B3": {
+                    "format": "currency",
+                    "formula": "=SUM(B1:B2)",
+                    "value": 10
+                  }
+                },
+                "saved": false,
+                "selected": "B3"
+              },
+              "step_index": 6,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {},
+                "kind": "save"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  },
+                  "B2": {
+                    "value": 6
+                  },
+                  "B3": {
+                    "format": "currency",
+                    "formula": "=SUM(B1:B2)",
+                    "value": 10
+                  }
+                },
+                "saved": true,
+                "selected": "B3"
+              },
+              "step_index": 7,
+              "success": true
+            }
+          ],
+          "steps": [
+            {
+              "action": {
+                "args": {
+                  "cell": "B1"
+                },
+                "kind": "select_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {},
+                "saved": false,
+                "selected": "B1"
+              },
+              "step_index": 0,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "text": 4
+                },
+                "kind": "type_text"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  }
+                },
+                "saved": false,
+                "selected": "B1"
+              },
+              "step_index": 1,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "cell": "B2"
+                },
+                "kind": "select_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  }
+                },
+                "saved": false,
+                "selected": "B2"
+              },
+              "step_index": 2,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "text": 6
+                },
+                "kind": "type_text"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  },
+                  "B2": {
+                    "value": 6
+                  }
+                },
+                "saved": false,
+                "selected": "B2"
+              },
+              "step_index": 3,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "cell": "B3"
+                },
+                "kind": "select_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  },
+                  "B2": {
+                    "value": 6
+                  }
+                },
+                "saved": false,
+                "selected": "B3"
+              },
+              "step_index": 4,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "expression": "=SUM(B1:B2)"
+                },
+                "kind": "enter_formula"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  },
+                  "B2": {
+                    "value": 6
+                  },
+                  "B3": {
+                    "formula": "=SUM(B1:B2)",
+                    "value": 10
+                  }
+                },
+                "saved": false,
+                "selected": "B3"
+              },
+              "step_index": 5,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "cell": "B3",
+                  "style": "currency"
+                },
+                "kind": "format_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  },
+                  "B2": {
+                    "value": 6
+                  },
+                  "B3": {
+                    "format": "currency",
+                    "formula": "=SUM(B1:B2)",
+                    "value": 10
+                  }
+                },
+                "saved": false,
+                "selected": "B3"
+              },
+              "step_index": 6,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {},
+                "kind": "save"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  },
+                  "B2": {
+                    "value": 6
+                  },
+                  "B3": {
+                    "format": "currency",
+                    "formula": "=SUM(B1:B2)",
+                    "value": 10
+                  }
+                },
+                "saved": true,
+                "selected": "B3"
+              },
+              "step_index": 7,
+              "success": true
+            }
+          ]
+        },
+        {
+          "case_id": "verify-sum-02",
+          "failure_reason": "",
+          "final_state": {
+            "cells": {
+              "D4": {
+                "value": 11
+              },
+              "D5": {
+                "value": 14
+              },
+              "D6": {
+                "format": "currency",
+                "formula": "=SUM(D4:D5)",
+                "value": 25
+              }
+            },
+            "saved": true,
+            "selected": "D6"
+          },
+          "params": {
+            "expected_total": 25,
+            "first_cell": "D4",
+            "first_value": 11,
+            "result_cell": "D6",
+            "second_cell": "D5",
+            "second_value": 14,
+            "source_range": "D4:D5"
+          },
+          "passed": true,
+          "reason": "verified",
+          "step_evidence": [
+            {
+              "action": {
+                "args": {
+                  "cell": "D4"
+                },
+                "kind": "select_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {},
+                "saved": false,
+                "selected": "D4"
+              },
+              "step_index": 0,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "text": 11
+                },
+                "kind": "type_text"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  }
+                },
+                "saved": false,
+                "selected": "D4"
+              },
+              "step_index": 1,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "cell": "D5"
+                },
+                "kind": "select_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  }
+                },
+                "saved": false,
+                "selected": "D5"
+              },
+              "step_index": 2,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "text": 14
+                },
+                "kind": "type_text"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  },
+                  "D5": {
+                    "value": 14
+                  }
+                },
+                "saved": false,
+                "selected": "D5"
+              },
+              "step_index": 3,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "cell": "D6"
+                },
+                "kind": "select_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  },
+                  "D5": {
+                    "value": 14
+                  }
+                },
+                "saved": false,
+                "selected": "D6"
+              },
+              "step_index": 4,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "expression": "=SUM(D4:D5)"
+                },
+                "kind": "enter_formula"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  },
+                  "D5": {
+                    "value": 14
+                  },
+                  "D6": {
+                    "formula": "=SUM(D4:D5)",
+                    "value": 25
+                  }
+                },
+                "saved": false,
+                "selected": "D6"
+              },
+              "step_index": 5,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "cell": "D6",
+                  "style": "currency"
+                },
+                "kind": "format_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  },
+                  "D5": {
+                    "value": 14
+                  },
+                  "D6": {
+                    "format": "currency",
+                    "formula": "=SUM(D4:D5)",
+                    "value": 25
+                  }
+                },
+                "saved": false,
+                "selected": "D6"
+              },
+              "step_index": 6,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {},
+                "kind": "save"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  },
+                  "D5": {
+                    "value": 14
+                  },
+                  "D6": {
+                    "format": "currency",
+                    "formula": "=SUM(D4:D5)",
+                    "value": 25
+                  }
+                },
+                "saved": true,
+                "selected": "D6"
+              },
+              "step_index": 7,
+              "success": true
+            }
+          ],
+          "steps": [
+            {
+              "action": {
+                "args": {
+                  "cell": "D4"
+                },
+                "kind": "select_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {},
+                "saved": false,
+                "selected": "D4"
+              },
+              "step_index": 0,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "text": 11
+                },
+                "kind": "type_text"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  }
+                },
+                "saved": false,
+                "selected": "D4"
+              },
+              "step_index": 1,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "cell": "D5"
+                },
+                "kind": "select_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  }
+                },
+                "saved": false,
+                "selected": "D5"
+              },
+              "step_index": 2,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "text": 14
+                },
+                "kind": "type_text"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  },
+                  "D5": {
+                    "value": 14
+                  }
+                },
+                "saved": false,
+                "selected": "D5"
+              },
+              "step_index": 3,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "cell": "D6"
+                },
+                "kind": "select_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  },
+                  "D5": {
+                    "value": 14
+                  }
+                },
+                "saved": false,
+                "selected": "D6"
+              },
+              "step_index": 4,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "expression": "=SUM(D4:D5)"
+                },
+                "kind": "enter_formula"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  },
+                  "D5": {
+                    "value": 14
+                  },
+                  "D6": {
+                    "formula": "=SUM(D4:D5)",
+                    "value": 25
+                  }
+                },
+                "saved": false,
+                "selected": "D6"
+              },
+              "step_index": 5,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "cell": "D6",
+                  "style": "currency"
+                },
+                "kind": "format_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  },
+                  "D5": {
+                    "value": 14
+                  },
+                  "D6": {
+                    "format": "currency",
+                    "formula": "=SUM(D4:D5)",
+                    "value": 25
+                  }
+                },
+                "saved": false,
+                "selected": "D6"
+              },
+              "step_index": 6,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {},
+                "kind": "save"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  },
+                  "D5": {
+                    "value": 14
+                  },
+                  "D6": {
+                    "format": "currency",
+                    "formula": "=SUM(D4:D5)",
+                    "value": 25
+                  }
+                },
+                "saved": true,
+                "selected": "D6"
+              },
+              "step_index": 7,
+              "success": true
+            }
+          ]
+        }
+      ],
+      "passed": 2,
+      "skill_id": "enter-sum-0aa2a5d3ef6c",
+      "total": 2,
+      "verified": true
+    },
+    {
+      "case_results": [
+        {
+          "case_id": "verify-sum-01",
+          "failure_reason": "end-state mismatch: state.cells.B3.value expected 10, got 'SUM(B1:B2)'",
+          "final_state": {
+            "cells": {
+              "B1": {
+                "value": 4
+              },
+              "B2": {
+                "value": 6
+              },
+              "B3": {
+                "format": "currency",
+                "value": "SUM(B1:B2)"
+              }
+            },
+            "saved": true,
+            "selected": "B3"
+          },
+          "params": {
+            "expected_total": 10,
+            "first_cell": "B1",
+            "first_value": 4,
+            "result_cell": "B3",
+            "second_cell": "B2",
+            "second_value": 6,
+            "source_range": "B1:B2"
+          },
+          "passed": false,
+          "reason": "end-state mismatch: state.cells.B3.value expected 10, got 'SUM(B1:B2)'",
+          "step_evidence": [
+            {
+              "action": {
+                "args": {
+                  "cell": "B1"
+                },
+                "kind": "select_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {},
+                "saved": false,
+                "selected": "B1"
+              },
+              "step_index": 0,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "text": 4
+                },
+                "kind": "type_text"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  }
+                },
+                "saved": false,
+                "selected": "B1"
+              },
+              "step_index": 1,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "cell": "B2"
+                },
+                "kind": "select_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  }
+                },
+                "saved": false,
+                "selected": "B2"
+              },
+              "step_index": 2,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "text": 6
+                },
+                "kind": "type_text"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  },
+                  "B2": {
+                    "value": 6
+                  }
+                },
+                "saved": false,
+                "selected": "B2"
+              },
+              "step_index": 3,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "cell": "B3"
+                },
+                "kind": "select_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  },
+                  "B2": {
+                    "value": 6
+                  }
+                },
+                "saved": false,
+                "selected": "B3"
+              },
+              "step_index": 4,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "text": "SUM(B1:B2)"
+                },
+                "kind": "type_text"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  },
+                  "B2": {
+                    "value": 6
+                  },
+                  "B3": {
+                    "value": "SUM(B1:B2)"
+                  }
+                },
+                "saved": false,
+                "selected": "B3"
+              },
+              "step_index": 5,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "cell": "B3",
+                  "style": "currency"
+                },
+                "kind": "format_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  },
+                  "B2": {
+                    "value": 6
+                  },
+                  "B3": {
+                    "format": "currency",
+                    "value": "SUM(B1:B2)"
+                  }
+                },
+                "saved": false,
+                "selected": "B3"
+              },
+              "step_index": 6,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {},
+                "kind": "save"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  },
+                  "B2": {
+                    "value": 6
+                  },
+                  "B3": {
+                    "format": "currency",
+                    "value": "SUM(B1:B2)"
+                  }
+                },
+                "saved": true,
+                "selected": "B3"
+              },
+              "step_index": 7,
+              "success": true
+            }
+          ],
+          "steps": [
+            {
+              "action": {
+                "args": {
+                  "cell": "B1"
+                },
+                "kind": "select_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {},
+                "saved": false,
+                "selected": "B1"
+              },
+              "step_index": 0,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "text": 4
+                },
+                "kind": "type_text"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  }
+                },
+                "saved": false,
+                "selected": "B1"
+              },
+              "step_index": 1,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "cell": "B2"
+                },
+                "kind": "select_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  }
+                },
+                "saved": false,
+                "selected": "B2"
+              },
+              "step_index": 2,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "text": 6
+                },
+                "kind": "type_text"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  },
+                  "B2": {
+                    "value": 6
+                  }
+                },
+                "saved": false,
+                "selected": "B2"
+              },
+              "step_index": 3,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "cell": "B3"
+                },
+                "kind": "select_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  },
+                  "B2": {
+                    "value": 6
+                  }
+                },
+                "saved": false,
+                "selected": "B3"
+              },
+              "step_index": 4,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "text": "SUM(B1:B2)"
+                },
+                "kind": "type_text"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  },
+                  "B2": {
+                    "value": 6
+                  },
+                  "B3": {
+                    "value": "SUM(B1:B2)"
+                  }
+                },
+                "saved": false,
+                "selected": "B3"
+              },
+              "step_index": 5,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "cell": "B3",
+                  "style": "currency"
+                },
+                "kind": "format_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  },
+                  "B2": {
+                    "value": 6
+                  },
+                  "B3": {
+                    "format": "currency",
+                    "value": "SUM(B1:B2)"
+                  }
+                },
+                "saved": false,
+                "selected": "B3"
+              },
+              "step_index": 6,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {},
+                "kind": "save"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "B1": {
+                    "value": 4
+                  },
+                  "B2": {
+                    "value": 6
+                  },
+                  "B3": {
+                    "format": "currency",
+                    "value": "SUM(B1:B2)"
+                  }
+                },
+                "saved": true,
+                "selected": "B3"
+              },
+              "step_index": 7,
+              "success": true
+            }
+          ]
+        },
+        {
+          "case_id": "verify-sum-02",
+          "failure_reason": "end-state mismatch: state.cells.D6.value expected 25, got 'SUM(D4:D5)'",
+          "final_state": {
+            "cells": {
+              "D4": {
+                "value": 11
+              },
+              "D5": {
+                "value": 14
+              },
+              "D6": {
+                "format": "currency",
+                "value": "SUM(D4:D5)"
+              }
+            },
+            "saved": true,
+            "selected": "D6"
+          },
+          "params": {
+            "expected_total": 25,
+            "first_cell": "D4",
+            "first_value": 11,
+            "result_cell": "D6",
+            "second_cell": "D5",
+            "second_value": 14,
+            "source_range": "D4:D5"
+          },
+          "passed": false,
+          "reason": "end-state mismatch: state.cells.D6.value expected 25, got 'SUM(D4:D5)'",
+          "step_evidence": [
+            {
+              "action": {
+                "args": {
+                  "cell": "D4"
+                },
+                "kind": "select_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {},
+                "saved": false,
+                "selected": "D4"
+              },
+              "step_index": 0,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "text": 11
+                },
+                "kind": "type_text"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  }
+                },
+                "saved": false,
+                "selected": "D4"
+              },
+              "step_index": 1,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "cell": "D5"
+                },
+                "kind": "select_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  }
+                },
+                "saved": false,
+                "selected": "D5"
+              },
+              "step_index": 2,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "text": 14
+                },
+                "kind": "type_text"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  },
+                  "D5": {
+                    "value": 14
+                  }
+                },
+                "saved": false,
+                "selected": "D5"
+              },
+              "step_index": 3,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "cell": "D6"
+                },
+                "kind": "select_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  },
+                  "D5": {
+                    "value": 14
+                  }
+                },
+                "saved": false,
+                "selected": "D6"
+              },
+              "step_index": 4,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "text": "SUM(D4:D5)"
+                },
+                "kind": "type_text"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  },
+                  "D5": {
+                    "value": 14
+                  },
+                  "D6": {
+                    "value": "SUM(D4:D5)"
+                  }
+                },
+                "saved": false,
+                "selected": "D6"
+              },
+              "step_index": 5,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "cell": "D6",
+                  "style": "currency"
+                },
+                "kind": "format_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  },
+                  "D5": {
+                    "value": 14
+                  },
+                  "D6": {
+                    "format": "currency",
+                    "value": "SUM(D4:D5)"
+                  }
+                },
+                "saved": false,
+                "selected": "D6"
+              },
+              "step_index": 6,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {},
+                "kind": "save"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  },
+                  "D5": {
+                    "value": 14
+                  },
+                  "D6": {
+                    "format": "currency",
+                    "value": "SUM(D4:D5)"
+                  }
+                },
+                "saved": true,
+                "selected": "D6"
+              },
+              "step_index": 7,
+              "success": true
+            }
+          ],
+          "steps": [
+            {
+              "action": {
+                "args": {
+                  "cell": "D4"
+                },
+                "kind": "select_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {},
+                "saved": false,
+                "selected": "D4"
+              },
+              "step_index": 0,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "text": 11
+                },
+                "kind": "type_text"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  }
+                },
+                "saved": false,
+                "selected": "D4"
+              },
+              "step_index": 1,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "cell": "D5"
+                },
+                "kind": "select_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  }
+                },
+                "saved": false,
+                "selected": "D5"
+              },
+              "step_index": 2,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "text": 14
+                },
+                "kind": "type_text"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  },
+                  "D5": {
+                    "value": 14
+                  }
+                },
+                "saved": false,
+                "selected": "D5"
+              },
+              "step_index": 3,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "cell": "D6"
+                },
+                "kind": "select_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  },
+                  "D5": {
+                    "value": 14
+                  }
+                },
+                "saved": false,
+                "selected": "D6"
+              },
+              "step_index": 4,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "text": "SUM(D4:D5)"
+                },
+                "kind": "type_text"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  },
+                  "D5": {
+                    "value": 14
+                  },
+                  "D6": {
+                    "value": "SUM(D4:D5)"
+                  }
+                },
+                "saved": false,
+                "selected": "D6"
+              },
+              "step_index": 5,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {
+                  "cell": "D6",
+                  "style": "currency"
+                },
+                "kind": "format_cell"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  },
+                  "D5": {
+                    "value": 14
+                  },
+                  "D6": {
+                    "format": "currency",
+                    "value": "SUM(D4:D5)"
+                  }
+                },
+                "saved": false,
+                "selected": "D6"
+              },
+              "step_index": 6,
+              "success": true
+            },
+            {
+              "action": {
+                "args": {},
+                "kind": "save"
+              },
+              "error": "",
+              "state": {
+                "cells": {
+                  "D4": {
+                    "value": 11
+                  },
+                  "D5": {
+                    "value": 14
+                  },
+                  "D6": {
+                    "format": "currency",
+                    "value": "SUM(D4:D5)"
+                  }
+                },
+                "saved": true,
+                "selected": "D6"
+              },
+              "step_index": 7,
+              "success": true
+            }
+          ]
+        }
+      ],
+      "passed": 0,
+      "skill_id": "enter-sum-a5af7d9c39d1",
+      "total": 2,
+      "verified": false
+    }
+  ],
+  "summary": {
+    "candidate_count": 2,
+    "deduplicated_count": 0,
+    "published_unique_count": 1,
+    "rejected_count": 1,
+    "verified_candidate_count": 1
+  }
+}

@@ -1,0 +1,290 @@
+[
+  {
+    "app": "minicalc",
+    "description": "Enter two numbers, calculate their SUM, format the result as currency, and save.",
+    "expected": {
+      "cells": {
+        "{{first_cell}}": {
+          "value": "{{first_value}}"
+        },
+        "{{result_cell}}": {
+          "format": "currency",
+          "value": "{{expected_total}}"
+        },
+        "{{second_cell}}": {
+          "value": "{{second_value}}"
+        }
+      },
+      "saved": true
+    },
+    "fingerprint": "0aa2a5d3ef6c04cc40a8a35181f79e480e9a8788d599f5ba26b85ffaa20b653e",
+    "id": "enter-sum-0aa2a5d3ef6c",
+    "name": "Enter Sum",
+    "parameters": {
+      "expected_total": {
+        "examples": [
+          30,
+          15
+        ],
+        "required": true,
+        "type": "integer"
+      },
+      "first_cell": {
+        "examples": [
+          "A1",
+          "C2"
+        ],
+        "required": true,
+        "type": "string"
+      },
+      "first_value": {
+        "examples": [
+          10,
+          7
+        ],
+        "required": true,
+        "type": "integer"
+      },
+      "result_cell": {
+        "examples": [
+          "A3",
+          "C4"
+        ],
+        "required": true,
+        "type": "string"
+      },
+      "second_cell": {
+        "examples": [
+          "A2",
+          "C3"
+        ],
+        "required": true,
+        "type": "string"
+      },
+      "second_value": {
+        "examples": [
+          20,
+          8
+        ],
+        "required": true,
+        "type": "integer"
+      },
+      "source_range": {
+        "examples": [
+          "A1:A2",
+          "C2:C3"
+        ],
+        "required": true,
+        "type": "string"
+      }
+    },
+    "pass_rate": 0.0,
+    "preconditions": {
+      "saved": false
+    },
+    "source_trace_ids": [
+      "tutorial-current-01",
+      "tutorial-current-02"
+    ],
+    "steps": [
+      {
+        "args": {
+          "cell": "{{first_cell}}"
+        },
+        "kind": "select_cell"
+      },
+      {
+        "args": {
+          "text": "{{first_value}}"
+        },
+        "kind": "type_text"
+      },
+      {
+        "args": {
+          "cell": "{{second_cell}}"
+        },
+        "kind": "select_cell"
+      },
+      {
+        "args": {
+          "text": "{{second_value}}"
+        },
+        "kind": "type_text"
+      },
+      {
+        "args": {
+          "cell": "{{result_cell}}"
+        },
+        "kind": "select_cell"
+      },
+      {
+        "args": {
+          "expression": "=SUM({{source_range}})"
+        },
+        "kind": "enter_formula"
+      },
+      {
+        "args": {
+          "cell": "{{result_cell}}",
+          "style": "currency"
+        },
+        "kind": "format_cell"
+      },
+      {
+        "args": {},
+        "kind": "save"
+      }
+    ],
+    "task": "enter_sum",
+    "variant": "current",
+    "verified": false
+  },
+  {
+    "app": "minicalc",
+    "description": "Enter two numbers, calculate their SUM, format the result as currency, and save.",
+    "expected": {
+      "cells": {
+        "{{first_cell}}": {
+          "value": "{{first_value}}"
+        },
+        "{{result_cell}}": {
+          "format": "currency",
+          "value": "{{expected_total}}"
+        },
+        "{{second_cell}}": {
+          "value": "{{second_value}}"
+        }
+      },
+      "saved": true
+    },
+    "fingerprint": "a5af7d9c39d1353552a72ae6e2568bb251e925014d6f9cd5e827a0de21e531f6",
+    "id": "enter-sum-a5af7d9c39d1",
+    "name": "Enter Sum",
+    "parameters": {
+      "expected_total": {
+        "examples": [
+          30,
+          15,
+          12
+        ],
+        "required": true,
+        "type": "integer"
+      },
+      "first_cell": {
+        "examples": [
+          "A1",
+          "C2",
+          "E4"
+        ],
+        "required": true,
+        "type": "string"
+      },
+      "first_value": {
+        "examples": [
+          10,
+          7,
+          3
+        ],
+        "required": true,
+        "type": "integer"
+      },
+      "result_cell": {
+        "examples": [
+          "A3",
+          "C4",
+          "E6"
+        ],
+        "required": true,
+        "type": "string"
+      },
+      "second_cell": {
+        "examples": [
+          "A2",
+          "C3",
+          "E5"
+        ],
+        "required": true,
+        "type": "string"
+      },
+      "second_value": {
+        "examples": [
+          20,
+          8,
+          9
+        ],
+        "required": true,
+        "type": "integer"
+      },
+      "source_range": {
+        "examples": [
+          "A1:A2",
+          "C2:C3",
+          "E4:E5"
+        ],
+        "required": true,
+        "type": "string"
+      }
+    },
+    "pass_rate": 0.0,
+    "preconditions": {
+      "saved": false
+    },
+    "source_trace_ids": [
+      "tutorial-legacy-01",
+      "tutorial-legacy-02",
+      "tutorial-legacy-03"
+    ],
+    "steps": [
+      {
+        "args": {
+          "cell": "{{first_cell}}"
+        },
+        "kind": "select_cell"
+      },
+      {
+        "args": {
+          "text": "{{first_value}}"
+        },
+        "kind": "type_text"
+      },
+      {
+        "args": {
+          "cell": "{{second_cell}}"
+        },
+        "kind": "select_cell"
+      },
+      {
+        "args": {
+          "text": "{{second_value}}"
+        },
+        "kind": "type_text"
+      },
+      {
+        "args": {
+          "cell": "{{result_cell}}"
+        },
+        "kind": "select_cell"
+      },
+      {
+        "args": {
+          "text": "SUM({{source_range}})"
+        },
+        "kind": "type_text"
+      },
+      {
+        "args": {
+          "cell": "{{result_cell}}",
+          "style": "currency"
+        },
+        "kind": "format_cell"
+      },
+      {
+        "args": {},
+        "kind": "save"
+      }
+    ],
+    "task": "enter_sum",
+    "variant": "legacy",
+    "verified": false
+  }
+]

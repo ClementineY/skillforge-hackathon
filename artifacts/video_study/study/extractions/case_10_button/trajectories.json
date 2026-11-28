@@ -1,0 +1,36 @@
+[
+  {
+    "app": "screen-video",
+    "description": "User searched for 'Holo' in the MiniSearch box and viewed results.",
+    "expected": {},
+    "id": "video-synthetic_search_holo",
+    "inputs": {
+      "query": "Holo",
+      "submit_method": "button"
+    },
+    "preconditions": {},
+    "steps": [
+      {
+        "args": {
+          "x": 175,
+          "y": 124
+        },
+        "kind": "click"
+      },
+      {
+        "args": {
+          "text": "Holo"
+        },
+        "kind": "type_text"
+      },
+      {
+        "args": {
+          "key": "Enter"
+        },
+        "kind": "press_key"
+      }
+    ],
+    "task": "synthetic_search",
+    "variant": "holo-video-v1"
+  }
+]

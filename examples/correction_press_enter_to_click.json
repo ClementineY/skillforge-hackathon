@@ -1,0 +1,15 @@
+{
+  "step_index": 2,
+  "error_class": "enter_key_not_submitted",
+  "observed_step": {
+    "kind": "press_key",
+    "args": {"key": "Enter"}
+  },
+  "corrected_steps": [
+    {
+      "kind": "click",
+      "args": {"x": 507, "y": 106, "target": "Search button"}
+    }
+  ],
+  "correction_source": "human-demonstration"
+}

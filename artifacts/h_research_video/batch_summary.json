@@ -1,0 +1,55 @@
+{
+  "completed_results": 4,
+  "local_errors": [],
+  "requested": 4,
+  "results": [
+    {
+      "action_count": 14,
+      "agent_view_url": "https://platform.hcompany.ai/agents/sessions/cfe12a76-161c-40ed-b4b2-bfb537c88d6b",
+      "artifact_dir": "artifacts/h_research_video/sessions/01",
+      "batch_index": 1,
+      "outcome": "success",
+      "session_id": "cfe12a76-161c-40ed-b4b2-bfb537c88d6b",
+      "status": "completed",
+      "steps": 8,
+      "task_key": "research_lightweight_extraction",
+      "variant": "h-web-scraper-flash"
+    },
+    {
+      "action_count": 0,
+      "agent_view_url": "https://platform.hcompany.ai/agents/sessions/f47f06e3-1943-4960-85e2-89b0a6aed317",
+      "artifact_dir": "artifacts/h_research_video/sessions/02",
+      "batch_index": 2,
+      "outcome": "success",
+      "session_id": "f47f06e3-1943-4960-85e2-89b0a6aed317",
+      "status": "idle",
+      "steps": 1,
+      "task_key": "research_synthetic_eval",
+      "variant": "h-web-scraper-flash"
+    },
+    {
+      "action_count": 2,
+      "agent_view_url": "https://platform.hcompany.ai/agents/sessions/8c8ca855-1f9d-47a9-9bfa-a00518338d0e",
+      "artifact_dir": "artifacts/h_research_video/sessions/03",
+      "batch_index": 3,
+      "outcome": "success",
+      "session_id": "8c8ca855-1f9d-47a9-9bfa-a00518338d0e",
+      "status": "idle",
+      "steps": 3,
+      "task_key": "research_correction_memory",
+      "variant": "h-web-scraper-flash"
+    },
+    {
+      "action_count": 14,
+      "agent_view_url": "https://platform.hcompany.ai/agents/sessions/0db80baf-17b2-4319-9d17-ef18da2c746e",
+      "artifact_dir": "artifacts/h_research_video/sessions/04",
+      "batch_index": 4,
+      "outcome": "success",
+      "session_id": "0db80baf-17b2-4319-9d17-ef18da2c746e",
+      "status": "completed",
+      "steps": 9,
+      "task_key": "research_video2action_reuse",
+      "variant": "h-web-scraper-flash"
+    }
+  ]
+}

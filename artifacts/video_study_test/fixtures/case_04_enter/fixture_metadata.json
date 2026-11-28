@@ -1,0 +1,20 @@
+{
+  "video": "artifacts/video_study_test/fixtures/case_04_enter/synthetic_search_gpu.mp4",
+  "ground_truth": "artifacts/video_study_test/fixtures/case_04_enter/ground_truth.json",
+  "width": 640,
+  "height": 360,
+  "fps": 5.0,
+  "duration_s": 4.42,
+  "query": "GPU",
+  "config": {
+    "query": "GPU",
+    "input_x": 110,
+    "input_y": 82,
+    "input_width": 380,
+    "cursor_start_x": 520,
+    "cursor_start_y": 250,
+    "typing_interval_s": 0.36,
+    "submit_method": "enter"
+  },
+  "scope": "controlled synthetic clean-screen fixture, not a realism benchmark"
+}

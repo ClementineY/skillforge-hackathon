@@ -1,0 +1,20 @@
+{
+  "video": "artifacts/video_study/fixtures/case_03_enter/synthetic_search_osworld.mp4",
+  "ground_truth": "artifacts/video_study/fixtures/case_03_enter/ground_truth.json",
+  "width": 640,
+  "height": 360,
+  "fps": 5.0,
+  "duration_s": 5.720000000000001,
+  "query": "OSWorld",
+  "config": {
+    "query": "OSWorld",
+    "input_x": 58,
+    "input_y": 104,
+    "input_width": 380,
+    "cursor_start_x": 430,
+    "cursor_start_y": 310,
+    "typing_interval_s": 0.34,
+    "submit_method": "enter"
+  },
+  "scope": "controlled synthetic clean-screen fixture, not a realism benchmark"
+}

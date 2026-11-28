@@ -1,0 +1,48 @@
+[
+  {
+    "id": "verify-sum-01",
+    "app": "minicalc",
+    "task": "enter_sum",
+    "params": {
+      "first_cell": "B1",
+      "second_cell": "B2",
+      "result_cell": "B3",
+      "first_value": 4,
+      "second_value": 6,
+      "source_range": "B1:B2",
+      "expected_total": 10
+    },
+    "initial_state": {"cells": {}, "selected": null, "saved": false},
+    "expected": {
+      "cells": {
+        "B1": {"value": 4},
+        "B2": {"value": 6},
+        "B3": {"value": 10, "format": "currency"}
+      },
+      "saved": true
+    }
+  },
+  {
+    "id": "verify-sum-02",
+    "app": "minicalc",
+    "task": "enter_sum",
+    "params": {
+      "first_cell": "D4",
+      "second_cell": "D5",
+      "result_cell": "D6",
+      "first_value": 11,
+      "second_value": 14,
+      "source_range": "D4:D5",
+      "expected_total": 25
+    },
+    "initial_state": {"cells": {}, "selected": null, "saved": false},
+    "expected": {
+      "cells": {
+        "D4": {"value": 11},
+        "D5": {"value": 14},
+        "D6": {"value": 25, "format": "currency"}
+      },
+      "saved": true
+    }
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "kind": "click",
+    "args": {
+      "x": 152,
+      "y": 108,
+      "target": "search input"
+    },
+    "time": 1.22,
+    "window": [
+      1.18,
+      1.46
+    ]
+  },
+  {
+    "kind": "type_text",
+    "args": {
+      "text": "Calc",
+      "target": "search input"
+    },
+    "time": 1.82,
+    "window": [
+      1.52,
+      2.92
+    ]
+  },
+  {
+    "kind": "press_key",
+    "args": {
+      "key": "Enter"
+    },
+    "time": 3.17,
+    "window": [
+      3.12,
+      3.39
+    ]
+  }
+]

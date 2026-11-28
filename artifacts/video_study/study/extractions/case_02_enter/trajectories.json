@@ -1,0 +1,38 @@
+[
+  {
+    "app": "screen-video",
+    "description": "User searched for 'Debian' using the search field and submitted the query.",
+    "expected": {},
+    "id": "video-synthetic_search_debian",
+    "inputs": {
+      "query": "Debian",
+      "submit_method": "enter"
+    },
+    "preconditions": {},
+    "steps": [
+      {
+        "args": {
+          "x": 172,
+          "y": 104
+        },
+        "kind": "click"
+      },
+      {
+        "args": {
+          "target": "search input field",
+          "text": "Debian"
+        },
+        "kind": "type_text"
+      },
+      {
+        "args": {
+          "key": "Enter",
+          "target": "search input field"
+        },
+        "kind": "press_key"
+      }
+    ],
+    "task": "synthetic_search",
+    "variant": "holo-video-v1"
+  }
+]

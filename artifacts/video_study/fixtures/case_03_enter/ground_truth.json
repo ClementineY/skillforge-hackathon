@@ -1,0 +1,38 @@
+[
+  {
+    "kind": "click",
+    "args": {
+      "x": 138,
+      "y": 112,
+      "target": "search input"
+    },
+    "time": 1.22,
+    "window": [
+      1.18,
+      1.46
+    ]
+  },
+  {
+    "kind": "type_text",
+    "args": {
+      "text": "OSWorld",
+      "target": "search input"
+    },
+    "time": 1.86,
+    "window": [
+      1.52,
+      4.1000000000000005
+    ]
+  },
+  {
+    "kind": "press_key",
+    "args": {
+      "key": "Enter"
+    },
+    "time": 4.3500000000000005,
+    "window": [
+      4.300000000000001,
+      4.57
+    ]
+  }
+]

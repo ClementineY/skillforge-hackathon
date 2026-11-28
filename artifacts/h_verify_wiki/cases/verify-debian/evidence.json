@@ -1,0 +1,333 @@
+{
+  "action_count": 1,
+  "actions": [
+    {
+      "args": {
+        "element": "wikipedia search",
+        "enter": true,
+        "overwrite": true,
+        "text": "Debian"
+      },
+      "kind": "write"
+    }
+  ],
+  "agent_view_url": "https://platform.hcompany.ai/agents/sessions/cc58b93a-9a36-47f0-9cbd-6af181750401",
+  "answer": {
+    "title": "Debian"
+  },
+  "case_id": "verify-debian",
+  "events": [
+    {
+      "data": {},
+      "timestamp": "2026-11-28T15:01:12.370101Z",
+      "type": "RequestStartEvent"
+    },
+    {
+      "data": {
+        "status": "finished"
+      },
+      "timestamp": "2026-11-28T15:01:13.558141Z",
+      "type": "RequestStartDispatchedEvent"
+    },
+    {
+      "data": {},
+      "timestamp": "2026-11-28T15:01:16.676648Z",
+      "type": "AgentStartedEvent"
+    },
+    {
+      "data": {
+        "caller_id": "user",
+        "content": [
+          "Execute the following procedure contract exactly in the browser. Use the same environment actions in the same order, substituting the supplied parameter values. Do not add unrelated navigation or cleanup actions. After the procedure completes, answer with the requested structured fields using the final page as ground truth.\n\n{\n  \"parameters\": {\n    \"query\": \"Debian\"\n  },\n  \"steps\": [\n    {\n      \"args\": {\n        \"element\": \"wikipedia search\",\n        \"enter\": true,\n        \"overwrite\": true,\n        \"text\": \"Debian\"\n      },\n      \"kind\": \"write\"\n    }\n  ],\n  \"task\": \"wikipedia_search_title\"\n}"
+        ],
+        "kind": "message_event"
+      },
+      "timestamp": "2026-11-28T15:01:41.706481Z",
+      "type": "AgentEvent"
+    },
+    {
+      "data": {
+        "image": {
+          "media_type": "image/png",
+          "source": "https://agp.eu.hcompany.ai/api/v1/trajectories/cc58b93a-9a36-47f0-9cbd-6af181750401/resources/production-eu-agentplatfo-screenshotbucketv2f6e481-5gugybownpjc/cc58b93a-9a36-47f0-9cbd-6af181750401/screenshot-31259aee-4398-46bc-a4bb-047fa5cfb972.png",
+          "type": "url"
+        },
+        "kind": "observation_event",
+        "metadata": {
+          "current_tab": "0",
+          "cursor_position": [
+            0,
+            0
+          ],
+          "page_size": [
+            1200,
+            1046
+          ],
+          "scroll_position": [
+            0,
+            0
+          ],
+          "tabs": [
+            "0"
+          ],
+          "text": "",
+          "title": "Wikipedia",
+          "url": "https://www.wikipedia.org/",
+          "viewport_size": [
+            1200,
+            1200
+          ]
+        },
+        "text": null,
+        "type": "web"
+      },
+      "timestamp": "2026-11-28T15:01:43.138402Z",
+      "type": "AgentEvent"
+    },
+    {
+      "data": {
+        "content": "",
+        "kind": "policy_event",
+        "reasoning_content": "The procedure is simple: write \"Debian\" into the Wikipedia search box and press Enter. The search box is visible at the center of the page, around coordinates (500, 407).\n",
+        "tool_reqs": [
+          {
+            "args": {
+              "element": "Wikipedia search input box in the center of the page",
+              "enter": true,
+              "overwrite": true,
+              "text": "Debian",
+              "x": 0.472,
+              "y": 0.407
+            },
+            "id": "chatcmpl-tool-a04e2a1f4aae152d",
+            "tool_name": "write"
+          }
+        ],
+        "validation_errors": []
+      },
+      "timestamp": "2026-11-28T15:01:45.114823Z",
+      "type": "AgentEvent"
+    },
+    {
+      "data": {
+        "kind": "tool_result",
+        "output_artifact_path": null,
+        "result": null,
+        "tool_req": {
+          "args": {
+            "element": "Wikipedia search input box in the center of the page",
+            "enter": true,
+            "overwrite": true,
+            "text": "Debian",
+            "x": 0.472,
+            "y": 0.407
+          },
+          "id": "chatcmpl-tool-a04e2a1f4aae152d",
+          "tool_name": "write"
+        },
+        "truncated": false
+      },
+      "timestamp": "2026-11-28T15:01:46.443186Z",
+      "type": "AgentEvent"
+    },
+    {
+      "data": {
+        "metrics": {
+          "cost_per_model": [
+            {
+              "cached_tokens": 0,
+              "input_cost": 0.003756,
+              "input_tokens": 9390,
+              "name": "holo4-27b",
+              "output_cost": 0.00030000000000000003,
+              "output_tokens": 144,
+              "reasoning_cost": 0.000132,
+              "reasoning_tokens": 44,
+              "total_cost": 0.004188
+            }
+          ],
+          "input_cost": 0.003756,
+          "output_cost": 0.00030000000000000003,
+          "reasoning_cost": 0.000132,
+          "steps": 1,
+          "total_cost": 0.004188
+        }
+      },
+      "timestamp": "2026-11-28T15:01:46.589757Z",
+      "type": "MetricsUpdateEvent"
+    },
+    {
+      "data": {
+        "image": {
+          "media_type": "image/png",
+          "source": "https://agp.eu.hcompany.ai/api/v1/trajectories/cc58b93a-9a36-47f0-9cbd-6af181750401/resources/production-eu-agentplatfo-screenshotbucketv2f6e481-5gugybownpjc/cc58b93a-9a36-47f0-9cbd-6af181750401/screenshot-4d6bd137-d3e4-432c-9974-36c942354b29.png",
+          "type": "url"
+        },
+        "kind": "observation_event",
+        "metadata": {
+          "current_tab": "0",
+          "cursor_position": [
+            566,
+            488
+          ],
+          "page_size": [
+            1185,
+            42533
+          ],
+          "scroll_position": [
+            0,
+            0
+          ],
+          "tabs": [
+            "0"
+          ],
+          "text": "",
+          "title": "Debian - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Debian",
+          "viewport_size": [
+            1200,
+            1200
+          ]
+        },
+        "text": null,
+        "type": "web"
+      },
+      "timestamp": "2026-11-28T15:01:47.068541Z",
+      "type": "AgentEvent"
+    },
+    {
+      "data": {
+        "content": "",
+        "kind": "policy_event",
+        "reasoning_content": "The search was successful. The page navigated to https://en.wikipedia.org/wiki/Debian with the title \"Debian - Wikipedia\". The procedure is complete. Now I need to answer with the requested structured fields using the final page as ground truth.\n\nThe task is \"wikipedia_search_title\" - this likely asks for the title of the page that was reached. The page title is \"Debian - Wikipedia\" and the article title is \"Debian\".\n",
+        "tool_reqs": [
+          {
+            "args": {
+              "title": "Debian"
+            },
+            "id": "chatcmpl-tool-a45cd7fb61186972",
+            "tool_name": "answer"
+          }
+        ],
+        "validation_errors": []
+      },
+      "timestamp": "2026-11-28T15:01:49.556779Z",
+      "type": "AgentEvent"
+    },
+    {
+      "data": {
+        "kind": "tool_result",
+        "output_artifact_path": null,
+        "result": "Answer sent",
+        "tool_req": {
+          "args": {
+            "title": "Debian"
+          },
+          "id": "chatcmpl-tool-a45cd7fb61186972",
+          "tool_name": "answer"
+        },
+        "truncated": false
+      },
+      "timestamp": "2026-11-28T15:01:49.716588Z",
+      "type": "AgentEvent"
+    },
+    {
+      "data": {
+        "answer": {
+          "title": "Debian"
+        },
+        "kind": "answer_event",
+        "outcome": null
+      },
+      "timestamp": "2026-11-28T15:01:49.778935Z",
+      "type": "AgentEvent"
+    },
+    {
+      "data": {
+        "metrics": {
+          "cost_per_model": [
+            {
+              "cached_tokens": 8000,
+              "input_cost": 0.005325600000000001,
+              "input_tokens": 20514,
+              "name": "holo4-27b",
+              "output_cost": 0.000384,
+              "output_tokens": 266,
+              "reasoning_cost": 0.000414,
+              "reasoning_tokens": 138,
+              "total_cost": 0.006123600000000001
+            }
+          ],
+          "input_cost": 0.005325600000000001,
+          "output_cost": 0.000384,
+          "reasoning_cost": 0.000414,
+          "steps": 2,
+          "total_cost": 0.006123600000000001
+        }
+      },
+      "timestamp": "2026-11-28T15:01:49.860878Z",
+      "type": "MetricsUpdateEvent"
+    },
+    {
+      "data": {
+        "metrics": {
+          "cost_per_model": [
+            {
+              "cached_tokens": 8000,
+              "input_cost": 0.005325600000000001,
+              "input_tokens": 20514,
+              "name": "holo4-27b",
+              "output_cost": 0.000384,
+              "output_tokens": 266,
+              "reasoning_cost": 0.000414,
+              "reasoning_tokens": 138,
+              "total_cost": 0.006123600000000001
+            }
+          ],
+          "input_cost": 0.005325600000000001,
+          "output_cost": 0.000384,
+          "reasoning_cost": 0.000414,
+          "steps": 2,
+          "total_cost": 0.006123600000000001
+        }
+      },
+      "timestamp": "2026-11-28T15:01:49.933368Z",
+      "type": "MetricsUpdateEvent"
+    },
+    {
+      "data": {
+        "pending_approvals": null,
+        "pending_tool_calls": null,
+        "state": "idle"
+      },
+      "timestamp": "2026-11-28T15:01:50.032331Z",
+      "type": "ActiveStateChangeEvent"
+    },
+    {
+      "data": {
+        "reason": "finished"
+      },
+      "timestamp": "2026-11-28T15:01:51.308800Z",
+      "type": "AgentCompletionEvent"
+    }
+  ],
+  "expected_actions": [
+    {
+      "args": {
+        "element": "wikipedia search",
+        "enter": true,
+        "overwrite": true,
+        "text": "Debian"
+      },
+      "kind": "write"
+    }
+  ],
+  "expected_answer": {
+    "title": "Debian"
+  },
+  "failure_reasons": [],
+  "outcome": null,
+  "passed": true,
+  "session_id": "cc58b93a-9a36-47f0-9cbd-6af181750401",
+  "status": "completed"
+}

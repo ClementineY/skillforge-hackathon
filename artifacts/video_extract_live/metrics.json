@@ -1,0 +1,12 @@
+{
+  "action_type_accuracy": 1.0,
+  "click_accuracy_at_30px": 1.0,
+  "extra_actions": 0,
+  "ground_truth_action_count": 3,
+  "matched_actions": 3,
+  "mean_click_error_px": 0.0,
+  "mean_time_error_s": 0.48666666666666664,
+  "predicted_action_count": 3,
+  "temporal_accuracy_at_0.75s": 0.6666666666666666,
+  "total_actions": 3
+}

@@ -1,0 +1,20 @@
+{
+  "video": "artifacts/video_study_test/fixtures/case_05_enter/synthetic_search_video_action_extraction.mp4",
+  "ground_truth": "artifacts/video_study_test/fixtures/case_05_enter/ground_truth.json",
+  "width": 640,
+  "height": 360,
+  "fps": 5.0,
+  "duration_s": 8.4,
+  "query": "video action extraction",
+  "config": {
+    "query": "video action extraction",
+    "input_x": 74,
+    "input_y": 112,
+    "input_width": 410,
+    "cursor_start_x": 480,
+    "cursor_start_y": 315,
+    "typing_interval_s": 0.22,
+    "submit_method": "enter"
+  },
+  "scope": "controlled synthetic clean-screen fixture, not a realism benchmark"
+}

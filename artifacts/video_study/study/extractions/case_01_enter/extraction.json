@@ -1,0 +1,109 @@
+{
+  "canonical_actions": [
+    {
+      "args": {
+        "x": 150,
+        "y": 94
+      },
+      "kind": "click"
+    },
+    {
+      "args": {
+        "text": "Linu"
+      },
+      "kind": "type_text"
+    },
+    {
+      "args": {
+        "key": "Enter"
+      },
+      "kind": "press_key"
+    }
+  ],
+  "dimensions": {
+    "height": 360,
+    "width": 640
+  },
+  "extraction": {
+    "actions": [
+      {
+        "args": {
+          "coordinate_source": "highlighted_cursor",
+          "x": 150,
+          "y": 94
+        },
+        "confidence": 0.9,
+        "end_time": 1.4,
+        "evidence": "Cursor moved to search field and field became focused with orange border",
+        "evidence_details": {
+          "cursor_grounding_time": 1.4
+        },
+        "kind": "click",
+        "start_time": 0.0
+      },
+      {
+        "args": {
+          "text": "Linu",
+          "x": 96,
+          "y": 34
+        },
+        "confidence": 0.9,
+        "end_time": 2.6,
+        "evidence": "Text 'Linu' appears in the focused search field",
+        "kind": "type_text",
+        "start_time": 1.4
+      },
+      {
+        "args": {
+          "key": "Enter"
+        },
+        "confidence": 0.85,
+        "end_time": 3.8,
+        "evidence": "Search results page appears after text entry with cursor remaining in field",
+        "kind": "press_key",
+        "start_time": 2.6
+      }
+    ],
+    "coordinate_normalization": "normalized_to_pixels",
+    "cursor_grounded_clicks": 1,
+    "task_summary": "User searched for 'Linux' in the MiniSearch field and viewed the results.",
+    "warnings": [
+      "Text appears as 'Linu' in frame but results show 'Linux' - likely completed typing not captured"
+    ]
+  },
+  "fps": 5.0,
+  "keyframes": [
+    {
+      "index": 0,
+      "path": "artifacts/video_study/study/extractions/case_01_enter/keyframes/keyframe_1_0.00s.png",
+      "timestamp": 0.0
+    },
+    {
+      "index": 7,
+      "path": "artifacts/video_study/study/extractions/case_01_enter/keyframes/keyframe_2_1.40s.png",
+      "timestamp": 1.4
+    },
+    {
+      "index": 13,
+      "path": "artifacts/video_study/study/extractions/case_01_enter/keyframes/keyframe_3_2.60s.png",
+      "timestamp": 2.6
+    },
+    {
+      "index": 19,
+      "path": "artifacts/video_study/study/extractions/case_01_enter/keyframes/keyframe_4_3.80s.png",
+      "timestamp": 3.8
+    },
+    {
+      "index": 24,
+      "path": "artifacts/video_study/study/extractions/case_01_enter/keyframes/keyframe_5_4.80s.png",
+      "timestamp": 4.8
+    }
+  ],
+  "limitations": [
+    "clean screen recordings only",
+    "semantic actions are inferred by Holo vision rather than direct input-event logging",
+    "jump cuts, zooms, hidden cursors, and dense motion are out of scope for this proof of concept"
+  ],
+  "sampled_frame_count": 25,
+  "video": "/home/ubuntu/repos/computer-use-agent/artifacts/video_study/fixtures/case_01_enter/synthetic_search_linux.mp4"
+}

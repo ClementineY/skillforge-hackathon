@@ -1,0 +1,113 @@
+{
+  "canonical_actions": [
+    {
+      "args": {
+        "x": 138,
+        "y": 112
+      },
+      "kind": "click"
+    },
+    {
+      "args": {
+        "target": "search input field",
+        "text": "OSWorld"
+      },
+      "kind": "type_text"
+    },
+    {
+      "args": {
+        "key": "Enter",
+        "target": "search input field"
+      },
+      "kind": "press_key"
+    }
+  ],
+  "dimensions": {
+    "height": 360,
+    "width": 640
+  },
+  "extraction": {
+    "actions": [
+      {
+        "args": {
+          "coordinate_source": "highlighted_cursor",
+          "x": 138,
+          "y": 112
+        },
+        "confidence": 0.9,
+        "end_time": 1.4,
+        "evidence": "Cursor moved to search box and box became highlighted, indicating a click to focus the field.",
+        "evidence_details": {
+          "cursor_grounding_time": 1.4
+        },
+        "kind": "click",
+        "start_time": 0.0
+      },
+      {
+        "args": {
+          "target": "search input field",
+          "text": "OSWorld",
+          "x": 138,
+          "y": 112
+        },
+        "confidence": 0.9,
+        "end_time": 3.0,
+        "evidence": "Text 'OSWor' appears in the search box, indicating typing occurred.",
+        "kind": "type_text",
+        "start_time": 1.4
+      },
+      {
+        "args": {
+          "key": "Enter",
+          "target": "search input field"
+        },
+        "confidence": 0.85,
+        "end_time": 4.6,
+        "evidence": "Search results page appears after text was entered; cursor remained in field, so Enter key was pressed.",
+        "kind": "press_key",
+        "start_time": 3.0
+      }
+    ],
+    "coordinate_normalization": "normalized_to_pixels",
+    "cursor_grounded_clicks": 1,
+    "task_summary": "User searched for 'OSWorld' using the search box and viewed the results.",
+    "warnings": [
+      "Typing inferred from text appearance; exact keystrokes not fully visible."
+    ]
+  },
+  "fps": 5.0,
+  "keyframes": [
+    {
+      "index": 0,
+      "path": "artifacts/video_study/study/extractions/case_03_enter/keyframes/keyframe_1_0.00s.png",
+      "timestamp": 0.0
+    },
+    {
+      "index": 7,
+      "path": "artifacts/video_study/study/extractions/case_03_enter/keyframes/keyframe_2_1.40s.png",
+      "timestamp": 1.4
+    },
+    {
+      "index": 15,
+      "path": "artifacts/video_study/study/extractions/case_03_enter/keyframes/keyframe_3_3.00s.png",
+      "timestamp": 3.0
+    },
+    {
+      "index": 23,
+      "path": "artifacts/video_study/study/extractions/case_03_enter/keyframes/keyframe_4_4.60s.png",
+      "timestamp": 4.6
+    },
+    {
+      "index": 28,
+      "path": "artifacts/video_study/study/extractions/case_03_enter/keyframes/keyframe_5_5.60s.png",
+      "timestamp": 5.6
+    }
+  ],
+  "limitations": [
+    "clean screen recordings only",
+    "semantic actions are inferred by Holo vision rather than direct input-event logging",
+    "jump cuts, zooms, hidden cursors, and dense motion are out of scope for this proof of concept"
+  ],
+  "sampled_frame_count": 29,
+  "video": "/home/ubuntu/repos/computer-use-agent/artifacts/video_study/fixtures/case_03_enter/synthetic_search_osworld.mp4"
+}

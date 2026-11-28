@@ -1,0 +1,36 @@
+[
+  {
+    "app": "screen-video",
+    "description": "User searched for 'video action extraction' in the MiniSearch field and viewed results.",
+    "expected": {},
+    "id": "video-synthetic_search_video_action_extraction",
+    "inputs": {
+      "query": "video action extraction",
+      "submit_method": "enter"
+    },
+    "preconditions": {},
+    "steps": [
+      {
+        "args": {
+          "x": 154,
+          "y": 120
+        },
+        "kind": "click"
+      },
+      {
+        "args": {
+          "text": "video action e"
+        },
+        "kind": "type_text"
+      },
+      {
+        "args": {
+          "key": "Enter"
+        },
+        "kind": "press_key"
+      }
+    ],
+    "task": "synthetic_search",
+    "variant": "holo-video-v1"
+  }
+]

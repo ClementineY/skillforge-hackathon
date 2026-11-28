@@ -1,0 +1,27 @@
+[
+  {
+    "app": "hcompany-web",
+    "description": "On Wikipedia, use the search box to search for 'Linux kernel'. Open the best matching article and report the exact article title. Keep the answer under 15 words.",
+    "expected": {},
+    "id": "h-7030c8b6-bc21-4951-ae5f-0a90b64f270b",
+    "inputs": {
+      "query": "Linux kernel"
+    },
+    "preconditions": {
+      "start_url": "https://www.wikipedia.org/"
+    },
+    "steps": [
+      {
+        "args": {
+          "element": "wikipedia search",
+          "enter": true,
+          "overwrite": true,
+          "text": "Linux kernel"
+        },
+        "kind": "write"
+      }
+    ],
+    "task": "wikipedia_search_title",
+    "variant": "h-web-surfer-flash"
+  }
+]

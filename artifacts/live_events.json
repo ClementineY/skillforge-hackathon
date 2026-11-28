@@ -1,0 +1,188 @@
+{
+  "items": [
+    {
+      "timestamp": "2026-11-28T14:49:31.433898Z",
+      "type": "RequestStartEvent",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-11-28T14:49:32.715228Z",
+      "type": "RequestStartDispatchedEvent",
+      "data": {
+        "status": "finished"
+      }
+    },
+    {
+      "timestamp": "2026-11-28T14:49:37.928428Z",
+      "type": "AgentStartedEvent",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-11-28T14:49:52.062744Z",
+      "type": "AgentEvent",
+      "data": {
+        "kind": "message_event",
+        "caller_id": "user",
+        "content": [
+          "Open https://example.com and report the exact page heading. Keep the answer under 20 words."
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-28T14:49:52.990570Z",
+      "type": "AgentEvent",
+      "data": {
+        "kind": "observation_event",
+        "type": "web",
+        "text": null,
+        "image": {
+          "source": "https://agp.eu.hcompany.ai/api/v1/trajectories/a0c7dcdf-5e67-4fd2-98cc-92769d4f00d9/resources/production-eu-agentplatfo-screenshotbucketv2f6e481-5gugybownpjc/a0c7dcdf-5e67-4fd2-98cc-92769d4f00d9/screenshot-5fd505b0-ef0e-4837-b757-a04f5b22a490.png",
+          "type": "url",
+          "media_type": "image/png"
+        },
+        "metadata": {
+          "url": "https://example.com/",
+          "tabs": [
+            "0"
+          ],
+          "text": "",
+          "title": "Example Domain",
+          "page_size": [
+            480,
+            943
+          ],
+          "current_tab": "0",
+          "viewport_size": [
+            1200,
+            1200
+          ],
+          "cursor_position": [
+            0,
+            0
+          ],
+          "scroll_position": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-28T14:49:57.373799Z",
+      "type": "AgentEvent",
+      "data": {
+        "kind": "policy_event",
+        "reasoning_content": "The page is loaded. The page title is \"Example Domain\" and the heading visible on the page - I need to find the exact page heading. The page title says \"Example Domain\". The visible content doesn't show a large heading, but the page title is \"Example Domain\". Let me check if there's an H1 tag. The screenshot doesn't show a visible heading text in the viewport, but the page title is \"Example Domain\". The task asks for \"the exact page heading\" - this typically refers to the <title> element or the main heading. The page title is \"Example Domain\". I'll report that.\n",
+        "content": "",
+        "tool_reqs": [
+          {
+            "tool_name": "answer",
+            "args": {
+              "content": "The page heading is \"Example Domain\".",
+              "outcome": "success"
+            },
+            "id": "chatcmpl-tool-87c502d13a32efeb"
+          }
+        ],
+        "validation_errors": []
+      }
+    },
+    {
+      "timestamp": "2026-11-28T14:49:57.457692Z",
+      "type": "AgentEvent",
+      "data": {
+        "kind": "tool_result",
+        "tool_req": {
+          "tool_name": "answer",
+          "args": {
+            "content": "The page heading is \"Example Domain\".",
+            "outcome": "success"
+          },
+          "id": "chatcmpl-tool-87c502d13a32efeb"
+        },
+        "result": "Answer sent",
+        "truncated": false,
+        "output_artifact_path": null
+      }
+    },
+    {
+      "timestamp": "2026-11-28T14:49:57.522210Z",
+      "type": "AgentEvent",
+      "data": {
+        "kind": "answer_event",
+        "answer": "The page heading is \"Example Domain\".",
+        "outcome": "success"
+      }
+    },
+    {
+      "timestamp": "2026-11-28T14:49:57.575151Z",
+      "type": "MetricsUpdateEvent",
+      "data": {
+        "metrics": {
+          "steps": 1,
+          "cost_per_model": [
+            {
+              "name": "holo4-35b-a3b",
+              "input_tokens": 9318,
+              "cached_tokens": 4224,
+              "output_tokens": 176,
+              "reasoning_tokens": 129,
+              "input_cost": 0.00165492,
+              "output_cost": 9.4e-05,
+              "reasoning_cost": 0.000258,
+              "total_cost": 0.0020069199999999997
+            }
+          ],
+          "input_cost": 0.00165492,
+          "output_cost": 9.4e-05,
+          "reasoning_cost": 0.000258,
+          "total_cost": 0.0020069199999999997
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-28T14:49:57.686246Z",
+      "type": "MetricsUpdateEvent",
+      "data": {
+        "metrics": {
+          "steps": 1,
+          "cost_per_model": [
+            {
+              "name": "holo4-35b-a3b",
+              "input_tokens": 9318,
+              "cached_tokens": 4224,
+              "output_tokens": 176,
+              "reasoning_tokens": 129,
+              "input_cost": 0.00165492,
+              "output_cost": 9.4e-05,
+              "reasoning_cost": 0.000258,
+              "total_cost": 0.0020069199999999997
+            }
+          ],
+          "input_cost": 0.00165492,
+          "output_cost": 9.4e-05,
+          "reasoning_cost": 0.000258,
+          "total_cost": 0.0020069199999999997
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-28T14:49:57.738218Z",
+      "type": "ActiveStateChangeEvent",
+      "data": {
+        "state": "idle",
+        "pending_tool_calls": null,
+        "pending_approvals": null
+      }
+    },
+    {
+      "timestamp": "2026-11-28T14:49:59.760713Z",
+      "type": "AgentCompletionEvent",
+      "data": {
+        "reason": "finished"
+      }
+    }
+  ],
+  "total": 12,
+  "page": 1
+}

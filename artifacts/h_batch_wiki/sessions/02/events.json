@@ -1,0 +1,295 @@
+[
+  {
+    "data": {},
+    "timestamp": "2026-11-28T14:56:40.412943Z",
+    "type": "RequestStartEvent"
+  },
+  {
+    "data": {
+      "status": "finished"
+    },
+    "timestamp": "2026-11-28T14:56:41.728827Z",
+    "type": "RequestStartDispatchedEvent"
+  },
+  {
+    "data": {},
+    "timestamp": "2026-11-28T14:56:44.962858Z",
+    "type": "AgentStartedEvent"
+  },
+  {
+    "data": {
+      "caller_id": "user",
+      "content": [
+        "On Wikipedia, use the search box to search for 'Python programming language'. Open the best matching article and report the exact article title. Keep the answer under 15 words."
+      ],
+      "kind": "message_event"
+    },
+    "timestamp": "2026-11-28T14:57:01.409312Z",
+    "type": "AgentEvent"
+  },
+  {
+    "data": {
+      "image": {
+        "media_type": "image/png",
+        "source": "https://agp.eu.hcompany.ai/api/v1/trajectories/ddbc5061-daf4-45ac-820c-8f1849c74518/resources/production-eu-agentplatfo-screenshotbucketv2f6e481-5gugybownpjc/ddbc5061-daf4-45ac-820c-8f1849c74518/screenshot-6af889db-ff27-4097-b8b9-6c937bc5b9b4.png",
+        "type": "url"
+      },
+      "kind": "observation_event",
+      "metadata": {
+        "current_tab": "0",
+        "cursor_position": [
+          0,
+          0
+        ],
+        "page_size": [
+          1200,
+          1046
+        ],
+        "scroll_position": [
+          0,
+          0
+        ],
+        "tabs": [
+          "0"
+        ],
+        "text": "",
+        "title": "Wikipedia",
+        "url": "https://www.wikipedia.org/",
+        "viewport_size": [
+          1200,
+          1200
+        ]
+      },
+      "text": null,
+      "type": "web"
+    },
+    "timestamp": "2026-11-28T14:57:02.404369Z",
+    "type": "AgentEvent"
+  },
+  {
+    "data": {
+      "content": "\n\nI'll search for 'Python programming language' in the Wikipedia search box.\n\n",
+      "kind": "policy_event",
+      "reasoning_content": "The user wants me to search for 'Python programming language' on Wikipedia using the search box, open the best matching article, and report the exact article title in under 15 words.\n\nI can see the Wikipedia homepage with a search box. I'll type the search query into the search box and submit it.\n",
+      "tool_reqs": [
+        {
+          "args": {
+            "element": "Wikipedia search input box",
+            "enter": true,
+            "overwrite": true,
+            "text": "Python programming language",
+            "x": 0.468,
+            "y": 0.409
+          },
+          "id": "chatcmpl-tool-b6185e205a9253e9",
+          "tool_name": "write"
+        }
+      ],
+      "validation_errors": []
+    },
+    "timestamp": "2026-11-28T14:57:05.096247Z",
+    "type": "AgentEvent"
+  },
+  {
+    "data": {
+      "kind": "tool_result",
+      "output_artifact_path": null,
+      "result": null,
+      "tool_req": {
+        "args": {
+          "element": "Wikipedia search input box",
+          "enter": true,
+          "overwrite": true,
+          "text": "Python programming language",
+          "x": 0.468,
+          "y": 0.409
+        },
+        "id": "chatcmpl-tool-b6185e205a9253e9",
+        "tool_name": "write"
+      },
+      "truncated": false
+    },
+    "timestamp": "2026-11-28T14:57:06.474063Z",
+    "type": "AgentEvent"
+  },
+  {
+    "data": {
+      "metrics": {
+        "cost_per_model": [
+          {
+            "cached_tokens": 0,
+            "input_cost": 0.0028017,
+            "input_tokens": 9339,
+            "name": "holo4-35b-a3b",
+            "output_cost": 0.000174,
+            "output_tokens": 152,
+            "reasoning_cost": 0.00013,
+            "reasoning_tokens": 65,
+            "total_cost": 0.0031057
+          }
+        ],
+        "input_cost": 0.0028017,
+        "output_cost": 0.000174,
+        "reasoning_cost": 0.00013,
+        "steps": 1,
+        "total_cost": 0.0031057
+      }
+    },
+    "timestamp": "2026-11-28T14:57:06.645106Z",
+    "type": "MetricsUpdateEvent"
+  },
+  {
+    "data": {
+      "image": {
+        "media_type": "image/png",
+        "source": "https://agp.eu.hcompany.ai/api/v1/trajectories/ddbc5061-daf4-45ac-820c-8f1849c74518/resources/production-eu-agentplatfo-screenshotbucketv2f6e481-5gugybownpjc/ddbc5061-daf4-45ac-820c-8f1849c74518/screenshot-5a120a68-46a7-404d-a9d9-340ac4441469.png",
+        "type": "url"
+      },
+      "kind": "observation_event",
+      "metadata": {
+        "current_tab": "0",
+        "cursor_position": [
+          561,
+          490
+        ],
+        "page_size": [
+          1185,
+          37104
+        ],
+        "scroll_position": [
+          0,
+          0
+        ],
+        "tabs": [
+          "0"
+        ],
+        "text": "",
+        "title": "Python (programming language) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+        "viewport_size": [
+          1200,
+          1200
+        ]
+      },
+      "text": null,
+      "type": "web"
+    },
+    "timestamp": "2026-11-28T14:57:07.258711Z",
+    "type": "AgentEvent"
+  },
+  {
+    "data": {
+      "content": "",
+      "kind": "policy_event",
+      "reasoning_content": "The search worked and I'm now on the Wikipedia article for \"Python (programming language)\". The article title is clearly visible at the top: \"Python (programming language)\". The task asks for the exact article title, kept under 15 words. The title is \"Python (programming language)\" which is 3 words - well under 15 words.\n",
+      "tool_reqs": [
+        {
+          "args": {
+            "content": "The exact article title is: **Python (programming language)**",
+            "outcome": "success"
+          },
+          "id": "chatcmpl-tool-b56c2a76bbf8d51b",
+          "tool_name": "answer"
+        }
+      ],
+      "validation_errors": []
+    },
+    "timestamp": "2026-11-28T14:57:09.566698Z",
+    "type": "AgentEvent"
+  },
+  {
+    "data": {
+      "kind": "tool_result",
+      "output_artifact_path": null,
+      "result": "Answer sent",
+      "tool_req": {
+        "args": {
+          "content": "The exact article title is: **Python (programming language)**",
+          "outcome": "success"
+        },
+        "id": "chatcmpl-tool-b56c2a76bbf8d51b",
+        "tool_name": "answer"
+      },
+      "truncated": false
+    },
+    "timestamp": "2026-11-28T14:57:09.646922Z",
+    "type": "AgentEvent"
+  },
+  {
+    "data": {
+      "answer": "The exact article title is: **Python (programming language)**",
+      "kind": "answer_event",
+      "outcome": "success"
+    },
+    "timestamp": "2026-11-28T14:57:09.703895Z",
+    "type": "AgentEvent"
+  },
+  {
+    "data": {
+      "metrics": {
+        "cost_per_model": [
+          {
+            "cached_tokens": 8448,
+            "input_cost": 0.00385434,
+            "input_tokens": 20451,
+            "name": "holo4-35b-a3b",
+            "output_cost": 0.000276,
+            "output_tokens": 276,
+            "reasoning_cost": 0.000276,
+            "reasoning_tokens": 138,
+            "total_cost": 0.00440634
+          }
+        ],
+        "input_cost": 0.00385434,
+        "output_cost": 0.000276,
+        "reasoning_cost": 0.000276,
+        "steps": 2,
+        "total_cost": 0.00440634
+      }
+    },
+    "timestamp": "2026-11-28T14:57:09.759063Z",
+    "type": "MetricsUpdateEvent"
+  },
+  {
+    "data": {
+      "metrics": {
+        "cost_per_model": [
+          {
+            "cached_tokens": 8448,
+            "input_cost": 0.00385434,
+            "input_tokens": 20451,
+            "name": "holo4-35b-a3b",
+            "output_cost": 0.000276,
+            "output_tokens": 276,
+            "reasoning_cost": 0.000276,
+            "reasoning_tokens": 138,
+            "total_cost": 0.00440634
+          }
+        ],
+        "input_cost": 0.00385434,
+        "output_cost": 0.000276,
+        "reasoning_cost": 0.000276,
+        "steps": 2,
+        "total_cost": 0.00440634
+      }
+    },
+    "timestamp": "2026-11-28T14:57:09.885014Z",
+    "type": "MetricsUpdateEvent"
+  },
+  {
+    "data": {
+      "pending_approvals": null,
+      "pending_tool_calls": null,
+      "state": "idle"
+    },
+    "timestamp": "2026-11-28T14:57:09.938193Z",
+    "type": "ActiveStateChangeEvent"
+  },
+  {
+    "data": {
+      "reason": "finished"
+    },
+    "timestamp": "2026-11-28T14:57:11.187203Z",
+    "type": "AgentCompletionEvent"
+  }
+]

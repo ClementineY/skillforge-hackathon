@@ -1,0 +1,2 @@
+Generated 10 synthetic study fixtures → artifacts/video_study/fixtures/study_manifest.json
+Video study: 83% micro action accuracy (25/30), exact sequences 5/10, mean click error 0.0px → artifacts/video_study/study/study_report.md

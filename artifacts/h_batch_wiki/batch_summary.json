@@ -1,0 +1,55 @@
+{
+  "completed_results": 4,
+  "local_errors": [],
+  "requested": 4,
+  "results": [
+    {
+      "action_count": 2,
+      "agent_view_url": "https://platform.hcompany.ai/agents/sessions/836e5ca7-625a-4fc7-9c50-89448d05f047",
+      "artifact_dir": "artifacts/h_batch_wiki/sessions/01",
+      "batch_index": 1,
+      "outcome": "success",
+      "session_id": "836e5ca7-625a-4fc7-9c50-89448d05f047",
+      "status": "completed",
+      "steps": 2,
+      "task_key": "wikipedia_search_title",
+      "variant": "h-web-surfer-flash"
+    },
+    {
+      "action_count": 2,
+      "agent_view_url": "https://platform.hcompany.ai/agents/sessions/ddbc5061-daf4-45ac-820c-8f1849c74518",
+      "artifact_dir": "artifacts/h_batch_wiki/sessions/02",
+      "batch_index": 2,
+      "outcome": "success",
+      "session_id": "ddbc5061-daf4-45ac-820c-8f1849c74518",
+      "status": "completed",
+      "steps": 2,
+      "task_key": "wikipedia_search_title",
+      "variant": "h-web-surfer-flash"
+    },
+    {
+      "action_count": 2,
+      "agent_view_url": "https://platform.hcompany.ai/agents/sessions/7030c8b6-bc21-4951-ae5f-0a90b64f270b",
+      "artifact_dir": "artifacts/h_batch_wiki/sessions/03",
+      "batch_index": 3,
+      "outcome": "success",
+      "session_id": "7030c8b6-bc21-4951-ae5f-0a90b64f270b",
+      "status": "completed",
+      "steps": 2,
+      "task_key": "wikipedia_search_title",
+      "variant": "h-web-surfer-flash"
+    },
+    {
+      "action_count": 2,
+      "agent_view_url": "https://platform.hcompany.ai/agents/sessions/04b42557-e5b4-4891-8ba6-618a0a10946c",
+      "artifact_dir": "artifacts/h_batch_wiki/sessions/04",
+      "batch_index": 4,
+      "outcome": "success",
+      "session_id": "04b42557-e5b4-4891-8ba6-618a0a10946c",
+      "status": "completed",
+      "steps": 2,
+      "task_key": "wikipedia_search_title",
+      "variant": "h-web-surfer-flash"
+    }
+  ]
+}

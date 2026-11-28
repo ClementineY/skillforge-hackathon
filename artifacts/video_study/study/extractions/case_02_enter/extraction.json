@@ -1,0 +1,113 @@
+{
+  "canonical_actions": [
+    {
+      "args": {
+        "x": 172,
+        "y": 104
+      },
+      "kind": "click"
+    },
+    {
+      "args": {
+        "target": "search input field",
+        "text": "Debian"
+      },
+      "kind": "type_text"
+    },
+    {
+      "args": {
+        "key": "Enter",
+        "target": "search input field"
+      },
+      "kind": "press_key"
+    }
+  ],
+  "dimensions": {
+    "height": 360,
+    "width": 640
+  },
+  "extraction": {
+    "actions": [
+      {
+        "args": {
+          "coordinate_source": "highlighted_cursor",
+          "x": 172,
+          "y": 104
+        },
+        "confidence": 0.9,
+        "end_time": 1.4,
+        "evidence": "Cursor moved to search input field and field became highlighted with orange border indicating focus.",
+        "evidence_details": {
+          "cursor_grounding_time": 1.4
+        },
+        "kind": "click",
+        "start_time": 0.0
+      },
+      {
+        "args": {
+          "target": "search input field",
+          "text": "Debian",
+          "x": 172,
+          "y": 104
+        },
+        "confidence": 0.9,
+        "end_time": 2.6,
+        "evidence": "Text 'Debia' appears in the search field, indicating typing action.",
+        "kind": "type_text",
+        "start_time": 1.4
+      },
+      {
+        "args": {
+          "key": "Enter",
+          "target": "search input field"
+        },
+        "confidence": 0.8,
+        "end_time": 3.8,
+        "evidence": "Search results page appears after text entry, cursor remained in field suggesting Enter key press rather than button click.",
+        "kind": "press_key",
+        "start_time": 2.6
+      }
+    ],
+    "coordinate_normalization": "normalized_to_pixels",
+    "cursor_grounded_clicks": 1,
+    "task_summary": "User searched for 'Debian' using the search field and submitted the query.",
+    "warnings": [
+      "Text in field shows 'Debia' but results show 'Debian' - assumed complete text entry."
+    ]
+  },
+  "fps": 5.0,
+  "keyframes": [
+    {
+      "index": 0,
+      "path": "artifacts/video_study/study/extractions/case_02_enter/keyframes/keyframe_1_0.00s.png",
+      "timestamp": 0.0
+    },
+    {
+      "index": 7,
+      "path": "artifacts/video_study/study/extractions/case_02_enter/keyframes/keyframe_2_1.40s.png",
+      "timestamp": 1.4
+    },
+    {
+      "index": 13,
+      "path": "artifacts/video_study/study/extractions/case_02_enter/keyframes/keyframe_3_2.60s.png",
+      "timestamp": 2.6
+    },
+    {
+      "index": 19,
+      "path": "artifacts/video_study/study/extractions/case_02_enter/keyframes/keyframe_4_3.80s.png",
+      "timestamp": 3.8
+    },
+    {
+      "index": 24,
+      "path": "artifacts/video_study/study/extractions/case_02_enter/keyframes/keyframe_5_4.80s.png",
+      "timestamp": 4.8
+    }
+  ],
+  "limitations": [
+    "clean screen recordings only",
+    "semantic actions are inferred by Holo vision rather than direct input-event logging",
+    "jump cuts, zooms, hidden cursors, and dense motion are out of scope for this proof of concept"
+  ],
+  "sampled_frame_count": 25,
+  "video": "/home/ubuntu/repos/computer-use-agent/artifacts/video_study/fixtures/case_02_enter/synthetic_search_debian.mp4"
+}

@@ -1,0 +1,107 @@
+{
+  "canonical_actions": [
+    {
+      "args": {
+        "x": 175,
+        "y": 124
+      },
+      "kind": "click"
+    },
+    {
+      "args": {
+        "text": "Holo"
+      },
+      "kind": "type_text"
+    },
+    {
+      "args": {
+        "key": "Enter"
+      },
+      "kind": "press_key"
+    }
+  ],
+  "dimensions": {
+    "height": 360,
+    "width": 640
+  },
+  "extraction": {
+    "actions": [
+      {
+        "args": {
+          "coordinate_source": "highlighted_cursor",
+          "x": 175,
+          "y": 124
+        },
+        "confidence": 0.9,
+        "end_time": 1.4,
+        "evidence": "Cursor moved to search box and clicked, field highlighted",
+        "evidence_details": {
+          "cursor_grounding_time": 1.4
+        },
+        "kind": "click",
+        "start_time": 0.0
+      },
+      {
+        "args": {
+          "text": "Holo",
+          "x": 175,
+          "y": 133
+        },
+        "confidence": 0.9,
+        "end_time": 2.4,
+        "evidence": "Text 'Holo' appears in search field",
+        "kind": "type_text",
+        "start_time": 1.4
+      },
+      {
+        "args": {
+          "key": "Enter"
+        },
+        "confidence": 0.9,
+        "end_time": 3.4,
+        "evidence": "Search results page appears after text entry",
+        "kind": "press_key",
+        "start_time": 2.4
+      }
+    ],
+    "coordinate_normalization": "normalized_to_pixels",
+    "cursor_grounded_clicks": 1,
+    "task_summary": "User searched for 'Holo' in the MiniSearch box and viewed results.",
+    "warnings": []
+  },
+  "fps": 5.0,
+  "keyframes": [
+    {
+      "index": 0,
+      "path": "artifacts/video_study/study/extractions/case_10_button/keyframes/keyframe_1_0.00s.png",
+      "timestamp": 0.0
+    },
+    {
+      "index": 7,
+      "path": "artifacts/video_study/study/extractions/case_10_button/keyframes/keyframe_2_1.40s.png",
+      "timestamp": 1.4
+    },
+    {
+      "index": 12,
+      "path": "artifacts/video_study/study/extractions/case_10_button/keyframes/keyframe_3_2.40s.png",
+      "timestamp": 2.4
+    },
+    {
+      "index": 17,
+      "path": "artifacts/video_study/study/extractions/case_10_button/keyframes/keyframe_4_3.40s.png",
+      "timestamp": 3.4
+    },
+    {
+      "index": 22,
+      "path": "artifacts/video_study/study/extractions/case_10_button/keyframes/keyframe_5_4.40s.png",
+      "timestamp": 4.4
+    }
+  ],
+  "limitations": [
+    "clean screen recordings only",
+    "semantic actions are inferred by Holo vision rather than direct input-event logging",
+    "jump cuts, zooms, hidden cursors, and dense motion are out of scope for this proof of concept"
+  ],
+  "sampled_frame_count": 23,
+  "video": "/home/ubuntu/repos/computer-use-agent/artifacts/video_study/fixtures/case_10_button/synthetic_search_holo.mp4"
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "kind": "click",
+    "args": {
+      "x": 150,
+      "y": 94,
+      "target": "search input"
+    },
+    "time": 1.22
+  },
+  {
+    "kind": "type_text",
+    "args": {
+      "text": "Linux",
+      "target": "search input"
+    },
+    "time": 1.72
+  },
+  {
+    "kind": "press_key",
+    "args": {
+      "key": "Enter"
+    },
+    "time": 3.4
+  }
+]

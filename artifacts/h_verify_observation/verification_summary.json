@@ -1,0 +1,142 @@
+{
+  "candidate_id": "wikipedia-search-title-15d3b03bbd4a",
+  "mode": "agent-mediated H execution verification",
+  "pass_rate": 1.0,
+  "passed": 2,
+  "results": [
+    {
+      "action_count": 1,
+      "actions": [
+        {
+          "args": {
+            "element": "wikipedia search",
+            "enter": true,
+            "overwrite": true,
+            "text": "Debian"
+          },
+          "kind": "write"
+        }
+      ],
+      "agent_view_url": "https://platform.hcompany.ai/agents/sessions/8e45a97f-3f83-438d-be6c-f4e4edea51d5",
+      "answer": {
+        "done": true
+      },
+      "case_id": "verify-debian",
+      "expected_actions": [
+        {
+          "args": {
+            "element": "wikipedia search",
+            "enter": true,
+            "overwrite": true,
+            "text": "Debian"
+          },
+          "kind": "write"
+        }
+      ],
+      "expected_answer": {
+        "done": true
+      },
+      "expected_observation": {
+        "url": "https://en.wikipedia.org/wiki/Debian"
+      },
+      "failure_reasons": [],
+      "observation": {
+        "current_tab": "0",
+        "cursor_position": [
+          566,
+          488
+        ],
+        "page_size": [
+          1185,
+          42533
+        ],
+        "scroll_position": [
+          0,
+          0
+        ],
+        "tabs": [
+          "0"
+        ],
+        "text": "",
+        "title": "Debian - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Debian",
+        "viewport_size": [
+          1200,
+          1200
+        ]
+      },
+      "outcome": null,
+      "passed": true,
+      "session_id": "8e45a97f-3f83-438d-be6c-f4e4edea51d5",
+      "status": "completed"
+    },
+    {
+      "action_count": 1,
+      "actions": [
+        {
+          "args": {
+            "element": "wikipedia search",
+            "enter": true,
+            "overwrite": true,
+            "text": "Rust programming language"
+          },
+          "kind": "write"
+        }
+      ],
+      "agent_view_url": "https://platform.hcompany.ai/agents/sessions/3c88b02e-6285-4a16-80a5-e7c70171f091",
+      "answer": {
+        "done": true
+      },
+      "case_id": "verify-rust",
+      "expected_actions": [
+        {
+          "args": {
+            "element": "wikipedia search",
+            "enter": true,
+            "overwrite": true,
+            "text": "Rust programming language"
+          },
+          "kind": "write"
+        }
+      ],
+      "expected_answer": {
+        "done": true
+      },
+      "expected_observation": {
+        "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+      },
+      "failure_reasons": [],
+      "observation": {
+        "current_tab": "0",
+        "cursor_position": [
+          561,
+          489
+        ],
+        "page_size": [
+          1185,
+          40128
+        ],
+        "scroll_position": [
+          0,
+          0
+        ],
+        "tabs": [
+          "0"
+        ],
+        "text": "",
+        "title": "Rust (programming language) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)",
+        "viewport_size": [
+          1200,
+          1200
+        ]
+      },
+      "outcome": null,
+      "passed": true,
+      "session_id": "3c88b02e-6285-4a16-80a5-e7c70171f091",
+      "status": "completed"
+    }
+  ],
+  "total": 2,
+  "verified": true
+}

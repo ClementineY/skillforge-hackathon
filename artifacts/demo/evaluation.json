@@ -1,0 +1,134 @@
+{
+  "conditions": {
+    "no_library": {
+      "attempts": 4,
+      "cases": [
+        {
+          "plan_id": null,
+          "reason": "final state mismatch: state.cells.F1 is missing",
+          "success": false,
+          "task_id": "heldout-sum-01"
+        },
+        {
+          "plan_id": null,
+          "reason": "final state mismatch: state.cells.G7 is missing",
+          "success": false,
+          "task_id": "heldout-sum-02"
+        },
+        {
+          "plan_id": null,
+          "reason": "final state mismatch: state.cells.H10 is missing",
+          "success": false,
+          "task_id": "heldout-sum-03"
+        },
+        {
+          "plan_id": null,
+          "reason": "final state mismatch: state.cells.J2 is missing",
+          "success": false,
+          "task_id": "heldout-sum-04"
+        }
+      ],
+      "success_rate": 0.0,
+      "successes": 0
+    },
+    "raw_trajectory": {
+      "attempts": 4,
+      "cases": [
+        {
+          "plan_id": "tutorial-legacy-03",
+          "reason": "final state mismatch: state.cells.F1 is missing",
+          "success": false,
+          "task_id": "heldout-sum-01"
+        },
+        {
+          "plan_id": "tutorial-legacy-03",
+          "reason": "final state mismatch: state.cells.G7 is missing",
+          "success": false,
+          "task_id": "heldout-sum-02"
+        },
+        {
+          "plan_id": "tutorial-legacy-03",
+          "reason": "final state mismatch: state.cells.H10 is missing",
+          "success": false,
+          "task_id": "heldout-sum-03"
+        },
+        {
+          "plan_id": "tutorial-legacy-03",
+          "reason": "final state mismatch: state.cells.J2 is missing",
+          "success": false,
+          "task_id": "heldout-sum-04"
+        }
+      ],
+      "success_rate": 0.0,
+      "successes": 0
+    },
+    "unverified_skill": {
+      "attempts": 4,
+      "cases": [
+        {
+          "plan_id": "enter-sum-a5af7d9c39d1",
+          "reason": "final state mismatch: state.cells.F3.value expected 5, got 'SUM(F1:F2)'",
+          "success": false,
+          "task_id": "heldout-sum-01"
+        },
+        {
+          "plan_id": "enter-sum-a5af7d9c39d1",
+          "reason": "final state mismatch: state.cells.G9.value expected 150, got 'SUM(G7:G8)'",
+          "success": false,
+          "task_id": "heldout-sum-02"
+        },
+        {
+          "plan_id": "enter-sum-a5af7d9c39d1",
+          "reason": "final state mismatch: state.cells.H12.value expected 4.0, got 'SUM(H10:H11)'",
+          "success": false,
+          "task_id": "heldout-sum-03"
+        },
+        {
+          "plan_id": "enter-sum-a5af7d9c39d1",
+          "reason": "final state mismatch: state.cells.J4.value expected 18, got 'SUM(J2:J3)'",
+          "success": false,
+          "task_id": "heldout-sum-04"
+        }
+      ],
+      "success_rate": 0.0,
+      "successes": 0
+    },
+    "verified_skill": {
+      "attempts": 4,
+      "cases": [
+        {
+          "plan_id": "enter-sum-0aa2a5d3ef6c",
+          "reason": "matched task expected state",
+          "success": true,
+          "task_id": "heldout-sum-01"
+        },
+        {
+          "plan_id": "enter-sum-0aa2a5d3ef6c",
+          "reason": "matched task expected state",
+          "success": true,
+          "task_id": "heldout-sum-02"
+        },
+        {
+          "plan_id": "enter-sum-0aa2a5d3ef6c",
+          "reason": "matched task expected state",
+          "success": true,
+          "task_id": "heldout-sum-03"
+        },
+        {
+          "plan_id": "enter-sum-0aa2a5d3ef6c",
+          "reason": "matched task expected state",
+          "success": true,
+          "task_id": "heldout-sum-04"
+        }
+      ],
+      "success_rate": 1.0,
+      "successes": 4
+    }
+  },
+  "metadata": {
+    "label": "deterministic_smoke_benchmark",
+    "skill_retrieval": "same app/task; source trace count descending; ID ascending",
+    "task_count": 4,
+    "trace_retrieval": "same app/task; greatest lexical ID"
+  }
+}

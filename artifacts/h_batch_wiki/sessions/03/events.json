@@ -1,0 +1,295 @@
+[
+  {
+    "data": {},
+    "timestamp": "2026-11-28T14:56:40.454257Z",
+    "type": "RequestStartEvent"
+  },
+  {
+    "data": {
+      "status": "finished"
+    },
+    "timestamp": "2026-11-28T14:56:41.761844Z",
+    "type": "RequestStartDispatchedEvent"
+  },
+  {
+    "data": {},
+    "timestamp": "2026-11-28T14:56:44.690157Z",
+    "type": "AgentStartedEvent"
+  },
+  {
+    "data": {
+      "caller_id": "user",
+      "content": [
+        "On Wikipedia, use the search box to search for 'Linux kernel'. Open the best matching article and report the exact article title. Keep the answer under 15 words."
+      ],
+      "kind": "message_event"
+    },
+    "timestamp": "2026-11-28T14:57:08.668995Z",
+    "type": "AgentEvent"
+  },
+  {
+    "data": {
+      "image": {
+        "media_type": "image/png",
+        "source": "https://agp.eu.hcompany.ai/api/v1/trajectories/7030c8b6-bc21-4951-ae5f-0a90b64f270b/resources/production-eu-agentplatfo-screenshotbucketv2f6e481-5gugybownpjc/7030c8b6-bc21-4951-ae5f-0a90b64f270b/screenshot-e6dacf7b-e7dd-4467-b440-130b9c874e51.png",
+        "type": "url"
+      },
+      "kind": "observation_event",
+      "metadata": {
+        "current_tab": "0",
+        "cursor_position": [
+          0,
+          0
+        ],
+        "page_size": [
+          1200,
+          1046
+        ],
+        "scroll_position": [
+          0,
+          0
+        ],
+        "tabs": [
+          "0"
+        ],
+        "text": "",
+        "title": "Wikipedia",
+        "url": "https://www.wikipedia.org/",
+        "viewport_size": [
+          1200,
+          1200
+        ]
+      },
+      "text": null,
+      "type": "web"
+    },
+    "timestamp": "2026-11-28T14:57:09.740518Z",
+    "type": "AgentEvent"
+  },
+  {
+    "data": {
+      "content": "",
+      "kind": "policy_event",
+      "reasoning_content": "The user wants me to search for 'Linux kernel' on Wikipedia using the search box, open the best matching article, and report the exact article title. Let me do that.\n",
+      "tool_reqs": [
+        {
+          "args": {
+            "element": "Wikipedia search box",
+            "enter": true,
+            "overwrite": true,
+            "text": "Linux kernel",
+            "x": 0.458,
+            "y": 0.41
+          },
+          "id": "chatcmpl-tool-91b28e4f121eff89",
+          "tool_name": "write"
+        }
+      ],
+      "validation_errors": []
+    },
+    "timestamp": "2026-11-28T14:57:11.826413Z",
+    "type": "AgentEvent"
+  },
+  {
+    "data": {
+      "kind": "tool_result",
+      "output_artifact_path": null,
+      "result": null,
+      "tool_req": {
+        "args": {
+          "element": "Wikipedia search box",
+          "enter": true,
+          "overwrite": true,
+          "text": "Linux kernel",
+          "x": 0.458,
+          "y": 0.41
+        },
+        "id": "chatcmpl-tool-91b28e4f121eff89",
+        "tool_name": "write"
+      },
+      "truncated": false
+    },
+    "timestamp": "2026-11-28T14:57:13.087330Z",
+    "type": "AgentEvent"
+  },
+  {
+    "data": {
+      "metrics": {
+        "cost_per_model": [
+          {
+            "cached_tokens": 8448,
+            "input_cost": 0.00052044,
+            "input_tokens": 9338,
+            "name": "holo4-35b-a3b",
+            "output_cost": 0.000138,
+            "output_tokens": 106,
+            "reasoning_cost": 7.4e-05,
+            "reasoning_tokens": 37,
+            "total_cost": 0.00073244
+          }
+        ],
+        "input_cost": 0.00052044,
+        "output_cost": 0.000138,
+        "reasoning_cost": 7.4e-05,
+        "steps": 1,
+        "total_cost": 0.00073244
+      }
+    },
+    "timestamp": "2026-11-28T14:57:13.231228Z",
+    "type": "MetricsUpdateEvent"
+  },
+  {
+    "data": {
+      "image": {
+        "media_type": "image/png",
+        "source": "https://agp.eu.hcompany.ai/api/v1/trajectories/7030c8b6-bc21-4951-ae5f-0a90b64f270b/resources/production-eu-agentplatfo-screenshotbucketv2f6e481-5gugybownpjc/7030c8b6-bc21-4951-ae5f-0a90b64f270b/screenshot-a7b2bdad-ffe4-4bd2-82c7-560c58c3b13b.png",
+        "type": "url"
+      },
+      "kind": "observation_event",
+      "metadata": {
+        "current_tab": "0",
+        "cursor_position": [
+          549,
+          491
+        ],
+        "page_size": [
+          1185,
+          57060
+        ],
+        "scroll_position": [
+          0,
+          0
+        ],
+        "tabs": [
+          "0"
+        ],
+        "text": "",
+        "title": "Linux kernel - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Linux_kernel",
+        "viewport_size": [
+          1200,
+          1200
+        ]
+      },
+      "text": null,
+      "type": "web"
+    },
+    "timestamp": "2026-11-28T14:57:14.655128Z",
+    "type": "AgentEvent"
+  },
+  {
+    "data": {
+      "content": "",
+      "kind": "policy_event",
+      "reasoning_content": "The search took me directly to the Linux kernel article. The exact article title is \"Linux kernel\".\n",
+      "tool_reqs": [
+        {
+          "args": {
+            "content": "The article title is \"Linux kernel\".",
+            "outcome": "success"
+          },
+          "id": "chatcmpl-tool-8d09000e26482aac",
+          "tool_name": "answer"
+        }
+      ],
+      "validation_errors": []
+    },
+    "timestamp": "2026-11-28T14:57:16.788464Z",
+    "type": "AgentEvent"
+  },
+  {
+    "data": {
+      "kind": "tool_result",
+      "output_artifact_path": null,
+      "result": "Answer sent",
+      "tool_req": {
+        "args": {
+          "content": "The article title is \"Linux kernel\".",
+          "outcome": "success"
+        },
+        "id": "chatcmpl-tool-8d09000e26482aac",
+        "tool_name": "answer"
+      },
+      "truncated": false
+    },
+    "timestamp": "2026-11-28T14:57:16.886661Z",
+    "type": "AgentEvent"
+  },
+  {
+    "data": {
+      "answer": "The article title is \"Linux kernel\".",
+      "kind": "answer_event",
+      "outcome": "success"
+    },
+    "timestamp": "2026-11-28T14:57:16.969625Z",
+    "type": "AgentEvent"
+  },
+  {
+    "data": {
+      "metrics": {
+        "cost_per_model": [
+          {
+            "cached_tokens": 16896,
+            "input_cost": 0.00155688,
+            "input_tokens": 20396,
+            "name": "holo4-35b-a3b",
+            "output_cost": 0.000232,
+            "output_tokens": 174,
+            "reasoning_cost": 0.000116,
+            "reasoning_tokens": 58,
+            "total_cost": 0.00190488
+          }
+        ],
+        "input_cost": 0.00155688,
+        "output_cost": 0.000232,
+        "reasoning_cost": 0.000116,
+        "steps": 2,
+        "total_cost": 0.00190488
+      }
+    },
+    "timestamp": "2026-11-28T14:57:17.076116Z",
+    "type": "MetricsUpdateEvent"
+  },
+  {
+    "data": {
+      "metrics": {
+        "cost_per_model": [
+          {
+            "cached_tokens": 16896,
+            "input_cost": 0.00155688,
+            "input_tokens": 20396,
+            "name": "holo4-35b-a3b",
+            "output_cost": 0.000232,
+            "output_tokens": 174,
+            "reasoning_cost": 0.000116,
+            "reasoning_tokens": 58,
+            "total_cost": 0.00190488
+          }
+        ],
+        "input_cost": 0.00155688,
+        "output_cost": 0.000232,
+        "reasoning_cost": 0.000116,
+        "steps": 2,
+        "total_cost": 0.00190488
+      }
+    },
+    "timestamp": "2026-11-28T14:57:17.187531Z",
+    "type": "MetricsUpdateEvent"
+  },
+  {
+    "data": {
+      "pending_approvals": null,
+      "pending_tool_calls": null,
+      "state": "idle"
+    },
+    "timestamp": "2026-11-28T14:57:17.288656Z",
+    "type": "ActiveStateChangeEvent"
+  },
+  {
+    "data": {
+      "reason": "finished"
+    },
+    "timestamp": "2026-11-28T14:57:18.464088Z",
+    "type": "AgentCompletionEvent"
+  }
+]

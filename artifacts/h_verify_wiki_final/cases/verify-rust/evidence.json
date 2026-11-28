@@ -1,0 +1,333 @@
+{
+  "action_count": 1,
+  "actions": [
+    {
+      "args": {
+        "element": "wikipedia search",
+        "enter": true,
+        "overwrite": true,
+        "text": "Rust programming language"
+      },
+      "kind": "write"
+    }
+  ],
+  "agent_view_url": "https://platform.hcompany.ai/agents/sessions/bd7d950d-bb6e-4c87-8d8b-7febbc555d7a",
+  "answer": {
+    "title": "Rust (programming language)"
+  },
+  "case_id": "verify-rust",
+  "events": [
+    {
+      "data": {},
+      "timestamp": "2026-11-28T15:02:53.480406Z",
+      "type": "RequestStartEvent"
+    },
+    {
+      "data": {
+        "status": "finished"
+      },
+      "timestamp": "2026-11-28T15:02:54.679769Z",
+      "type": "RequestStartDispatchedEvent"
+    },
+    {
+      "data": {},
+      "timestamp": "2026-11-28T15:02:57.529037Z",
+      "type": "AgentStartedEvent"
+    },
+    {
+      "data": {
+        "caller_id": "user",
+        "content": [
+          "Execute the following procedure contract exactly in the browser. Use the same environment actions in the same order, substituting the supplied parameter values. Do not add unrelated navigation or cleanup actions. After the procedure completes, answer with the requested structured fields using the final page as ground truth.\n\n{\n  \"parameters\": {\n    \"query\": \"Rust programming language\"\n  },\n  \"steps\": [\n    {\n      \"args\": {\n        \"element\": \"wikipedia search\",\n        \"enter\": true,\n        \"overwrite\": true,\n        \"text\": \"Rust programming language\"\n      },\n      \"kind\": \"write\"\n    }\n  ],\n  \"task\": \"wikipedia_search_title\"\n}"
+        ],
+        "kind": "message_event"
+      },
+      "timestamp": "2026-11-28T15:03:23.515676Z",
+      "type": "AgentEvent"
+    },
+    {
+      "data": {
+        "image": {
+          "media_type": "image/png",
+          "source": "https://agp.eu.hcompany.ai/api/v1/trajectories/bd7d950d-bb6e-4c87-8d8b-7febbc555d7a/resources/production-eu-agentplatfo-screenshotbucketv2f6e481-5gugybownpjc/bd7d950d-bb6e-4c87-8d8b-7febbc555d7a/screenshot-8432b7b4-b8b8-43a8-b2ca-b02b14a127a9.png",
+          "type": "url"
+        },
+        "kind": "observation_event",
+        "metadata": {
+          "current_tab": "0",
+          "cursor_position": [
+            0,
+            0
+          ],
+          "page_size": [
+            1200,
+            1046
+          ],
+          "scroll_position": [
+            0,
+            0
+          ],
+          "tabs": [
+            "0"
+          ],
+          "text": "",
+          "title": "Wikipedia",
+          "url": "https://www.wikipedia.org/",
+          "viewport_size": [
+            1200,
+            1200
+          ]
+        },
+        "text": null,
+        "type": "web"
+      },
+      "timestamp": "2026-11-28T15:03:24.767486Z",
+      "type": "AgentEvent"
+    },
+    {
+      "data": {
+        "content": "",
+        "kind": "policy_event",
+        "reasoning_content": "I need to execute the procedure contract exactly. The task is to write \"Rust programming language\" into the Wikipedia search box and press Enter. The search box is visible at the center of the page. Let me write the text into it with enter=true.\n",
+        "tool_reqs": [
+          {
+            "args": {
+              "element": "Wikipedia search box in the center of the page",
+              "enter": true,
+              "overwrite": true,
+              "text": "Rust programming language",
+              "x": 0.475,
+              "y": 0.406
+            },
+            "id": "chatcmpl-tool-96a99e7bb3478692",
+            "tool_name": "write"
+          }
+        ],
+        "validation_errors": []
+      },
+      "timestamp": "2026-11-28T15:03:26.745489Z",
+      "type": "AgentEvent"
+    },
+    {
+      "data": {
+        "kind": "tool_result",
+        "output_artifact_path": null,
+        "result": null,
+        "tool_req": {
+          "args": {
+            "element": "Wikipedia search box in the center of the page",
+            "enter": true,
+            "overwrite": true,
+            "text": "Rust programming language",
+            "x": 0.475,
+            "y": 0.406
+          },
+          "id": "chatcmpl-tool-96a99e7bb3478692",
+          "tool_name": "write"
+        },
+        "truncated": false
+      },
+      "timestamp": "2026-11-28T15:03:28.171371Z",
+      "type": "AgentEvent"
+    },
+    {
+      "data": {
+        "metrics": {
+          "cost_per_model": [
+            {
+              "cached_tokens": 0,
+              "input_cost": 0.0037576000000000003,
+              "input_tokens": 9394,
+              "name": "holo4-27b",
+              "output_cost": 0.000303,
+              "output_tokens": 154,
+              "reasoning_cost": 0.00015900000000000002,
+              "reasoning_tokens": 53,
+              "total_cost": 0.0042196000000000004
+            }
+          ],
+          "input_cost": 0.0037576000000000003,
+          "output_cost": 0.000303,
+          "reasoning_cost": 0.00015900000000000002,
+          "steps": 1,
+          "total_cost": 0.0042196000000000004
+        }
+      },
+      "timestamp": "2026-11-28T15:03:28.322826Z",
+      "type": "MetricsUpdateEvent"
+    },
+    {
+      "data": {
+        "image": {
+          "media_type": "image/png",
+          "source": "https://agp.eu.hcompany.ai/api/v1/trajectories/bd7d950d-bb6e-4c87-8d8b-7febbc555d7a/resources/production-eu-agentplatfo-screenshotbucketv2f6e481-5gugybownpjc/bd7d950d-bb6e-4c87-8d8b-7febbc555d7a/screenshot-8dde8996-2c64-48bc-af94-c6a9d34bfb56.png",
+          "type": "url"
+        },
+        "kind": "observation_event",
+        "metadata": {
+          "current_tab": "0",
+          "cursor_position": [
+            570,
+            487
+          ],
+          "page_size": [
+            1185,
+            40128
+          ],
+          "scroll_position": [
+            0,
+            0
+          ],
+          "tabs": [
+            "0"
+          ],
+          "text": "",
+          "title": "Rust (programming language) - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)",
+          "viewport_size": [
+            1200,
+            1200
+          ]
+        },
+        "text": null,
+        "type": "web"
+      },
+      "timestamp": "2026-11-28T15:03:28.742620Z",
+      "type": "AgentEvent"
+    },
+    {
+      "data": {
+        "content": "\n\nThe procedure completed successfully. The Wikipedia search for \"Rust programming language\" redirected to the article page.\n\n**Result:**\n- **Title:** Rust (programming language)\n- **URL:** https://en.wikipedia.org/wiki/Rust_(programming_language)\n- **Redirected from:** Rust programming language\n- **Description:** Rust is a general-purpose programming language that emphasizes performance, type safety, concurrency, and memory safety.\n\n",
+        "kind": "policy_event",
+        "reasoning_content": "The procedure has completed. The search was performed and the page navigated to the Rust (programming language) Wikipedia article. The final page shows:\n\n- URL: https://en.wikipedia.org/wiki/Rust_(programming_language)\n- Title: Rust (programming language) - Wikipedia\n- The article is about Rust, a general-purpose programming language\n- It was redirected from \"Rust programming language\"\n\nThe task is \"wikipedia_search_title\" - the structured fields requested would be the title and URL of the resulting page.\n",
+        "tool_reqs": [
+          {
+            "args": {
+              "title": "Rust (programming language)"
+            },
+            "id": "chatcmpl-tool-bd3d1177545448fa",
+            "tool_name": "answer"
+          }
+        ],
+        "validation_errors": []
+      },
+      "timestamp": "2026-11-28T15:03:31.636924Z",
+      "type": "AgentEvent"
+    },
+    {
+      "data": {
+        "kind": "tool_result",
+        "output_artifact_path": null,
+        "result": "Answer sent",
+        "tool_req": {
+          "args": {
+            "title": "Rust (programming language)"
+          },
+          "id": "chatcmpl-tool-bd3d1177545448fa",
+          "tool_name": "answer"
+        },
+        "truncated": false
+      },
+      "timestamp": "2026-11-28T15:03:31.729375Z",
+      "type": "AgentEvent"
+    },
+    {
+      "data": {
+        "answer": {
+          "title": "Rust (programming language)"
+        },
+        "kind": "answer_event",
+        "outcome": null
+      },
+      "timestamp": "2026-11-28T15:03:31.788450Z",
+      "type": "AgentEvent"
+    },
+    {
+      "data": {
+        "metrics": {
+          "cost_per_model": [
+            {
+              "cached_tokens": 8000,
+              "input_cost": 0.0053356,
+              "input_tokens": 20539,
+              "name": "holo4-27b",
+              "output_cost": 0.000663,
+              "output_tokens": 381,
+              "reasoning_cost": 0.00048000000000000007,
+              "reasoning_tokens": 160,
+              "total_cost": 0.0064786
+            }
+          ],
+          "input_cost": 0.0053356,
+          "output_cost": 0.000663,
+          "reasoning_cost": 0.00048000000000000007,
+          "steps": 2,
+          "total_cost": 0.0064786
+        }
+      },
+      "timestamp": "2026-11-28T15:03:31.870012Z",
+      "type": "MetricsUpdateEvent"
+    },
+    {
+      "data": {
+        "metrics": {
+          "cost_per_model": [
+            {
+              "cached_tokens": 8000,
+              "input_cost": 0.0053356,
+              "input_tokens": 20539,
+              "name": "holo4-27b",
+              "output_cost": 0.000663,
+              "output_tokens": 381,
+              "reasoning_cost": 0.00048000000000000007,
+              "reasoning_tokens": 160,
+              "total_cost": 0.0064786
+            }
+          ],
+          "input_cost": 0.0053356,
+          "output_cost": 0.000663,
+          "reasoning_cost": 0.00048000000000000007,
+          "steps": 2,
+          "total_cost": 0.0064786
+        }
+      },
+      "timestamp": "2026-11-28T15:03:32.000416Z",
+      "type": "MetricsUpdateEvent"
+    },
+    {
+      "data": {
+        "pending_approvals": null,
+        "pending_tool_calls": null,
+        "state": "idle"
+      },
+      "timestamp": "2026-11-28T15:03:32.065265Z",
+      "type": "ActiveStateChangeEvent"
+    },
+    {
+      "data": {
+        "reason": "finished"
+      },
+      "timestamp": "2026-11-28T15:03:34.028572Z",
+      "type": "AgentCompletionEvent"
+    }
+  ],
+  "expected_actions": [
+    {
+      "args": {
+        "element": "wikipedia search",
+        "enter": true,
+        "overwrite": true,
+        "text": "Rust programming language"
+      },
+      "kind": "write"
+    }
+  ],
+  "expected_answer": {
+    "title": "Rust (programming language)"
+  },
+  "failure_reasons": [],
+  "outcome": null,
+  "passed": true,
+  "session_id": "bd7d950d-bb6e-4c87-8d8b-7febbc555d7a",
+  "status": "completed"
+}

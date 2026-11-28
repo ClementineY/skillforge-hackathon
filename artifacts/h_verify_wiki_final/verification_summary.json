@@ -1,0 +1,89 @@
+{
+  "candidate_id": "wikipedia-search-title-15d3b03bbd4a",
+  "mode": "agent-mediated H execution verification",
+  "pass_rate": 0.5,
+  "passed": 1,
+  "results": [
+    {
+      "action_count": 1,
+      "actions": [
+        {
+          "args": {
+            "element": "wikipedia search",
+            "enter": true,
+            "overwrite": true,
+            "text": "Debian"
+          },
+          "kind": "write"
+        }
+      ],
+      "agent_view_url": "https://platform.hcompany.ai/agents/sessions/18f8ec45-b559-4967-8297-9e80ea83a431",
+      "answer": {
+        "title": "Debian - Wikipedia"
+      },
+      "case_id": "verify-debian",
+      "expected_actions": [
+        {
+          "args": {
+            "element": "wikipedia search",
+            "enter": true,
+            "overwrite": true,
+            "text": "Debian"
+          },
+          "kind": "write"
+        }
+      ],
+      "expected_answer": {
+        "title": "Debian"
+      },
+      "failure_reasons": [
+        "session status idle",
+        "answer.title expected 'Debian', got 'Debian - Wikipedia'"
+      ],
+      "outcome": null,
+      "passed": false,
+      "session_id": "18f8ec45-b559-4967-8297-9e80ea83a431",
+      "status": "idle"
+    },
+    {
+      "action_count": 1,
+      "actions": [
+        {
+          "args": {
+            "element": "wikipedia search",
+            "enter": true,
+            "overwrite": true,
+            "text": "Rust programming language"
+          },
+          "kind": "write"
+        }
+      ],
+      "agent_view_url": "https://platform.hcompany.ai/agents/sessions/bd7d950d-bb6e-4c87-8d8b-7febbc555d7a",
+      "answer": {
+        "title": "Rust (programming language)"
+      },
+      "case_id": "verify-rust",
+      "expected_actions": [
+        {
+          "args": {
+            "element": "wikipedia search",
+            "enter": true,
+            "overwrite": true,
+            "text": "Rust programming language"
+          },
+          "kind": "write"
+        }
+      ],
+      "expected_answer": {
+        "title": "Rust (programming language)"
+      },
+      "failure_reasons": [],
+      "outcome": null,
+      "passed": true,
+      "session_id": "bd7d950d-bb6e-4c87-8d8b-7febbc555d7a",
+      "status": "completed"
+    }
+  ],
+  "total": 2,
+  "verified": false
+}

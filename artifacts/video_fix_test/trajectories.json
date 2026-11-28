@@ -1,0 +1,38 @@
+[
+  {
+    "app": "screen-video",
+    "description": "User searched for 'Linux' using the search field and clicked the Search button to view results.",
+    "expected": {},
+    "id": "video-synthetic_search_linux",
+    "inputs": {
+      "query": "Linux",
+      "submit_method": "button"
+    },
+    "preconditions": {},
+    "steps": [
+      {
+        "args": {
+          "x": 164,
+          "y": 100
+        },
+        "kind": "click"
+      },
+      {
+        "args": {
+          "text": "Linux"
+        },
+        "kind": "type_text"
+      },
+      {
+        "args": {
+          "target": "Search button",
+          "x": 521,
+          "y": 112
+        },
+        "kind": "click"
+      }
+    ],
+    "task": "synthetic_search",
+    "variant": "holo-video-v1"
+  }
+]

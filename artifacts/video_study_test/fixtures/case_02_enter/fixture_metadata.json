@@ -1,0 +1,20 @@
+{
+  "video": "artifacts/video_study_test/fixtures/case_02_enter/synthetic_search_debian.mp4",
+  "ground_truth": "artifacts/video_study_test/fixtures/case_02_enter/ground_truth.json",
+  "width": 640,
+  "height": 360,
+  "fps": 5.0,
+  "duration_s": 4.9,
+  "query": "Debian",
+  "config": {
+    "query": "Debian",
+    "input_x": 92,
+    "input_y": 96,
+    "input_width": 380,
+    "cursor_start_x": 540,
+    "cursor_start_y": 305,
+    "typing_interval_s": 0.26,
+    "submit_method": "enter"
+  },
+  "scope": "controlled synthetic clean-screen fixture, not a realism benchmark"
+}

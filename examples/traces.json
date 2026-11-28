@@ -1,0 +1,177 @@
+[
+  {
+    "id": "tutorial-current-01",
+    "app": "minicalc",
+    "task": "enter_sum",
+    "variant": "current",
+    "description": "Enter two numbers, calculate their SUM, format the result as currency, and save.",
+    "inputs": {
+      "first_cell": "A1",
+      "second_cell": "A2",
+      "result_cell": "A3",
+      "first_value": 10,
+      "second_value": 20,
+      "source_range": "A1:A2",
+      "expected_total": 30
+    },
+    "preconditions": {"saved": false},
+    "steps": [
+      {"kind": "select_cell", "args": {"cell": "A1"}},
+      {"kind": "type_text", "args": {"text": 10}},
+      {"kind": "select_cell", "args": {"cell": "A2"}},
+      {"kind": "type_text", "args": {"text": 20}},
+      {"kind": "select_cell", "args": {"cell": "A3"}},
+      {"kind": "enter_formula", "args": {"expression": "=SUM(A1:A2)"}},
+      {"kind": "format_cell", "args": {"cell": "A3", "style": "currency"}},
+      {"kind": "save", "args": {}}
+    ],
+    "expected": {
+      "cells": {
+        "A1": {"value": 10},
+        "A2": {"value": 20},
+        "A3": {"value": 30, "format": "currency"}
+      },
+      "saved": true
+    }
+  },
+  {
+    "id": "tutorial-current-02",
+    "app": "minicalc",
+    "task": "enter_sum",
+    "variant": "current",
+    "description": "Enter two numbers, calculate their SUM, format the result as currency, and save.",
+    "inputs": {
+      "first_cell": "C2",
+      "second_cell": "C3",
+      "result_cell": "C4",
+      "first_value": 7,
+      "second_value": 8,
+      "source_range": "C2:C3",
+      "expected_total": 15
+    },
+    "preconditions": {"saved": false},
+    "steps": [
+      {"kind": "select_cell", "args": {"cell": "C2"}},
+      {"kind": "type_text", "args": {"text": 7}},
+      {"kind": "select_cell", "args": {"cell": "C3"}},
+      {"kind": "type_text", "args": {"text": 8}},
+      {"kind": "select_cell", "args": {"cell": "C4"}},
+      {"kind": "enter_formula", "args": {"expression": "=SUM(C2:C3)"}},
+      {"kind": "format_cell", "args": {"cell": "C4", "style": "currency"}},
+      {"kind": "save", "args": {}}
+    ],
+    "expected": {
+      "cells": {
+        "C2": {"value": 7},
+        "C3": {"value": 8},
+        "C4": {"value": 15, "format": "currency"}
+      },
+      "saved": true
+    }
+  },
+  {
+    "id": "tutorial-legacy-01",
+    "app": "minicalc",
+    "task": "enter_sum",
+    "variant": "legacy",
+    "description": "Enter two numbers, calculate their SUM, format the result as currency, and save.",
+    "inputs": {
+      "first_cell": "A1",
+      "second_cell": "A2",
+      "result_cell": "A3",
+      "first_value": 10,
+      "second_value": 20,
+      "source_range": "A1:A2",
+      "expected_total": 30
+    },
+    "preconditions": {"saved": false},
+    "steps": [
+      {"kind": "select_cell", "args": {"cell": "A1"}},
+      {"kind": "type_text", "args": {"text": 10}},
+      {"kind": "select_cell", "args": {"cell": "A2"}},
+      {"kind": "type_text", "args": {"text": 20}},
+      {"kind": "select_cell", "args": {"cell": "A3"}},
+      {"kind": "type_text", "args": {"text": "SUM(A1:A2)"}},
+      {"kind": "format_cell", "args": {"cell": "A3", "style": "currency"}},
+      {"kind": "save", "args": {}}
+    ],
+    "expected": {
+      "cells": {
+        "A1": {"value": 10},
+        "A2": {"value": 20},
+        "A3": {"value": 30, "format": "currency"}
+      },
+      "saved": true
+    }
+  },
+  {
+    "id": "tutorial-legacy-02",
+    "app": "minicalc",
+    "task": "enter_sum",
+    "variant": "legacy",
+    "description": "Enter two numbers, calculate their SUM, format the result as currency, and save.",
+    "inputs": {
+      "first_cell": "C2",
+      "second_cell": "C3",
+      "result_cell": "C4",
+      "first_value": 7,
+      "second_value": 8,
+      "source_range": "C2:C3",
+      "expected_total": 15
+    },
+    "preconditions": {"saved": false},
+    "steps": [
+      {"kind": "select_cell", "args": {"cell": "C2"}},
+      {"kind": "type_text", "args": {"text": 7}},
+      {"kind": "select_cell", "args": {"cell": "C3"}},
+      {"kind": "type_text", "args": {"text": 8}},
+      {"kind": "select_cell", "args": {"cell": "C4"}},
+      {"kind": "type_text", "args": {"text": "SUM(C2:C3)"}},
+      {"kind": "format_cell", "args": {"cell": "C4", "style": "currency"}},
+      {"kind": "save", "args": {}}
+    ],
+    "expected": {
+      "cells": {
+        "C2": {"value": 7},
+        "C3": {"value": 8},
+        "C4": {"value": 15, "format": "currency"}
+      },
+      "saved": true
+    }
+  },
+  {
+    "id": "tutorial-legacy-03",
+    "app": "minicalc",
+    "task": "enter_sum",
+    "variant": "legacy",
+    "description": "Enter two numbers, calculate their SUM, format the result as currency, and save.",
+    "inputs": {
+      "first_cell": "E4",
+      "second_cell": "E5",
+      "result_cell": "E6",
+      "first_value": 3,
+      "second_value": 9,
+      "source_range": "E4:E5",
+      "expected_total": 12
+    },
+    "preconditions": {"saved": false},
+    "steps": [
+      {"kind": "select_cell", "args": {"cell": "E4"}},
+      {"kind": "type_text", "args": {"text": 3}},
+      {"kind": "select_cell", "args": {"cell": "E5"}},
+      {"kind": "type_text", "args": {"text": 9}},
+      {"kind": "select_cell", "args": {"cell": "E6"}},
+      {"kind": "type_text", "args": {"text": "SUM(E4:E5)"}},
+      {"kind": "format_cell", "args": {"cell": "E6", "style": "currency"}},
+      {"kind": "save", "args": {}}
+    ],
+    "expected": {
+      "cells": {
+        "E4": {"value": 3},
+        "E5": {"value": 9},
+        "E6": {"value": 12, "format": "currency"}
+      },
+      "saved": true
+    }
+  }
+]

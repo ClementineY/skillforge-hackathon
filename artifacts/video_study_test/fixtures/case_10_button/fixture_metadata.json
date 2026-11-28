@@ -1,0 +1,20 @@
+{
+  "video": "artifacts/video_study_test/fixtures/case_10_button/synthetic_search_holo.mp4",
+  "ground_truth": "artifacts/video_study_test/fixtures/case_10_button/ground_truth.json",
+  "width": 640,
+  "height": 360,
+  "fps": 5.0,
+  "duration_s": 4.5,
+  "query": "Holo",
+  "config": {
+    "query": "Holo",
+    "input_x": 95,
+    "input_y": 116,
+    "input_width": 400,
+    "cursor_start_x": 440,
+    "cursor_start_y": 295,
+    "typing_interval_s": 0.27,
+    "submit_method": "button"
+  },
+  "scope": "controlled synthetic clean-screen fixture, not a realism benchmark"
+}

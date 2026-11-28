@@ -1,0 +1,36 @@
+[
+  {
+    "app": "screen-video",
+    "description": "User searched for 'GPU' in the MiniSearch box and viewed the results page.",
+    "expected": {},
+    "id": "video-synthetic_search_gpu",
+    "inputs": {
+      "query": "GPU",
+      "submit_method": "enter"
+    },
+    "preconditions": {},
+    "steps": [
+      {
+        "args": {
+          "x": 190,
+          "y": 90
+        },
+        "kind": "click"
+      },
+      {
+        "args": {
+          "text": "GPU"
+        },
+        "kind": "type_text"
+      },
+      {
+        "args": {
+          "key": "Enter"
+        },
+        "kind": "press_key"
+      }
+    ],
+    "task": "synthetic_search",
+    "variant": "holo-video-v1"
+  }
+]

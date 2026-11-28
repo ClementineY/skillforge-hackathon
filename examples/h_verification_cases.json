@@ -1,0 +1,26 @@
+[
+  {
+    "id": "verify-rust",
+    "params": {
+      "query": "Rust programming language"
+    },
+    "expected_answer": {
+      "done": true
+    },
+    "expected_observation": {
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+    }
+  },
+  {
+    "id": "verify-debian",
+    "params": {
+      "query": "Debian"
+    },
+    "expected_answer": {
+      "done": true
+    },
+    "expected_observation": {
+      "url": "https://en.wikipedia.org/wiki/Debian"
+    }
+  }
+]

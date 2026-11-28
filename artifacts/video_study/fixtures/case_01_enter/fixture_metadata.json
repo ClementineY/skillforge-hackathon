@@ -1,0 +1,20 @@
+{
+  "video": "artifacts/video_study/fixtures/case_01_enter/synthetic_search_linux.mp4",
+  "ground_truth": "artifacts/video_study/fixtures/case_01_enter/ground_truth.json",
+  "width": 640,
+  "height": 360,
+  "fps": 5.0,
+  "duration_s": 4.84,
+  "query": "Linux",
+  "config": {
+    "query": "Linux",
+    "input_x": 70,
+    "input_y": 86,
+    "input_width": 380,
+    "cursor_start_x": 500,
+    "cursor_start_y": 285,
+    "typing_interval_s": 0.3,
+    "submit_method": "enter"
+  },
+  "scope": "controlled synthetic clean-screen fixture, not a realism benchmark"
+}

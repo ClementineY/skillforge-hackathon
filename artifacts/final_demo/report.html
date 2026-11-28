@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>SkillForge demo report</title><style>
+:root{color-scheme:dark;--ink:#f4f1ea;--muted:#a6a29a;--panel:#171918;--line:#2c302e;--lime:#b7f36b;--red:#ff806e}
+*{box-sizing:border-box} body{margin:0;background:#0c0e0d;color:var(--ink);font:15px/1.5 ui-sans-serif,system-ui,-apple-system,sans-serif}
+main{width:min(1080px,calc(100% - 32px));margin:56px auto} h1{font-size:clamp(34px,7vw,72px);letter-spacing:-.055em;line-height:.95;margin:0 0 18px}
+.eyebrow{color:var(--lime);text-transform:uppercase;letter-spacing:.14em;font-weight:700;font-size:12px} .lede{color:var(--muted);max-width:720px;font-size:18px}
+.warning{border:1px solid #4f4b2d;background:#242312;padding:12px 16px;border-radius:10px;margin:28px 0}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:32px 0} .metric{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.metric span,.metric small{display:block;color:var(--muted)} .metric strong{display:block;font-size:36px;letter-spacing:-.04em;margin:8px 0}
+.bar{height:5px;background:#303431;border-radius:9px;overflow:hidden;margin:10px 0} .bar i{display:block;height:100%;background:var(--lime)}
+h2{margin-top:46px} table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line)} th,td{text-align:left;padding:13px;border-bottom:1px solid var(--line);vertical-align:top} th{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+td small{display:block;color:var(--muted)} code{color:var(--lime)} .pill{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.05em} .ok{color:var(--lime)} .bad{color:var(--red)}
+.note{max-width:780px;color:var(--muted)} @media(max-width:760px){.metrics{grid-template-columns:1fr 1fr} table{font-size:12px}} @media(max-width:440px){.metrics{grid-template-columns:1fr}}
+</style></head><body><main><div class="eyebrow">Verified reusable GUI skills</div><h1>SkillForge<br>smoke report</h1>
+<p class="lede">Repeated tutorial traces became parameterized candidates, each candidate was replayed, and only independently verified procedures reached the library.</p>
+<div class="warning"><strong>Deterministic smoke benchmark.</strong> This validates experimental plumbing—not real GUI-agent uplift.</div>
+<section class="metrics"><article class="metric"><span>No library</span><strong>0%</strong>
+            <div class="bar"><i style="width:2%"></i></div>
+            <small>0/4 held-out tasks</small></article><article class="metric"><span>Raw trajectory</span><strong>0%</strong>
+            <div class="bar"><i style="width:2%"></i></div>
+            <small>0/4 held-out tasks</small></article><article class="metric"><span>Unverified skill</span><strong>0%</strong>
+            <div class="bar"><i style="width:2%"></i></div>
+            <small>0/4 held-out tasks</small></article><article class="metric"><span>Verified skill</span><strong>100%</strong>
+            <div class="bar"><i style="width:100%"></i></div>
+            <small>4/4 held-out tasks</small></article></section><h2>Verification decisions</h2>
+<table><thead><tr><th>Candidate</th><th>Sources</th><th>Replay</th><th>Decision</th><th>First failure</th></tr></thead><tbody><tr><td><code>enter-sum-0aa2a5d3ef6c</code><small>current</small></td><td>2</td>
+            <td>2/2</td><td><span class="pill ok">Published</span></td>
+            <td>—</td></tr><tr><td><code>enter-sum-a5af7d9c39d1</code><small>legacy</small></td><td>3</td>
+            <td>0/2</td><td><span class="pill bad">Rejected</span></td>
+            <td>end-state mismatch: state.cells.B3.value expected 10, got &#x27;SUM(B1:B2)&#x27;</td></tr></tbody></table>
+<h2>Interpretation</h2><p class="note">Literal trajectories failed on new cells and values. Naive skill retrieval preferred the more frequently observed stale procedure. Replay caught its plain-text formula, leaving the working parameterized procedure for verified-only retrieval.</p>
+</main></body></html>

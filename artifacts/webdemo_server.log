@@ -1,0 +1,18 @@
+Serving SkillForge control room at http://0.0.0.0:7860
+ * Serving Flask app 'skillforge.webdemo'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:7860
+ * Running on http://172.16.255.2:7860
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [28/Nov/2026 15:29:45] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 15:29:46] code 400, message Bad request version ('Ø³¤hÉ\x88hRÐ2Éz6ÃQ¨îÅ\x0e-Bîñ\x96ð\x949\x86Á\x9f¦r\x00')
+127.0.0.1 - - [28/Nov/2026 15:29:46] "[31m[1m\x16\x03\x01\x00ý\x01\x00\x00ù\x03\x03K\x80\x84Ã÷¤\x09ËºÍB\x90¼?a¨0!"o\x83\x14îÃke¡¯NÚ²¶  °\x15M Â\x05\x87¼õUHýT\x03I\x90\x8d¼õÝfìh\x7f9Ü4\x95Ú'e\x00\x14\x13\x02\x13\x01\x13\x03À,À+Ì©À0À/Ì¨\x00ÿ\x01\x00\x00\x9c\x00\x05\x00\x05\x01\x00\x00\x00\x00\x003\x00&\x00$\x00\x1d\x00 Ø³¤hÉ\x88hRÐ2Éz6ÃQ¨îÅ\x0e-Bîñ\x96ð\x949\x86Á\x9f¦r\x00[0m" 400 -
+127.0.0.1 - - [28/Nov/2026 15:29:46] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 15:29:47] "GET /api/jobs HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 15:29:52] "POST /correct HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 15:29:55] "POST /correct HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 15:31:06] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 15:31:06] "GET /api/jobs HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 15:31:06] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -

@@ -1,0 +1,9 @@
+{
+  "video": "artifacts/video_fixture/synthetic_search_linux.mp4",
+  "ground_truth": "artifacts/video_fixture/ground_truth.json",
+  "width": 640,
+  "height": 360,
+  "fps": 5.0,
+  "duration_s": 5.0,
+  "scope": "controlled synthetic clean-screen fixture, not a realism benchmark"
+}

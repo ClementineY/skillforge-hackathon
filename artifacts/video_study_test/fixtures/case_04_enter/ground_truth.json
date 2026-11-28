@@ -1,0 +1,38 @@
+[
+  {
+    "kind": "click",
+    "args": {
+      "x": 190,
+      "y": 90,
+      "target": "search input"
+    },
+    "time": 1.22,
+    "window": [
+      1.18,
+      1.46
+    ]
+  },
+  {
+    "kind": "type_text",
+    "args": {
+      "text": "GPU",
+      "target": "search input"
+    },
+    "time": 1.88,
+    "window": [
+      1.52,
+      2.8000000000000003
+    ]
+  },
+  {
+    "kind": "press_key",
+    "args": {
+      "key": "Enter"
+    },
+    "time": 3.0500000000000003,
+    "window": [
+      3.0000000000000004,
+      3.2700000000000005
+    ]
+  }
+]

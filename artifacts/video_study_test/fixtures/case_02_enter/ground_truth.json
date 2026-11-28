@@ -1,0 +1,38 @@
+[
+  {
+    "kind": "click",
+    "args": {
+      "x": 172,
+      "y": 104,
+      "target": "search input"
+    },
+    "time": 1.22,
+    "window": [
+      1.18,
+      1.46
+    ]
+  },
+  {
+    "kind": "type_text",
+    "args": {
+      "text": "Debian",
+      "target": "search input"
+    },
+    "time": 1.78,
+    "window": [
+      1.52,
+      3.2800000000000002
+    ]
+  },
+  {
+    "kind": "press_key",
+    "args": {
+      "key": "Enter"
+    },
+    "time": 3.5300000000000002,
+    "window": [
+      3.4800000000000004,
+      3.7500000000000004
+    ]
+  }
+]

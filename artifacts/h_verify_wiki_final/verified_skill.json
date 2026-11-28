@@ -1,0 +1,44 @@
+[
+  {
+    "app": "hcompany-web",
+    "description": "On Wikipedia, use the search box to search for 'Linux kernel'. Open the best matching article and report the exact article title. Keep the answer under 15 words.",
+    "expected": {},
+    "fingerprint": "15d3b03bbd4a4cf05436957f734282be0f847ab8a7123eab1010874ca7b37fc1",
+    "id": "wikipedia-search-title-15d3b03bbd4a",
+    "name": "Wikipedia Search Title",
+    "parameters": {
+      "query": {
+        "examples": [
+          "Linux kernel",
+          "Python programming language"
+        ],
+        "required": true,
+        "type": "string"
+      }
+    },
+    "pass_rate": 0.5,
+    "preconditions": {
+      "start_url": "https://www.wikipedia.org/"
+    },
+    "source_trace_ids": [
+      "h-04b42557-e5b4-4891-8ba6-618a0a10946c",
+      "h-7030c8b6-bc21-4951-ae5f-0a90b64f270b",
+      "h-836e5ca7-625a-4fc7-9c50-89448d05f047",
+      "h-ddbc5061-daf4-45ac-820c-8f1849c74518"
+    ],
+    "steps": [
+      {
+        "args": {
+          "element": "wikipedia search",
+          "enter": true,
+          "overwrite": true,
+          "text": "{{query}}"
+        },
+        "kind": "write"
+      }
+    ],
+    "task": "wikipedia_search_title",
+    "variant": "h-web-surfer-flash",
+    "verified": false
+  }
+]

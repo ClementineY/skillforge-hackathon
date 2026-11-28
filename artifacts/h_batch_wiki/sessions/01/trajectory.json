@@ -1,0 +1,27 @@
+[
+  {
+    "app": "hcompany-web",
+    "description": "On Wikipedia, use the search box to search for 'Python programming language'. Open the best matching article and report the exact article title. Keep the answer under 15 words.",
+    "expected": {},
+    "id": "h-836e5ca7-625a-4fc7-9c50-89448d05f047",
+    "inputs": {
+      "query": "Python programming language"
+    },
+    "preconditions": {
+      "start_url": "https://www.wikipedia.org/"
+    },
+    "steps": [
+      {
+        "args": {
+          "element": "wikipedia search",
+          "enter": true,
+          "overwrite": true,
+          "text": "Python programming language"
+        },
+        "kind": "write"
+      }
+    ],
+    "task": "wikipedia_search_title",
+    "variant": "h-web-surfer-flash"
+  }
+]

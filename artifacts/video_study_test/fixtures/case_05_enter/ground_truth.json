@@ -1,0 +1,38 @@
+[
+  {
+    "kind": "click",
+    "args": {
+      "x": 154,
+      "y": 120,
+      "target": "search input"
+    },
+    "time": 1.22,
+    "window": [
+      1.18,
+      1.46
+    ]
+  },
+  {
+    "kind": "type_text",
+    "args": {
+      "text": "video action extraction",
+      "target": "search input"
+    },
+    "time": 1.74,
+    "window": [
+      1.52,
+      6.78
+    ]
+  },
+  {
+    "kind": "press_key",
+    "args": {
+      "key": "Enter"
+    },
+    "time": 7.03,
+    "window": [
+      6.98,
+      7.25
+    ]
+  }
+]

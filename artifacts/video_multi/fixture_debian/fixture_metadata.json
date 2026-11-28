@@ -1,0 +1,10 @@
+{
+  "video": "artifacts/video_multi/fixture_debian/synthetic_search_debian.mp4",
+  "ground_truth": "artifacts/video_multi/fixture_debian/ground_truth.json",
+  "width": 640,
+  "height": 360,
+  "fps": 5.0,
+  "duration_s": 5.0,
+  "query": "Debian",
+  "scope": "controlled synthetic clean-screen fixture, not a realism benchmark"
+}

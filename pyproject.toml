@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "verified-skillforge"
+version = "0.3.0"
+description = "Extract clean screen-video actions, induce reusable GUI skills, verify them, and publish only verified skills."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "SkillForge contributors"}]
+dependencies = []
+
+[project.optional-dependencies]
+video = ["opencv-python-headless>=4.8", "numpy>=1.24", "pillow>=10.0"]
+demo = ["flask>=3.0"]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+skillforge = "skillforge.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["skillforge*"]
