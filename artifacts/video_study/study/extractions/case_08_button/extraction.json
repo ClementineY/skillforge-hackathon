@@ -11,16 +11,16 @@
     {
       "args": {
         "target": "search input field",
-        "text": "GIM"
+        "text": "GIMP"
       },
       "kind": "type_text"
     },
     {
       "args": {
-        "key": "Enter",
-        "target": "search input field"
+        "x": 539,
+        "y": 108
       },
-      "kind": "press_key"
+      "kind": "click"
     }
   ],
   "dimensions": {
@@ -38,7 +38,7 @@
         },
         "confidence": 0.9,
         "end_time": 1.4,
-        "evidence": "Cursor moves to search field and field becomes focused (orange border) at 1.40s",
+        "evidence": "Cursor moves to search field and highlights it at 1.40s",
         "evidence_details": {
           "cursor_grounding_time": 1.4
         },
@@ -48,33 +48,39 @@
       {
         "args": {
           "target": "search input field",
-          "text": "GIM",
+          "text": "GIMP",
           "x": 182,
           "y": 96
         },
         "confidence": 0.9,
         "end_time": 2.4,
-        "evidence": "Text 'GIM' appears in the search field at 2.40s",
+        "evidence": "Text 'GIM' appears in search field at 2.40s",
         "kind": "type_text",
         "start_time": 1.4
       },
       {
         "args": {
-          "key": "Enter",
-          "target": "search input field"
+          "coordinate_source": "highlighted_cursor",
+          "x": 539,
+          "y": 108
         },
-        "confidence": 0.9,
+        "confidence": 0.75,
+        "cv_reclassified": "cursor moved 357px to a later stationary target",
         "end_time": 3.6,
-        "evidence": "Search results page appears at 3.60s after text entry, indicating Enter was pressed",
-        "kind": "press_key",
+        "evidence": "Search results page appears after text entry",
+        "evidence_details": {
+          "cursor_grounding_time": 3.6
+        },
+        "kind": "click",
         "start_time": 2.4
       }
     ],
     "coordinate_normalization": "normalized_to_pixels",
-    "cursor_grounded_clicks": 1,
-    "task_summary": "User searched for 'GIMP' in the MiniSearch application and viewed the results.",
+    "cursor_grounded_clicks": 2,
+    "cv_reclassified_enter_as_click": true,
+    "task_summary": "User searched for 'GIMP' using the search field and viewed results.",
     "warnings": [
-      "Full text 'GIMP' inferred from results page; only 'GIM' visible in input field at 2.40s"
+      "Typing action inferred from partial text 'GIM' visible at 2.40s; full text 'GIMP' confirmed by results page."
     ]
   },
   "fps": 5.0,

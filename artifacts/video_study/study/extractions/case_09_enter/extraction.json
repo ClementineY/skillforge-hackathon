@@ -2,17 +2,26 @@
   "canonical_actions": [
     {
       "args": {
-        "target": "search input field",
-        "text": "Calc"
+        "x": 152,
+        "y": 108
+      },
+      "kind": "click"
+    },
+    {
+      "args": {
+        "text": "Cal"
       },
       "kind": "type_text"
     },
     {
       "args": {
-        "key": "Enter",
-        "target": "search input field"
+        "key": "Enter"
       },
       "kind": "press_key"
+    },
+    {
+      "args": {},
+      "kind": "wait"
     }
   ],
   "dimensions": {
@@ -23,34 +32,54 @@
     "actions": [
       {
         "args": {
-          "target": "search input field",
-          "text": "Calc",
+          "coordinate_source": "highlighted_cursor",
+          "x": 152,
+          "y": 108
+        },
+        "confidence": 0.9,
+        "end_time": 1.4,
+        "evidence": "Cursor moved to search input field and field became focused with orange border",
+        "evidence_details": {
+          "cursor_grounding_time": 1.4
+        },
+        "kind": "click",
+        "start_time": 1.4
+      },
+      {
+        "args": {
+          "text": "Cal",
           "x": 152,
           "y": 108
         },
         "confidence": 0.9,
         "end_time": 2.4,
-        "evidence": "Text 'Cal' appears in the search field after cursor moves there; field is focused with orange border.",
+        "evidence": "Text 'Cal' appears in the search input field",
         "kind": "type_text",
         "start_time": 1.4
       },
       {
         "args": {
-          "key": "Enter",
-          "target": "search input field"
+          "key": "Enter"
         },
-        "confidence": 0.85,
+        "confidence": 0.9,
         "end_time": 3.4,
-        "evidence": "After typing 'Calc', results page appears with 'Results for: Calc', indicating Enter was pressed to submit search.",
+        "evidence": "Search results page appears after text entry, cursor remains in field",
         "kind": "press_key",
         "start_time": 2.4
+      },
+      {
+        "args": {},
+        "confidence": 0.9,
+        "end_time": 4.4,
+        "evidence": "Results page remains displayed with no further interaction",
+        "kind": "wait",
+        "start_time": 3.4
       }
     ],
     "coordinate_normalization": "normalized_to_pixels",
-    "task_summary": "User searched for 'Calc' in the MiniSearch field and viewed the results.",
-    "warnings": [
-      "Typing action inferred from text appearing in field; exact text 'Calc' assumed based on results page content."
-    ]
+    "cursor_grounded_clicks": 1,
+    "task_summary": "User searched for 'Cal' in the MiniSearch field and viewed the results page.",
+    "warnings": []
   },
   "fps": 5.0,
   "keyframes": [

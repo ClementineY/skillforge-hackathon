@@ -160,12 +160,13 @@ python3 -m skillforge induce \
   --output artifacts/video_multi/candidates.json
 ```
 
-The current controlled validation result on two synthetic search videos is
-**3/3 action types correct per video, 0 px mean click error, and 0.37 mean
-temporal-overlap IoU**. The click result depends on the documented red cursor
-highlight; the temporal number is the honest hard part because typing and key
-presses are only partially observable in sparse frames. These are synthetic
-harness results, not tutorial-mining accuracy claims. Video-induced candidates
+The current controlled validation result on ten varied synthetic search videos
+is **30/30 action types correct (100% micro accuracy), 8/10 exact sequences,
+0 px mean click error, and 0.34 mean temporal-overlap IoU**. The click result
+depends on the documented red cursor highlight; the temporal number is the
+honest hard part because typing and key presses are only partially observable
+in sparse frames. These are synthetic harness results, not tutorial-mining
+accuracy claims. Video-induced candidates
 are not yet execution-verified: the current verifier backends cover MiniCalc
 and H web actions, not arbitrary local screen-video actions.
 

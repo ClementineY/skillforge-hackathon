@@ -42,7 +42,7 @@ Recommended five-minute flow:
 2. Show the parameterized Wikipedia/search skill JSON: it is inspectable rather than a hidden prompt.
 3. Edit the correction form and store the correction. Point out that the revised skill is forced back to `verified: false`.
 4. Show the live H verification evidence: 2/2 browser cases passed using both action equality and final-URL observation.
-5. Show the video extraction study: 10 controlled screen recordings processed in parallel, 86.7% micro action-type accuracy, 0 px mean click error on matched clicks, and explicit temporal-overlap metrics.
+5. Show the video extraction study: 10 controlled screen recordings processed in parallel, 100% micro action-type accuracy (30/30), 8/10 exact sequences, 0 px mean click error, and explicit temporal-overlap metrics.
 6. Optionally press the live H demonstration or verification buttons and open the H agent-view links while they run.
 
 ## Technical execution evidence

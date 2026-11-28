@@ -1,11 +1,11 @@
 {
   "case_count": 10,
-  "exact_action_sequence_cases": 6,
+  "exact_action_sequence_cases": 8,
   "failed_extractions": 0,
-  "matched_actions": 26,
+  "matched_actions": 30,
   "mean_case_click_error_px": 0.0,
-  "mean_case_temporal_overlap_iou": 0.3610163912957345,
-  "micro_action_type_accuracy": 0.8666666666666667,
+  "mean_case_temporal_overlap_iou": 0.33612955870991124,
+  "micro_action_type_accuracy": 1.0,
   "successful_extractions": 10,
   "total_actions": 30
 }

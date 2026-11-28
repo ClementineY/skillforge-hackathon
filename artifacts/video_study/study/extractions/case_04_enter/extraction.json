@@ -34,7 +34,7 @@
         },
         "confidence": 0.9,
         "end_time": 1.4,
-        "evidence": "Cursor moved to search box and clicked, box highlighted with orange border",
+        "evidence": "Cursor moved to search box and box became highlighted, indicating a click to focus the field",
         "evidence_details": {
           "cursor_grounding_time": 1.4
         },
@@ -49,7 +49,7 @@
         },
         "confidence": 0.9,
         "end_time": 2.4,
-        "evidence": "Text 'GPU' appears in the search box after cursor click",
+        "evidence": "Text 'GPU' appears in the search box after cursor was positioned there",
         "kind": "type_text",
         "start_time": 1.4
       },
@@ -59,16 +59,16 @@
         },
         "confidence": 0.8,
         "end_time": 3.4,
-        "evidence": "Search results page appears after typing, cursor remains in field",
+        "evidence": "Search results page appears after text was entered in the search box",
         "kind": "press_key",
         "start_time": 2.4
       }
     ],
     "coordinate_normalization": "normalized_to_pixels",
     "cursor_grounded_clicks": 1,
-    "task_summary": "User searched for 'GPU' in the MiniSearch box and viewed the results page.",
+    "task_summary": "User searched for 'GPU' in the MiniSearch application and viewed the results.",
     "warnings": [
-      "Assumed Enter key press to trigger search since no button click visible"
+      "No explicit click on Search button observed; Enter key press inferred from results appearing"
     ]
   },
   "fps": 5.0,

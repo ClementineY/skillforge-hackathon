@@ -1,7 +1,7 @@
 [
   {
     "app": "screen-video",
-    "description": "User searched for 'GPU' in the MiniSearch box and viewed the results page.",
+    "description": "User searched for 'GPU' in the MiniSearch application and viewed the results.",
     "expected": {},
     "id": "video-synthetic_search_gpu",
     "inputs": {

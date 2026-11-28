@@ -1,7 +1,7 @@
 [
   {
     "app": "screen-video",
-    "description": "User searched for 'video action extraction' in the MiniSearch field and viewed results.",
+    "description": "User searched for 'video action extraction' and viewed results",
     "expected": {},
     "id": "video-synthetic_search_video_action_extraction",
     "inputs": {
@@ -19,7 +19,7 @@
       },
       {
         "args": {
-          "text": "video action e"
+          "text": "video action extraction"
         },
         "kind": "type_text"
       },
@@ -28,6 +28,10 @@
           "key": "Enter"
         },
         "kind": "press_key"
+      },
+      {
+        "args": {},
+        "kind": "wait"
       }
     ],
     "task": "synthetic_search",

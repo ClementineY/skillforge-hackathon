@@ -1,7 +1,7 @@
 [
   {
     "app": "screen-video",
-    "description": "User searched for 'Holo' in the MiniSearch box and viewed results.",
+    "description": "User searched for 'Holo' using the search box and viewed results.",
     "expected": {},
     "id": "video-synthetic_search_holo",
     "inputs": {
@@ -19,15 +19,18 @@
       },
       {
         "args": {
+          "target": "search input field",
           "text": "Holo"
         },
         "kind": "type_text"
       },
       {
         "args": {
-          "key": "Enter"
+          "target": "search input field",
+          "x": 552,
+          "y": 136
         },
-        "kind": "press_key"
+        "kind": "click"
       }
     ],
     "task": "synthetic_search",

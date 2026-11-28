@@ -9,7 +9,7 @@
     },
     {
       "args": {
-        "text": "video action e"
+        "text": "video action extraction"
       },
       "kind": "type_text"
     },
@@ -18,6 +18,10 @@
         "key": "Enter"
       },
       "kind": "press_key"
+    },
+    {
+      "args": {},
+      "kind": "wait"
     }
   ],
   "dimensions": {
@@ -34,7 +38,7 @@
         },
         "confidence": 0.9,
         "end_time": 1.4,
-        "evidence": "Cursor moves to search field and field becomes highlighted at 1.40s",
+        "evidence": "Cursor moved to search box and clicked, field highlighted",
         "evidence_details": {
           "cursor_grounding_time": 1.4
         },
@@ -43,13 +47,13 @@
       },
       {
         "args": {
-          "text": "video action e",
+          "text": "video action extraction",
           "x": 99,
           "y": 43
         },
-        "confidence": 0.8,
+        "confidence": 0.9,
         "end_time": 4.4,
-        "evidence": "Text 'video action e' appears in the search field between 1.40s and 4.40s",
+        "evidence": "Text 'video action e' appears in search box",
         "kind": "type_text",
         "start_time": 1.4
       },
@@ -59,16 +63,24 @@
         },
         "confidence": 0.8,
         "end_time": 7.4,
-        "evidence": "Search results page appears after text entry, indicating Enter was pressed",
+        "evidence": "Results page appears after text entry",
         "kind": "press_key",
         "start_time": 4.4
+      },
+      {
+        "args": {},
+        "confidence": 0.9,
+        "end_time": 8.4,
+        "evidence": "Results page displayed, no further action",
+        "kind": "wait",
+        "start_time": 7.4
       }
     ],
     "coordinate_normalization": "normalized_to_pixels",
     "cursor_grounded_clicks": 1,
-    "task_summary": "User searched for 'video action extraction' in the MiniSearch field and viewed results.",
+    "task_summary": "User searched for 'video action extraction' and viewed results",
     "warnings": [
-      "Text in search field appears partially as 'video action e' but results show full phrase 'video action extraction'"
+      "Text in search box appears partially as 'video action e' in frame, but full text inferred from results page"
     ]
   },
   "fps": 5.0,

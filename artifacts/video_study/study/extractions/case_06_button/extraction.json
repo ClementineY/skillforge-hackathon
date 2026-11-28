@@ -2,7 +2,6 @@
   "canonical_actions": [
     {
       "args": {
-        "target": "search input field",
         "x": 164,
         "y": 100
       },
@@ -10,14 +9,12 @@
     },
     {
       "args": {
-        "target": "search input field",
         "text": "Linux"
       },
       "kind": "type_text"
     },
     {
       "args": {
-        "target": "Search button",
         "x": 521,
         "y": 112
       },
@@ -33,13 +30,12 @@
       {
         "args": {
           "coordinate_source": "highlighted_cursor",
-          "target": "search input field",
           "x": 164,
           "y": 100
         },
         "confidence": 0.9,
         "end_time": 1.4,
-        "evidence": "cursor moved to search field and field became focused (orange border)",
+        "evidence": "Cursor moved to search box and clicked, box highlighted with orange border",
         "evidence_details": {
           "cursor_grounding_time": 1.4
         },
@@ -48,27 +44,26 @@
       },
       {
         "args": {
-          "target": "search input field",
           "text": "Linux",
           "x": 164,
-          "y": 115
+          "y": 100
         },
-        "confidence": 0.95,
+        "confidence": 0.9,
         "end_time": 3.4,
-        "evidence": "text 'Linux' appears in the focused search field",
+        "evidence": "Text 'Linux' appears in the search box after cursor click",
         "kind": "type_text",
         "start_time": 1.4
       },
       {
         "args": {
           "coordinate_source": "highlighted_cursor",
-          "target": "Search button",
           "x": 521,
           "y": 112
         },
-        "confidence": 0.9,
+        "confidence": 0.75,
+        "cv_reclassified": "cursor moved 357px to a later stationary target",
         "end_time": 3.8,
-        "evidence": "cursor moved to Search button and results page appeared after click",
+        "evidence": "Search results page appears after text entry, cursor remained in field",
         "evidence_details": {
           "cursor_grounding_time": 3.8
         },
@@ -78,9 +73,10 @@
     ],
     "coordinate_normalization": "normalized_to_pixels",
     "cursor_grounded_clicks": 2,
-    "task_summary": "User searched for 'Linux' using the search field and viewed the results page.",
+    "cv_reclassified_enter_as_click": true,
+    "task_summary": "User searched for 'Linux' using the search box and viewed the results page.",
     "warnings": [
-      "Click on Search button inferred from cursor position and page transition; exact click timing between 3.40s and 3.80s."
+      "Inferred Enter key press from results page appearance rather than direct button click"
     ]
   },
   "fps": 5.0,

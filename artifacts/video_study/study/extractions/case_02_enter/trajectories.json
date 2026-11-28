@@ -1,7 +1,7 @@
 [
   {
     "app": "screen-video",
-    "description": "User searched for 'Debian' using the search field and submitted the query.",
+    "description": "User searched for 'Debian' in the MiniSearch field and viewed the results.",
     "expected": {},
     "id": "video-synthetic_search_debian",
     "inputs": {
@@ -19,15 +19,13 @@
       },
       {
         "args": {
-          "target": "search input field",
           "text": "Debian"
         },
         "kind": "type_text"
       },
       {
         "args": {
-          "key": "Enter",
-          "target": "search input field"
+          "key": "Enter"
         },
         "kind": "press_key"
       }

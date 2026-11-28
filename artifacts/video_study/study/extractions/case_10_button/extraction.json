@@ -9,15 +9,18 @@
     },
     {
       "args": {
+        "target": "search input field",
         "text": "Holo"
       },
       "kind": "type_text"
     },
     {
       "args": {
-        "key": "Enter"
+        "target": "search input field",
+        "x": 552,
+        "y": 136
       },
-      "kind": "press_key"
+      "kind": "click"
     }
   ],
   "dimensions": {
@@ -34,7 +37,7 @@
         },
         "confidence": 0.9,
         "end_time": 1.4,
-        "evidence": "Cursor moved to search box and clicked, field highlighted",
+        "evidence": "Cursor moved to search box and clicked, field highlighted orange.",
         "evidence_details": {
           "cursor_grounding_time": 1.4
         },
@@ -43,30 +46,39 @@
       },
       {
         "args": {
+          "target": "search input field",
           "text": "Holo",
           "x": 175,
-          "y": 133
+          "y": 135
         },
         "confidence": 0.9,
         "end_time": 2.4,
-        "evidence": "Text 'Holo' appears in search field",
+        "evidence": "Text 'Holo' appears in the search field after cursor click.",
         "kind": "type_text",
         "start_time": 1.4
       },
       {
         "args": {
-          "key": "Enter"
+          "coordinate_source": "highlighted_cursor",
+          "target": "search input field",
+          "x": 552,
+          "y": 136
         },
-        "confidence": 0.9,
+        "confidence": 0.75,
+        "cv_reclassified": "cursor moved 377px to a later stationary target",
         "end_time": 3.4,
-        "evidence": "Search results page appears after text entry",
-        "kind": "press_key",
+        "evidence": "Search results page appears after text entry, indicating Enter press.",
+        "evidence_details": {
+          "cursor_grounding_time": 3.4
+        },
+        "kind": "click",
         "start_time": 2.4
       }
     ],
     "coordinate_normalization": "normalized_to_pixels",
-    "cursor_grounded_clicks": 1,
-    "task_summary": "User searched for 'Holo' in the MiniSearch box and viewed results.",
+    "cursor_grounded_clicks": 2,
+    "cv_reclassified_enter_as_click": true,
+    "task_summary": "User searched for 'Holo' using the search box and viewed results.",
     "warnings": []
   },
   "fps": 5.0,

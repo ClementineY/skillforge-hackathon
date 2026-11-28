@@ -34,7 +34,7 @@
         },
         "confidence": 0.9,
         "end_time": 1.4,
-        "evidence": "Cursor moved to search field and field became focused with orange border",
+        "evidence": "Cursor moved to search field and field became highlighted with orange border",
         "evidence_details": {
           "cursor_grounding_time": 1.4
         },
@@ -44,12 +44,12 @@
       {
         "args": {
           "text": "Linu",
-          "x": 96,
-          "y": 34
+          "x": 68,
+          "y": 94
         },
         "confidence": 0.9,
         "end_time": 2.6,
-        "evidence": "Text 'Linu' appears in the focused search field",
+        "evidence": "Text 'Linu' appeared in the focused search field",
         "kind": "type_text",
         "start_time": 1.4
       },
@@ -59,16 +59,16 @@
         },
         "confidence": 0.85,
         "end_time": 3.8,
-        "evidence": "Search results page appears after text entry with cursor remaining in field",
+        "evidence": "Search results page appeared after text entry, cursor remained in field",
         "kind": "press_key",
         "start_time": 2.6
       }
     ],
     "coordinate_normalization": "normalized_to_pixels",
     "cursor_grounded_clicks": 1,
-    "task_summary": "User searched for 'Linux' in the MiniSearch field and viewed the results.",
+    "task_summary": "User searched for 'Linux' in the MiniSearch field and viewed the results page.",
     "warnings": [
-      "Text appears as 'Linu' in frame but results show 'Linux' - likely completed typing not captured"
+      "Typing appears truncated as 'Linu' in frame but results show 'Linux'"
     ]
   },
   "fps": 5.0,

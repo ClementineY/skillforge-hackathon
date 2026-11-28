@@ -1,7 +1,7 @@
 [
   {
     "app": "screen-video",
-    "description": "User searched for 'Calc' in the MiniSearch field and viewed the results.",
+    "description": "User searched for 'Cal' in the MiniSearch field and viewed the results page.",
     "expected": {},
     "id": "video-synthetic_search_calc",
     "inputs": {
@@ -12,17 +12,26 @@
     "steps": [
       {
         "args": {
-          "target": "search input field",
-          "text": "Calc"
+          "x": 152,
+          "y": 108
+        },
+        "kind": "click"
+      },
+      {
+        "args": {
+          "text": "Cal"
         },
         "kind": "type_text"
       },
       {
         "args": {
-          "key": "Enter",
-          "target": "search input field"
+          "key": "Enter"
         },
         "kind": "press_key"
+      },
+      {
+        "args": {},
+        "kind": "wait"
       }
     ],
     "task": "synthetic_search",

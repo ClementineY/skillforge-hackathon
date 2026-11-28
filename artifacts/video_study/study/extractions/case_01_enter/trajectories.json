@@ -1,7 +1,7 @@
 [
   {
     "app": "screen-video",
-    "description": "User searched for 'Linux' in the MiniSearch field and viewed the results.",
+    "description": "User searched for 'Linux' in the MiniSearch field and viewed the results page.",
     "expected": {},
     "id": "video-synthetic_search_linux",
     "inputs": {

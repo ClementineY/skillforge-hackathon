@@ -1,7 +1,7 @@
 [
   {
     "app": "screen-video",
-    "description": "User searched for 'Debian' in the MiniSearch application and viewed the results page.",
+    "description": "User searched for 'Debian' in the MiniSearch field and viewed the results page.",
     "expected": {},
     "id": "video-synthetic_search_debian",
     "inputs": {
@@ -25,9 +25,10 @@
       },
       {
         "args": {
-          "key": "Enter"
+          "x": 501,
+          "y": 128
         },
-        "kind": "press_key"
+        "kind": "click"
       }
     ],
     "task": "synthetic_search",

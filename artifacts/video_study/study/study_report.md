@@ -8,10 +8,10 @@ Controlled clean-screen fixtures only; not a noisy-tutorial accuracy claim.
 | --- | ---: |
 | cases | 10 |
 | successful extractions | 10 |
-| exact action-sequence cases | 6 |
-| micro action-type accuracy | 86.7% (26/30) |
+| exact action-sequence cases | 8 |
+| micro action-type accuracy | 100.0% (30/30) |
 | mean case click error | 0.0 px |
-| mean temporal-overlap IoU | 0.36 |
+| mean temporal-overlap IoU | 0.34 |
 
 ## Cases
 
@@ -23,7 +23,7 @@ Controlled clean-screen fixtures only; not a noisy-tutorial accuracy claim.
 | case_04_enter | GPU | enter | 100% | 0.0 | 0.35 | success |
 | case_05_enter | video action extraction | enter | 100% | 0.0 | 0.26 | success |
 | case_06_button | Linux | button | 100% | 0.0 | 0.53 | success |
-| case_07_button | Debian | button | 67% | 0.0 | 0.38 | success |
-| case_08_button | GIMP | button | 67% | 0.0 | 0.35 | success |
-| case_09_enter | Calc | enter | 67% | n/a | 0.42 | success |
-| case_10_button | Holo | button | 67% | 0.0 | 0.39 | success |
+| case_07_button | Debian | button | 100% | 0.0 | 0.34 | success |
+| case_08_button | GIMP | button | 100% | 0.0 | 0.32 | success |
+| case_09_enter | Calc | enter | 100% | 0.0 | 0.28 | success |
+| case_10_button | Holo | button | 100% | 0.0 | 0.36 | success |

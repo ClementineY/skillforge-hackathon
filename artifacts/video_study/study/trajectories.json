@@ -1,7 +1,7 @@
 [
   {
     "app": "screen-video",
-    "description": "User searched for 'Linux' in the MiniSearch field and viewed the results.",
+    "description": "User searched for 'Linux' in the MiniSearch field and viewed the results page.",
     "expected": {},
     "id": "video-synthetic_search_linux",
     "inputs": {
@@ -35,7 +35,7 @@
   },
   {
     "app": "screen-video",
-    "description": "User searched for 'Debian' using the search field and submitted the query.",
+    "description": "User searched for 'Debian' in the MiniSearch field and viewed the results.",
     "expected": {},
     "id": "video-synthetic_search_debian",
     "inputs": {
@@ -53,15 +53,13 @@
       },
       {
         "args": {
-          "target": "search input field",
           "text": "Debian"
         },
         "kind": "type_text"
       },
       {
         "args": {
-          "key": "Enter",
-          "target": "search input field"
+          "key": "Enter"
         },
         "kind": "press_key"
       }
@@ -71,7 +69,7 @@
   },
   {
     "app": "screen-video",
-    "description": "User searched for 'OSWorld' using the search box and viewed the results.",
+    "description": "User searched for 'OSWorld' using the search field and viewed the results.",
     "expected": {},
     "id": "video-synthetic_search_osworld",
     "inputs": {
@@ -107,7 +105,7 @@
   },
   {
     "app": "screen-video",
-    "description": "User searched for 'GPU' in the MiniSearch box and viewed the results page.",
+    "description": "User searched for 'GPU' in the MiniSearch application and viewed the results.",
     "expected": {},
     "id": "video-synthetic_search_gpu",
     "inputs": {
@@ -141,7 +139,7 @@
   },
   {
     "app": "screen-video",
-    "description": "User searched for 'video action extraction' in the MiniSearch field and viewed results.",
+    "description": "User searched for 'video action extraction' and viewed results",
     "expected": {},
     "id": "video-synthetic_search_video_action_extraction",
     "inputs": {
@@ -159,7 +157,7 @@
       },
       {
         "args": {
-          "text": "video action e"
+          "text": "video action extraction"
         },
         "kind": "type_text"
       },
@@ -168,6 +166,10 @@
           "key": "Enter"
         },
         "kind": "press_key"
+      },
+      {
+        "args": {},
+        "kind": "wait"
       }
     ],
     "task": "synthetic_search",
@@ -175,7 +177,7 @@
   },
   {
     "app": "screen-video",
-    "description": "User searched for 'Linux' using the search field and viewed the results page.",
+    "description": "User searched for 'Linux' using the search box and viewed the results page.",
     "expected": {},
     "id": "video-synthetic_search_linux",
     "inputs": {
@@ -186,7 +188,6 @@
     "steps": [
       {
         "args": {
-          "target": "search input field",
           "x": 164,
           "y": 100
         },
@@ -194,14 +195,12 @@
       },
       {
         "args": {
-          "target": "search input field",
           "text": "Linux"
         },
         "kind": "type_text"
       },
       {
         "args": {
-          "target": "Search button",
           "x": 521,
           "y": 112
         },
@@ -213,7 +212,7 @@
   },
   {
     "app": "screen-video",
-    "description": "User searched for 'Debian' in the MiniSearch application and viewed the results page.",
+    "description": "User searched for 'Debian' in the MiniSearch field and viewed the results page.",
     "expected": {},
     "id": "video-synthetic_search_debian",
     "inputs": {
@@ -237,9 +236,10 @@
       },
       {
         "args": {
-          "key": "Enter"
+          "x": 501,
+          "y": 128
         },
-        "kind": "press_key"
+        "kind": "click"
       }
     ],
     "task": "synthetic_search",
@@ -247,7 +247,7 @@
   },
   {
     "app": "screen-video",
-    "description": "User searched for 'GIMP' in the MiniSearch application and viewed the results.",
+    "description": "User searched for 'GIMP' using the search field and viewed results.",
     "expected": {},
     "id": "video-synthetic_search_gimp",
     "inputs": {
@@ -267,16 +267,16 @@
       {
         "args": {
           "target": "search input field",
-          "text": "GIM"
+          "text": "GIMP"
         },
         "kind": "type_text"
       },
       {
         "args": {
-          "key": "Enter",
-          "target": "search input field"
+          "x": 539,
+          "y": 108
         },
-        "kind": "press_key"
+        "kind": "click"
       }
     ],
     "task": "synthetic_search",
@@ -284,7 +284,7 @@
   },
   {
     "app": "screen-video",
-    "description": "User searched for 'Calc' in the MiniSearch field and viewed the results.",
+    "description": "User searched for 'Cal' in the MiniSearch field and viewed the results page.",
     "expected": {},
     "id": "video-synthetic_search_calc",
     "inputs": {
@@ -295,17 +295,26 @@
     "steps": [
       {
         "args": {
-          "target": "search input field",
-          "text": "Calc"
+          "x": 152,
+          "y": 108
+        },
+        "kind": "click"
+      },
+      {
+        "args": {
+          "text": "Cal"
         },
         "kind": "type_text"
       },
       {
         "args": {
-          "key": "Enter",
-          "target": "search input field"
+          "key": "Enter"
         },
         "kind": "press_key"
+      },
+      {
+        "args": {},
+        "kind": "wait"
       }
     ],
     "task": "synthetic_search",
@@ -313,7 +322,7 @@
   },
   {
     "app": "screen-video",
-    "description": "User searched for 'Holo' in the MiniSearch box and viewed results.",
+    "description": "User searched for 'Holo' using the search box and viewed results.",
     "expected": {},
     "id": "video-synthetic_search_holo",
     "inputs": {
@@ -331,15 +340,18 @@
       },
       {
         "args": {
+          "target": "search input field",
           "text": "Holo"
         },
         "kind": "type_text"
       },
       {
         "args": {
-          "key": "Enter"
+          "target": "search input field",
+          "x": 552,
+          "y": 136
         },
-        "kind": "press_key"
+        "kind": "click"
       }
     ],
     "task": "synthetic_search",

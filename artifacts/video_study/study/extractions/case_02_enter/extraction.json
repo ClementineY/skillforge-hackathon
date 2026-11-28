@@ -9,15 +9,13 @@
     },
     {
       "args": {
-        "target": "search input field",
         "text": "Debian"
       },
       "kind": "type_text"
     },
     {
       "args": {
-        "key": "Enter",
-        "target": "search input field"
+        "key": "Enter"
       },
       "kind": "press_key"
     }
@@ -36,7 +34,7 @@
         },
         "confidence": 0.9,
         "end_time": 1.4,
-        "evidence": "Cursor moved to search input field and field became highlighted with orange border indicating focus.",
+        "evidence": "Cursor moved to search field and clicked, field highlighted with orange border",
         "evidence_details": {
           "cursor_grounding_time": 1.4
         },
@@ -45,34 +43,32 @@
       },
       {
         "args": {
-          "target": "search input field",
           "text": "Debian",
           "x": 172,
           "y": 104
         },
         "confidence": 0.9,
         "end_time": 2.6,
-        "evidence": "Text 'Debia' appears in the search field, indicating typing action.",
+        "evidence": "Text 'Debia' appears in search field, cursor remains in field",
         "kind": "type_text",
         "start_time": 1.4
       },
       {
         "args": {
-          "key": "Enter",
-          "target": "search input field"
+          "key": "Enter"
         },
         "confidence": 0.8,
         "end_time": 3.8,
-        "evidence": "Search results page appears after text entry, cursor remained in field suggesting Enter key press rather than button click.",
+        "evidence": "Search results page appears after text entry, cursor remains in field",
         "kind": "press_key",
         "start_time": 2.6
       }
     ],
     "coordinate_normalization": "normalized_to_pixels",
     "cursor_grounded_clicks": 1,
-    "task_summary": "User searched for 'Debian' using the search field and submitted the query.",
+    "task_summary": "User searched for 'Debian' in the MiniSearch field and viewed the results.",
     "warnings": [
-      "Text in field shows 'Debia' but results show 'Debian' - assumed complete text entry."
+      "Text in field shows 'Debia' but results show 'Debian', assuming complete text was entered"
     ]
   },
   "fps": 5.0,

@@ -1,7 +1,7 @@
 [
   {
     "app": "screen-video",
-    "description": "User searched for 'GIMP' in the MiniSearch application and viewed the results.",
+    "description": "User searched for 'GIMP' using the search field and viewed results.",
     "expected": {},
     "id": "video-synthetic_search_gimp",
     "inputs": {
@@ -21,16 +21,16 @@
       {
         "args": {
           "target": "search input field",
-          "text": "GIM"
+          "text": "GIMP"
         },
         "kind": "type_text"
       },
       {
         "args": {
-          "key": "Enter",
-          "target": "search input field"
+          "x": 539,
+          "y": 108
         },
-        "kind": "press_key"
+        "kind": "click"
       }
     ],
     "task": "synthetic_search",

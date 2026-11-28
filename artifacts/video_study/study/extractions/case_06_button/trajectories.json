@@ -1,7 +1,7 @@
 [
   {
     "app": "screen-video",
-    "description": "User searched for 'Linux' using the search field and viewed the results page.",
+    "description": "User searched for 'Linux' using the search box and viewed the results page.",
     "expected": {},
     "id": "video-synthetic_search_linux",
     "inputs": {
@@ -12,7 +12,6 @@
     "steps": [
       {
         "args": {
-          "target": "search input field",
           "x": 164,
           "y": 100
         },
@@ -20,14 +19,12 @@
       },
       {
         "args": {
-          "target": "search input field",
           "text": "Linux"
         },
         "kind": "type_text"
       },
       {
         "args": {
-          "target": "Search button",
           "x": 521,
           "y": 112
         },

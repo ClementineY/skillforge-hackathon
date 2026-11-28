@@ -36,7 +36,7 @@
         },
         "confidence": 0.9,
         "end_time": 1.4,
-        "evidence": "Cursor moved to search box and box became highlighted, indicating a click to focus the field.",
+        "evidence": "Cursor moved to search input field and field became focused with orange border.",
         "evidence_details": {
           "cursor_grounding_time": 1.4
         },
@@ -52,7 +52,7 @@
         },
         "confidence": 0.9,
         "end_time": 3.0,
-        "evidence": "Text 'OSWor' appears in the search box, indicating typing occurred.",
+        "evidence": "Text 'OSWor' appears in the focused search input field.",
         "kind": "type_text",
         "start_time": 1.4
       },
@@ -63,16 +63,16 @@
         },
         "confidence": 0.85,
         "end_time": 4.6,
-        "evidence": "Search results page appears after text was entered; cursor remained in field, so Enter key was pressed.",
+        "evidence": "Search results page appears after text entry, cursor remained in field indicating Enter key press.",
         "kind": "press_key",
         "start_time": 3.0
       }
     ],
     "coordinate_normalization": "normalized_to_pixels",
     "cursor_grounded_clicks": 1,
-    "task_summary": "User searched for 'OSWorld' using the search box and viewed the results.",
+    "task_summary": "User searched for 'OSWorld' using the search field and viewed the results.",
     "warnings": [
-      "Typing inferred from text appearance; exact keystrokes not fully visible."
+      "Text in field shows 'OSWor' but results indicate full 'OSWorld' was typed; assumed complete text based on results."
     ]
   },
   "fps": 5.0,

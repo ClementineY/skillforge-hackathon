@@ -1,7 +1,7 @@
 [
   {
     "app": "screen-video",
-    "description": "User searched for 'OSWorld' using the search box and viewed the results.",
+    "description": "User searched for 'OSWorld' using the search field and viewed the results.",
     "expected": {},
     "id": "video-synthetic_search_osworld",
     "inputs": {
